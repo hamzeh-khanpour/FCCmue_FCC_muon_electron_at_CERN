@@ -1,0 +1,193 @@
+
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[left=17mm,right=17mm,top=19mm,bottom=17mm,headheight=13pt,headsep=6pt]{geometry}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,bm,booktabs,array,tabularx,graphicx,xcolor,microtype,enumitem,fancyhdr,hyperref,caption}
+
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,pdftitle={FCC-mue double-Higgs self-coupling and polarization: five-page technical summary},pdfauthor={Technical audit based on Hamzeh Khanpour CERN scan archive}}
+\definecolor{navy}{RGB}{27,55,83}\definecolor{inkgray}{RGB}{80,88,94}\definecolor{lightline}{RGB}{206,215,221}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\scriptsize\color{navy} FCC--$\mu e$ Higgs working note}\fancyhead[R]{\scriptsize\color{inkgray} LO $HH$ coupling--polarization scan | 15 Nov 2026}\fancyfoot[C]{\scriptsize\thepage\,/\,5}\renewcommand{\headrulewidth}{0.35pt}\renewcommand{\footrulewidth}{0pt}
+\setlength{\parskip}{3.1pt}\setlength{\parindent}{0pt}
+\setlist[itemize]{nosep,leftmargin=15pt,topsep=3pt}\setlist[enumerate]{nosep,leftmargin=17pt,topsep=3pt}
+\captionsetup{font=small,labelfont=bf,skip=4pt}
+\newcommand{\kh}{\kappa_3}
+\newcommand{\sig}{\sigma_{HH}}
+\newcommand{\sfb}{\,\mathrm{fb}}
+\newcommand{\sectionline}[1]{\vspace{2pt}\noindent{\color{navy}\large\bfseries #1}\par\vspace{2pt}\hrule\vspace{5pt}}
+\newcommand{\subsectionline}[1]{\vspace{3pt}{\bfseries\color{navy}#1}\par\vspace{1pt}}
+
+
+\begin{document}
+\thispagestyle{fancy}
+{\color{navy}\LARGE\bfseries Double-Higgs production at an asymmetric $e^-\mu^+$ collider}\par
+{\large Higgs self-coupling, muon polarization, and CC/NC fusion at $\sqrt{s}=1$ and 2 TeV}\par
+{\color{inkgray}\small Technical source-audited summary | MadGraph5\_aMC@NLO 3.6.4 | 15 November 2026}\vspace{6pt}\hrule\vspace{6pt}
+\textbf{Scope and status.} The supplied CERN results comprise a leading-order, tree-level scan of \emph{stable} Higgs-pair production. The 1 TeV benchmark has $E_{e^-}=125$ GeV, $E_{\mu^+}=2000$ GeV; the 2 TeV benchmark has 200 and 5000 GeV, respectively. The independent charged-current and neutral-current channels are summed \emph{incoherently} because they have different external states. Each channel retains coherent interference among its four contributing tree-level diagrams. The production grids and the quoted polynomial fits pass the numerical archive consistency checks; detector-level exclusion limits have \emph{not} been derived.
+
+\sectionline{1. Theory framework and interaction definition}
+The benchmark reactions are
+\begin{align*}
+\mathrm{CC:}\quad&e^-\mu^+\to\nu_e\bar\nu_\mu\,hh\qquad (W^+W^-\to hh),\\[-2pt]
+\mathrm{NC:}\quad&e^-\mu^+\to e^-\mu^+\,hh\qquad (ZZ\to hh).
+\end{align*}
+Within the specified \emph{phenomenological} coupling slice, the relevant terms may be written
+\begin{equation}
+\mathcal L\supset
+m_W^2W^+_\mu W^{-\mu}\!\left(\frac{2C_Vh}{v}+\frac{C_{2V}h^2}{v^2}\right)
++\frac{m_Z^2}{2}Z_\mu Z^\mu\!\left(\frac{2C_Vh}{v}+\frac{C_{2V}h^2}{v^2}\right)
+-\kh\frac{m_h^2}{2v}h^3,
+\label{eq:lag}
+\end{equation}
+where $v=(\sqrt{2}G_F)^{-1/2}\simeq246.2$ GeV and $\kh\equiv\lambda_3/\lambda_3^{\rm SM}=C_3$. The scan fixes $C_V=C_{2V}=1$ and varies only $C_3$. Consequently, the $hhh$ Feynman rule is $-3i\kh m_h^2/v$; the $hWW$, $hZZ$, $hhWW$ and $hhZZ$ interactions remain at their SM values. The original UFO's $hhhh$ interaction is \emph{not} varied in this exercise.
+
+For either final state, the full amplitude has the form
+\begin{equation}
+\mathcal M(\kh)=\mathcal M_{\rm contact}+\mathcal M_{\rm two\ emission}
++\kh\mathcal M_{h^*\to hh}\equiv\mathcal M_0+\kh\mathcal M_1,
+\qquad \sig(\kh)=A+B\kh+C\kh^2 .
+\end{equation}
+The linear coefficient $B$ encodes interference, and $C\geq0$ follows from the squared $\kh$-dependent amplitude, given a fixed phase-space definition. The cross-section minimum need not occur at $\kh=1$.
+
+\subsectionline{Standard Model production-rate anchors, from the archived event scan}
+\begin{center}\small
+\begin{tabular}{@{}c r r r r@{}}\toprule
+$\sqrt{s}$ & $P_{\mu^+}$ & $\sigma_{\rm CC}$ [fb] & $\sigma_{\rm NC}$ [fb] & $\sigma_{\rm CC+NC}$ [fb]\\\midrule
+1 TeV & 0\% & 0.074257 & 0.009636 & \textbf{0.083893}\\
+1 TeV & +80\% & 0.133617 & 0.011320 & \textbf{0.144937}\\
+1 TeV & +100\% & 0.148502 & 0.011718 & \textbf{0.160220}\\
+2 TeV & 0\% & 0.419742 & 0.054712 & \textbf{0.474454}\\
+2 TeV & +80\% & 0.753954 & 0.064351 & \textbf{0.818305}\\
+2 TeV & +100\% & 0.839215 & 0.066717 & \textbf{0.905932}\\\bottomrule
+\end{tabular}\end{center}
+\textbf{Key physical message:} at 1 TeV, CC supplies 88.5\% of the unpolarized SM rate; +80\% positive-muon polarization enhances CC+NC by a factor 1.73. These numbers are cross sections for $hh$, \emph{not} for reconstructed $hh\to4b$.
+
+\newpage
+\sectionline{2. Generator setup, scan design, and reproducibility}
+\subsectionline{2.1 Model implementation and electroweak inputs}
+The inspected UFO derives from the CERN/CVMFS \texttt{HHVBF\_UFO} model. A separate FCC-mue model copy is used. In its \texttt{NEW} parameter block, index 1 is $C_V$, index 2 is $C_{2V}$, and index 3 is $C_3=\kh$. The parameter $\lambda=m_h^2/(2v^2)$ generates \texttt{GC\_89 = -6*i*C3*lambda*vev}, yielding the $hhh$ rule given on page 1. Import-time \texttt{-fccmue} restriction values are deliberately non-special ($1.1,1.2,1.3$) to retain the independent modifiers; \emph{runtime} cards reset $C_V=C_{2V}=1$ and scan $C_3$. In particular, the model's raw default 0.1 values are \emph{not} the physical scan settings.
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}l X l X@{}}\toprule
+Input & Numerical setup & Input & Numerical setup\\\midrule
+$E_{e^-},E_{\mu^+}$ (E1) & $125,2000$ GeV & E2 & $200,5000$ GeV\\
+$m_h$, $m_Z$ & $125,91.188$ GeV & $m_W$ & $80.41900245$ GeV\\
+$\alpha_{\rm EW}^{-1}$ & $132.507$ & $G_F$ & $1.16639\times10^{-5}$ GeV$^{-2}$\\
+$\alpha_s$ & $0.118$ (card input) & $m_t,m_b,m_\tau$ & $173,4.7,1.777$ GeV\\
+$\Gamma_h$ & $0.006382339$ GeV & $\Gamma_W,\Gamma_Z$ & $2.0476,2.441404$ GeV\\
+Beam PDFs & None; $\ell\ell$ beams & Renormalization scale & Fixed, 125 GeV\\
+Generator & MG5\_aMC 3.6.4, LO & Runtime toolchain & GNU Fortran 14.2.0 (local checks)\\\bottomrule
+\end{tabularx}
+\end{center}
+Light $u,d,s,c,e,\mu$ mass and Yukawa entries were zeroed to match the historical SM closure convention; the bottom mass/Yukawa was retained as specified by the archived model card. The chosen $\Gamma_h$ is a card input, not a measured or recalculated $h\to b\bar b$ branching ratio.
+
+\subsectionline{2.2 Process generation and beam definition}
+\begin{center}\begin{minipage}{0.95\linewidth}\ttfamily\footnotesize
+import model HHVBF\_UFO\_FCCmue-fccmue\\
+\# Separate MG5 process exports / final states:\\
+generate e- mu+ > ve vm\textasciitilde\ h h QCD=0 QED=4 CV=2 C2V=1 C3=1\\
+generate e- mu+ > e- mu+ h h QCD=0 QED=4 CV=2 C2V=1 C3=1\\
+\# Runtime param card: NEW 1=1, NEW 2=1, NEW 3=kappa3\\
+\# Run card: lpp1=lpp2=0; ebeam1=Ee; ebeam2=Emu\\
+\# polbeam1=0; polbeam2=Pmu [percent]; nevents=30000
+\end{minipage}\end{center}
+\texttt{C3=1} in the \emph{generate} line is a \emph{coupling-order ceiling}, not the numerical value of $\kh$. The numerical coupling is set using \texttt{NEW 3} in the runtime parameter card. Positive $P_{\mu^+}$ denotes predominantly \emph{right-helicity antimuons}. The scan configures all standard generation-level $p_T$, $\eta$, invariant-mass and separation cuts as disabled. Both Higgs particles are stable in these runs; shower, hadronization and detector simulation are absent.
+
+\subsectionline{2.3 Grid, production status, numerical fitting}
+The $\kh$ grid has \textbf{23 points}: $-10,-5,-3,-2,-1,0,0.1,0.5,0.7,0.8,0.9,1,1.1,1.2,1.3,1.5,1.9,2,3,4,5,7,10$. For each of CC/NC, E1/E2 and $P_{\mu^+}=0,20,40,60,80,100\%$, this gives $2\times2\times23\times6=\mathbf{552}$ channel rates and \textbf{276} sums. The file provenance reports 548 direct integrations plus four reused independent-seed SM closure points (88 unpolarized + 460 newly polarized direct jobs). All 552 rows report 30,000 generated unweighted events and zero shortfalls.
+
+The plotting scripts use inverse-MC-variance weighted least squares, fitting each channel to
+$\sig(\kh,p)=a_0+a_1\kh+a_2\kh^2+p(b_0+b_1\kh+b_2\kh^2)$ with $p=P_{\mu^+}/100$; channel fits are summed to make CC+NC surfaces. Their printed covariance is \emph{numerical fit covariance from MC integration errors}, not a theory, luminosity or detector uncertainty. The stand-alone matrix-element audit tested 40 on-shell channel/energy phase-space points and found SM squared-amplitude agreement to printed precision; quadratic closure residuals stayed below $10^{-12}$ relative. Independent-seed SM rate closure gave pulls $-0.684,+0.754,+1.329,+0.006$ for E1 CC/NC and E2 CC/NC, respectively, using errors in quadrature. These establish meaningful checks, but an independent multi-seed integration and forward-region stability programme is still needed.
+
+\newpage
+\sectionline{3. Self-coupling scan: quantitative results and interpretation}
+\begin{figure}[h!]
+\centering\includegraphics[width=.98\linewidth]{figures/scan_E1.pdf}
+\caption{Original CERN E1 scan at $P_{e^-}=P_{\mu^+}=0$. Dots are integrated CC/NC rates, curves are quadratic fits, and pale shading is the \emph{external} observed ATLAS+CMS 95\% CL interval. The inset resolves $\kh$ near the SM.}
+\end{figure}
+\subsectionline{3.1 Verified fitted coefficients: unpolarized 1 TeV}
+The archived weighted fits in femtobarns give
+\begin{align}
+\sigma_{\rm CC}(\kh,0)&=0.244901-0.252033\kh+0.081360\kh^2,\nonumber\\[-2pt]
+\sigma_{\rm NC}(\kh,0)&=0.028514-0.027081\kh+0.008201\kh^2,\nonumber\\[-2pt]
+\boxed{\sigma_{\rm tot}(\kh,0)=0.273415-0.279114\kh+0.089561\kh^2}\!\!\!&\label{eq:rate1}
+\end{align}
+These fits imply $\kh^{\rm min}=-B/(2C)=\mathbf{1.558}$ and $\sigma_{\rm min}\simeq\mathbf{0.05595}$ fb. The minimum at $\kh\ne1$ reflects destructive interference between $\mathcal M_0$ and the $hhh$-mediated amplitude. It does \emph{not} indicate a vanishing Higgs self-coupling or vanishing $hh$ production; the $hhVV$ contact and double-emission amplitudes remain.
+
+\begin{center}\small
+\begin{tabular}{@{}r rr r rr@{}}\toprule
+ & \multicolumn{3}{c}{\textbf{1 TeV}, $P=0$, integrated} & \multicolumn{2}{c}{\textbf{2 TeV}, $P=0$, integrated}\\
+$\kh$ & CC [fb] & NC [fb] & Total [fb] & Total [fb] & Total/SM\\\midrule
+$-10$ & 10.91293 & 1.119073 & 12.032003 & 39.72475 & 83.7\\
+$0$ & 0.244250 & 0.028547 & 0.272797 & 1.135320 & 2.39\\
+$1$ (SM) & 0.074257 & 0.009636 & \textbf{0.083893} & \textbf{0.474454} & 1.00\\
+$1.5$ & 0.050025 & 0.006336 & \textbf{0.056361} & 0.361946 & 0.763\\
+$2$ & 0.066234 & 0.007157 & 0.073391 & 0.393570 & 0.830\\
+$5$ & 1.019090 & 0.098204 & 1.117294 & 3.642722 & 7.68\\
+$10$ & 5.863690 & 0.577819 & 6.441509 & 20.69758 & 43.6\\\bottomrule
+\end{tabular}
+\end{center}
+\textbf{Interpretation.} The left and right wings rise rapidly because the squared $hhh$ amplitude eventually dominates; near $\kh\simeq1.5$ cancellations reduce the rate. The cross-section curve is therefore \emph{not monotonic}: rate-only analyses can have two $\kh$ solutions at the same $\sigma$, making differential $m_{hh}$ and Higgs kinematics important for ambiguity breaking. The same rate as the SM also occurs, in the quadratic 1 TeV fit, at approximately $\kh=2.12$ (because the two solutions sum to $-B/C=3.116$). At 2 TeV, the second solution to the SM rate is near $\kh=2.28$. Thus a rate-only measurement has an intrinsic coupling ambiguity. The high $|\kh|$ part of the scan is a phenomenological stress test, not automatically a perturbatively valid UV-complete prediction.
+
+At 2 TeV the analogous unpolarized fit is $\sigma_{\rm tot}=1.136082-0.952446\kh+0.290646\kh^2$ fb; the SM rate increases by a factor $0.474454/0.083893\simeq5.66$ between 1 and 2 TeV. This energy increase is a cross-section statement, not a sensitivity comparison at fixed integrated luminosity or background. Around the SM at 1 TeV the total-rate slope is $d\sigma/d\kh\approx-0.100$ fb per unit $\kh$ (about $-1.19$ times the SM rate); at 2 TeV it is $-0.371$ fb (about $-0.78$ times the SM rate). The smaller fractional slope at 2 TeV competes with its larger statistics, so a full sensitivity assessment requires luminosity and backgrounds.
+
+\newpage
+\sectionline{4. Polarization dependence and the 2D coupling--polarization surface}
+\begin{figure}[h!]
+\centering\includegraphics[width=.98\linewidth]{figures/contours_E1.pdf}
+\caption{Archived 1 TeV fitted CC+NC map. Left: full $-10\leq\kh\leq10$ range with logarithmic color scale; right: near-SM magnification with linear scale. The dotted line is $\kh=1$; orange reference lines denote \emph{LHC} bounds (the upper bound lies outside the right zoom).}
+\end{figure}
+\subsectionline{4.1 Analytical polarization structure, checked against Monte Carlo}
+For massless initial leptons, the $W$-fusion CC amplitude selects right-helicity positive muons, so to excellent approximation
+\begin{equation}
+\sigma_{\rm CC}(\kh,p)\simeq(1+p)\sigma_{\rm CC}(\kh,0),\quad p=P_{\mu^+}/100.
+\end{equation}
+The NC $Z$ channel couples to both muon helicities and follows the linear mixture
+\begin{equation}
+\sigma_{\rm NC}(\kh,p)=\tfrac12\big[(1+p)\sigma_R(\kh)+(1-p)\sigma_L(\kh)\big],
+\end{equation}
+where $\sigma_{R,L}$ are cross sections with fully right/left-helicity $\mu^+$ beams and the electron beam unpolarized. CC and NC are summed as rates, not coherently as amplitudes.
+
+\subsectionline{4.2 Actual two-dimensional fit at 1 TeV}
+\begin{multline}
+\boxed{\sigma_{\rm CC+NC}(\kh,p)\simeq
+(0.273415-0.279114\kh+0.089561\kh^2)}\\
++\;\boxed{p(0.251152-0.257992\kh+0.083147\kh^2)}\quad[\mathrm{fb}].\label{eq:surface}
+\end{multline}
+For the physical SM input $\kh=1$, the \emph{directly integrated} CC rate changes from $0.074257$ to $0.133617$ fb at $p=0.8$ (factor 1.799); NC goes from $0.009636$ to $0.011320$ fb (factor 1.175). Thus the combined rate rises from $0.083893$ to $0.144937$ fb (factor \textbf{1.728}). At +100\% polarization it reaches $0.160220$ fb (factor 1.910).
+
+The total-rate minimum remains near $\kh=\mathbf{1.56}$ over the full positive-polarization range: $\kappa_{3,\rm min}(p=0)=1.558$, $\kappa_{3,\rm min}(p=0.8)=1.555$, and $\kappa_{3,\rm min}(p=1)=1.555$. In other words, polarization mainly \emph{raises the surface} without substantially moving the interference minimum in this fixed-$C_V,C_{2V}$ setup.
+
+\subsectionline{4.3 Fit quality and physics qualification}
+The channel-wise weighted fit diagnostics are: 1 TeV CC $\chi^2/\mathrm{dof}=124.0/132$, NC $86.3/132$; 2 TeV CC $97.7/132$, NC $103.5/132$. Maximum absolute 1 TeV fit residuals are 3.31 (CC) and 2.15 (NC) in units of quoted MC integration errors. The largest CC helicity-scaling comparison pull is 2.89. These support the expected polynomial and linear-in-polarization description, while not quantifying higher-order, PDF (irrelevant for these lepton beams), selection, detector, or normalization-systematic effects. The contour colors represent predicted rates only, \emph{not} confidence levels.
+
+\newpage
+\sectionline{5. LHC experimental bounds, comparison, and limitations}
+\begin{figure}[h!]
+\centering\includegraphics[width=.98\linewidth]{figures/limits_E1.pdf}
+\caption{Original 1 TeV predictions evaluated at published LHC self-coupling interval endpoints and two nearby illustrative values. The ordinate is the \emph{predicted muon--electron cross section}; the labels CMS/ATLAS/ATLAS+CMS identify the \emph{origin of the input $\kh$ values}, not newly fitted $\mu e$ limits.}
+\end{figure}
+\subsectionline{5.1 External observed 95\% CL input intervals (one-coupling hypotheses)}
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}l l X@{}}\toprule
+Study & Observed $\kh$ interval & Official source / interpretation\\\midrule
+ATLAS (2024) & $[-1.2,\,7.2]$ & HH Run-2 combination, PRL \textbf{133} (2024) 101801; $\kappa_{2V}$ fixed to SM [1].\\
+CMS (2025/26) & $[-1.35,\,6.37]$ & HH Run-2 combination, CMS-HIG-20-011; remaining couplings SM [2].\\
+ATLAS+CMS (2026) & $[-0.71,\,6.1]$ & Joint Run-2 HH combination, PRL \textbf{137} (2026) 131803 [3].\\\bottomrule
+\end{tabularx}
+\end{center}
+\emph{Illustrative fitted rates, 1 TeV}: at $\kh=-0.71$, $\sigma(0)=0.517$ fb and $\sigma(+80\%)=0.898$ fb; at $\kh=6.1$, they are $1.903$ fb and $3.320$ fb. By contrast, the SM hypothesis gives $0.0839$ and $0.1449$ fb from direct integration. The values $-0.5$ and $5.8$ in the right/left line plots are nearby \emph{examples}, not published experimental edges. These comparisons do not constitute a new limit on the asymmetric collider.
+
+\subsectionline{5.2 Required qualifications before a physics sensitivity claim}
+\begin{enumerate}
+\item \textbf{No $HH\to4b$ analysis yet.} Higgs bosons were stable in the scan: multiply by a consistent physical ${\rm BR}(h\to b\bar b)^2$ only for a narrow-width, resonant signal estimate, then apply acceptance, four-b tagging and reconstruction. Historical four-b studies used a nonstandard $h\to b\bar b$ branching fraction; do not merge their normalization with these inclusive rates.
+\item \textbf{No background or statistical exclusion.} A credible $\kh$ reach needs luminosity, signal/background modelling (including $ZZ$, $b\bar b h$, continuum four-b and interference where external states match), selection, nuisance parameters and a profile likelihood. Example only: $1\ \mathrm{ab}^{-1}$ yields $\approx84$ produced SM HH pairs at 1 TeV unpolarized before branching/efficiency.
+\item \textbf{Not a general SMEFT fit.} Rescaling only $hhh$ at fixed SM $hVV/hhVV$ defines a useful LO phenomenological slice; it is not a fully correlated, gauge-invariant higher-dimensional EFT or an NLO prediction. Large $|\kh|$ needs validity checks.
+\item \textbf{Outstanding technical checks.} Test independent seeds, integration and forward phase space, electroweak corrections/ISR, polarization delivery, realistic cuts and detector assumptions; use $m_{hh}$ and angular observables to resolve rate degeneracies.
+\end{enumerate}
+\vspace{2pt}
+{\footnotesize\textbf{Official references:} [1] \href{https://doi.org/10.1103/PhysRevLett.133.101801}{ATLAS, PRL 133 (2024) 101801}; [2] \href{https://cms-results.web.cern.ch/cms-results/public-results/publications/HIG-20-011/}{CMS-HIG-20-011, published combination}; [3] \href{https://cms-results.web.cern.ch/cms-results/public-results/publications/HIG-25-014/index.html}{ATLAS+CMS, CMS-HIG-25-014 (2026)}. \textbf{Numerical provenance:} the uploaded CERN ZIP, with archived scan point tables, total rates, fit coefficients, and model/SM-closure reports.}
+
+\end{document}

@@ -1,0 +1,41 @@
+000 (13397305.154.000) 11/11 19:56:57 Job submitted from host: <188.185.8.79:9618?addrs=188.185.8.79-9618+[2001-1458-d00-63--100-23a]-9618&alias=bigbird26.cern.ch&noUDP&sock=schedd_2750_d988>
+...
+040 (13397305.154.000) 11/11 19:57:32 Started transferring input files
+	Transferring to host: <188.185.214.63:9618?addrs=188.185.214.63-9618+[2001-1458-303-1c--100-3b]-9618&alias=b9p29p3403.cern.ch&noUDP&sock=slot1_17_8989_5047_18112>
+...
+040 (13397305.154.000) 11/11 19:57:32 Finished transferring input files
+...
+001 (13397305.154.000) 11/11 19:57:32 Job executing on host: <188.185.214.63:9618?addrs=188.185.214.63-9618+[2001-1458-303-1c--100-3b]-9618&alias=b9p29p3403.cern.ch&noUDP&sock=startd_8738_1ea3>
+	SlotName: slot1_17@b9p29p3403.cern.ch
+	CondorScratchDir = "/pool/condor/dir_3479040"
+	Cpus = 2
+	Disk = 8393531
+	GPUs = 0
+	Memory = 6000
+...
+006 (13397305.154.000) 11/11 19:57:41 Image size of job updated: 69196
+	68  -  MemoryUsage of job (MB)
+	69196  -  ResidentSetSize of job (KB)
+...
+040 (13397305.154.000) 11/11 19:58:29 Started transferring output files
+...
+040 (13397305.154.000) 11/11 19:58:29 Finished transferring output files
+...
+005 (13397305.154.000) 11/11 19:58:30 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:51, Sys 0 00:00:04  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:51, Sys 0 00:00:04  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	4097372  -  Run Bytes Sent By Job
+	7128815  -  Run Bytes Received By Job
+	4097372  -  Total Bytes Sent By Job
+	7128815  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :     0.65        2         2 
+	   Disk (KB)            : 43424     8388608   8393531 
+	   GPUs                 :                           0 
+	   Memory (MB)          :    68        6000      6000 
+	   TimeExecute (s)      :    57                       
+	   TimeSlotBusy (s)     :    57                       
+...

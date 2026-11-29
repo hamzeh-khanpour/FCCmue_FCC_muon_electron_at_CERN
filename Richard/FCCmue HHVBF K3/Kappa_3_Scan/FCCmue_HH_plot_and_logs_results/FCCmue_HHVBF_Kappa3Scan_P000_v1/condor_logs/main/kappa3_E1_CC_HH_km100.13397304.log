@@ -1,0 +1,50 @@
+035 (13397304.-01.000) 11/11 19:42:10 Cluster submitted from host: <188.185.8.79:9618?addrs=188.185.8.79-9618+[2001-1458-d00-63--100-23a]-9618&alias=bigbird26.cern.ch&noUDP&sock=schedd_2750_d988>
+...
+000 (13397304.000.000) 11/11 19:42:10 Job submitted from host: <188.185.8.79:9618?addrs=188.185.8.79-9618+[2001-1458-d00-63--100-23a]-9618&alias=bigbird26.cern.ch&noUDP&sock=schedd_2750_d988>
+...
+040 (13397304.000.000) 11/11 19:47:12 Started transferring input files
+	Transferring to host: <128.142.132.103:9618?addrs=128.142.132.103-9618+[2001-1458-301-5a--100-5b]-9618&alias=b9g12p0948.cern.ch&noUDP&sock=slot1_4_2937_21d1_153323>
+...
+040 (13397304.000.000) 11/11 19:47:12 Finished transferring input files
+...
+001 (13397304.000.000) 11/11 19:47:12 Job executing on host: <128.142.132.103:9618?addrs=128.142.132.103-9618+[2001-1458-301-5a--100-5b]-9618&alias=b9g12p0948.cern.ch&noUDP&sock=startd_2453_21e7>
+	SlotName: slot1_4@b9g12p0948.cern.ch
+	CondorScratchDir = "/pool/condor/dir_4055845"
+	Cpus = 2
+	Disk = 8392891
+	GPUs = 0
+	Memory = 6000
+...
+006 (13397304.000.000) 11/11 19:47:21 Image size of job updated: 57724
+	57  -  MemoryUsage of job (MB)
+	57724  -  ResidentSetSize of job (KB)
+...
+006 (13397304.000.000) 11/11 19:47:59 Image size of job updated: 71576
+	57  -  MemoryUsage of job (MB)
+	58052  -  ResidentSetSize of job (KB)
+...
+040 (13397304.000.000) 11/11 19:47:59 Started transferring output files
+...
+040 (13397304.000.000) 11/11 19:47:59 Finished transferring output files
+...
+005 (13397304.000.000) 11/11 19:47:59 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:41, Sys 0 00:00:03  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:41, Sys 0 00:00:03  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	4063707  -  Run Bytes Sent By Job
+	6914027  -  Run Bytes Received By Job
+	4063707  -  Total Bytes Sent By Job
+	6914027  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :        0        2         2 
+	   Disk (KB)            :    43097  8388608   8392891 
+	   GPUs                 :                           0 
+	   Memory (MB)          :       57     6000      6000 
+	   TimeExecute (s)      :       47                    
+	   TimeSlotBusy (s)     :       48                    
+...
+036 (13397304.-01.000) 11/11 19:59:34 Cluster removed
+	Materialized 88 jobs from -1 items.	Complete
+...

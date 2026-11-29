@@ -1,0 +1,45 @@
+000 (13397305.268.000) 11/11 20:04:19 Job submitted from host: <188.185.8.79:9618?addrs=188.185.8.79-9618+[2001-1458-d00-63--100-23a]-9618&alias=bigbird26.cern.ch&noUDP&sock=schedd_2750_d988>
+...
+040 (13397305.268.000) 11/11 20:04:35 Started transferring input files
+	Transferring to host: <128.142.192.200:9618?addrs=128.142.192.200-9618+[2001-1458-301-56--100-44]-9618&alias=b9g18p0307.cern.ch&noUDP&sock=slot1_18_8345_8eac_165398>
+...
+040 (13397305.268.000) 11/11 20:04:36 Finished transferring input files
+...
+001 (13397305.268.000) 11/11 20:04:36 Job executing on host: <128.142.192.200:9618?addrs=128.142.192.200-9618+[2001-1458-301-56--100-44]-9618&alias=b9g18p0307.cern.ch&noUDP&sock=startd_7308_4235>
+	SlotName: slot1_18@b9g18p0307.cern.ch
+	CondorScratchDir = "/pool/condor/dir_533264"
+	Cpus = 2
+	Disk = 8396499
+	GPUs = 0
+	Memory = 6000
+...
+006 (13397305.268.000) 11/11 20:04:44 Image size of job updated: 55528
+	55  -  MemoryUsage of job (MB)
+	55528  -  ResidentSetSize of job (KB)
+...
+006 (13397305.268.000) 11/11 20:06:38 Image size of job updated: 63412
+	55  -  MemoryUsage of job (MB)
+	55644  -  ResidentSetSize of job (KB)
+...
+040 (13397305.268.000) 11/11 20:06:39 Started transferring output files
+...
+040 (13397305.268.000) 11/11 20:06:39 Finished transferring output files
+...
+005 (13397305.268.000) 11/11 20:06:39 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:01:56, Sys 0 00:00:04  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:01:56, Sys 0 00:00:04  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	4068580  -  Run Bytes Sent By Job
+	7130184  -  Run Bytes Received By Job
+	4068580  -  Total Bytes Sent By Job
+	7130184  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :        0        2         2 
+	   Disk (KB)            :    43344  8388608   8396499 
+	   GPUs                 :                           0 
+	   Memory (MB)          :       55     6000      6000 
+	   TimeExecute (s)      :      122                    
+	   TimeSlotBusy (s)     :      124                    
+...

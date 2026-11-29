@@ -1,0 +1,45 @@
+000 (13397305.004.000) 11/11 19:42:10 Job submitted from host: <188.185.8.79:9618?addrs=188.185.8.79-9618+[2001-1458-d00-63--100-23a]-9618&alias=bigbird26.cern.ch&noUDP&sock=schedd_2750_d988>
+...
+040 (13397305.004.000) 11/11 19:48:14 Started transferring input files
+	Transferring to host: <188.185.213.209:9618?addrs=188.185.213.209-9618+[2001-1458-303-1b--100-4d]-9618&alias=b9p28p2360.cern.ch&noUDP&sock=slot1_5_6985_5075_15796>
+...
+040 (13397305.004.000) 11/11 19:48:14 Finished transferring input files
+...
+001 (13397305.004.000) 11/11 19:48:14 Job executing on host: <188.185.213.209:9618?addrs=188.185.213.209-9618+[2001-1458-303-1b--100-4d]-9618&alias=b9p28p2360.cern.ch&noUDP&sock=startd_6556_72fc>
+	SlotName: slot1_5@b9p28p2360.cern.ch
+	CondorScratchDir = "/pool/condor/dir_298275"
+	Cpus = 2
+	Disk = 8391225
+	GPUs = 0
+	Memory = 6000
+...
+006 (13397305.004.000) 11/11 19:48:22 Image size of job updated: 70740
+	51  -  MemoryUsage of job (MB)
+	51940  -  ResidentSetSize of job (KB)
+...
+006 (13397305.004.000) 11/11 19:48:53 Image size of job updated: 70740
+	52  -  MemoryUsage of job (MB)
+	52908  -  ResidentSetSize of job (KB)
+...
+040 (13397305.004.000) 11/11 19:48:53 Started transferring output files
+...
+040 (13397305.004.000) 11/11 19:48:53 Finished transferring output files
+...
+005 (13397305.004.000) 11/11 19:48:54 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:32, Sys 0 00:00:05  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:32, Sys 0 00:00:05  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	4068587  -  Run Bytes Sent By Job
+	7130184  -  Run Bytes Received By Job
+	4068587  -  Total Bytes Sent By Job
+	7130184  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :        0        2         2 
+	   Disk (KB)            :    43344  8388608   8391225 
+	   GPUs                 :                           0 
+	   Memory (MB)          :       52     6000      6000 
+	   TimeExecute (s)      :       39                    
+	   TimeSlotBusy (s)     :       39                    
+...
