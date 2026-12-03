@@ -1,0 +1,521 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[left=17mm,right=17mm,top=19mm,bottom=17mm,headheight=13pt,headsep=6pt]{geometry}
+\usepackage[T1]{fontenc}
+
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,bm,booktabs,array,tabularx,graphicx,xcolor,microtype,enumitem,fancyhdr,hyperref,caption,lastpage}
+
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,
+  pdftitle={FCC-mue Higgs-pair differential analysis at 1 TeV},pdfauthor={Hamzeh Khanpour}}
+
+\definecolor{navy}{RGB}{27,55,83}
+\definecolor{inkgray}{RGB}{80,88,94}
+\definecolor{lightline}{RGB}{206,215,221}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\scriptsize\color{navy}FCC-$\mu$e: $hh\to4b$}
+\fancyhead[R]{\scriptsize\color{inkgray}$\sqrt{s}=1$ TeV}
+\fancyfoot[C]{\scriptsize\thepage\,/\,\pageref*{LastPage}}
+
+\renewcommand{\headrulewidth}{0.35pt}\renewcommand{\footrulewidth}{0pt}
+
+\setlength{\parskip}{3.1pt}\setlength{\parindent}{0pt}
+\setlist[itemize]{nosep,leftmargin=15pt,topsep=3pt}\setlist[enumerate]{nosep,leftmargin=17pt,topsep=3pt}
+\captionsetup{font=small,labelfont=bf,skip=4pt,hypcap=false}
+\newcommand{\kh}{\kappa_3}
+\newcommand{\sig}{\sigma_{HH}}
+\newcommand{\sfb}{\,\mathrm{fb}}
+\newcommand{\sectionline}[1]{\vspace{2pt}\noindent{\color{navy}\large\bfseries #1}\par\vspace{2pt}\hrule\vspace{5pt}}
+\newcommand{\subsectionline}[1]{\vspace{3pt}{\bfseries\color{navy}#1}\par\vspace{1pt}}
+\newcommand{\Pmu}{P_{\mu^+}}
+\newcommand{\brbb}{\mathcal B_{b\bar b}}
+\newcommand{\Fhat}{\widehat{\bm F}}
+\newcommand{\dsig}[1]{\frac{d\sigma}{d#1}}
+\newcommand{\fshape}[1]{\frac{1}{\sigma_{\rm valid}}\frac{d\sigma}{d#1}}
+
+\newcommand{\plotfig}[4][.385\textheight]{%
+\par\noindent\begin{minipage}{\linewidth}\centering
+\includegraphics[width=.98\linewidth,height=#1,keepaspectratio]{#2}\par
+\captionof{figure}{#3}\label{#4}\end{minipage}\par\vspace{2pt}}
+
+\newcommand{\plotcontext}{LO $hh\to b\bar b b\bar b$, $\sqrt{s}=1$ TeV, $P_{e^-}=0$, $C_V=C_{2V}=1$}
+
+
+\usepackage{comment}
+
+
+
+\begin{document}
+\thispagestyle{fancy}
+
+%{\color{navy}\LARGE\bfseries Differential Higgs-pair production\\[2pt]at an asymmetric $e^-\mu^+$ collider}\par
+
+{\color{navy}\large Higgs Self-Coupling and Angular Correlations at an Asymmetric \(e^-\mu^+\) Collider at \(\sqrt{s}=1\) TeV}\par
+
+%\vspace{2pt}
+%{\small Hamzeh Khanpour (AGH University of Krakow)\hfill 30 November 2026}\par
+%{\small\color{inkgray}Internal phenomenology note for discussion with Richard Ruiz; CERN v1.1 baseline results.}\par
+%\vspace{4pt}
+
+
+
+
+The benchmark reactions are: 
+
+\begin{align*}
+\mathrm{CC:}\quad&e^-\mu^+\to\nu_e\bar\nu_\mu\,hh\qquad (W^+W^-\to hh),\\[-2pt]
+\mathrm{NC:}\quad&e^-\mu^+\to e^-\mu^+\,hh\qquad (ZZ\to hh),\\[-2pt]
+&{\color{red}h_1\to b\bar b}, \qquad {\color{blue}h_2\to b\bar b}.
+\end{align*}
+
+
+The relevant terms in the specified phenomenological coupling slice may be written
+
+
+
+\begin{equation}
+\begin{split}
+\mathcal L\supset{}&m_W^2 W_\mu^+W^{-\mu}\!\left(\frac{2C_Vh}{v}+\frac{C_{2V}h^2}{v^2}\right)
++\frac{m_Z^2}{2}Z_\mu Z^\mu\!\left(\frac{2C_Vh}{v}+\frac{C_{2V}h^2}{v^2}\right)\\
+&-\kh\frac{m_h^2}{2v}h^3-\frac{m_b^{\mathrm{Yuk}}}{v}h\bar b b,
+\end{split}
+\label{eq:lag}
+\end{equation}
+
+
+
+where $v=(\sqrt{2}G_F)^{-1/2}\simeq246.2$ GeV, $C_V$ and $C_{2V}$ modify the single- and 
+double-Higgs gauge interactions, and $\kh \equiv\lambda_3/\lambda_3^{\rm SM}=C_3$. The scan 
+fixes $C_V=C_{2V}=1$, keeps the bottom Yukawa coupling at its card value, and varies only $C_3$. 
+With $\lambda_3^{\rm SM}=3m_h^2/v$, the $hhh$ Feynman rule is $-3i\kh m_h^2/v$. 
+The Standard Model (SM) point is $\kh=1$. The calculation uses \texttt{HHVBF\_UFO}, adopting the 
+coupling parameterization considered by ATLAS~\cite{ATLAS:2024HH}; this isolated deformation is not a complete SMEFT fit.
+The production is performed with MadGraph5\_aMC@NLO~\cite{MG5} and the restricted \texttt{HHVBF\_UFO}~\cite{ATLAS:2024HH}. 
+Events are followed by MadSpin~\cite{MadSpin} with \texttt{spinmode none} and \texttt{decay h > b b\textasciitilde{}}.
+
+
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}l l X@{}}\toprule
+Selection & Pairing & Requirements applied to all four bottom partons \\\midrule
+{\color{red}S0} & Truth & Inclusive $hh\to4b$, no additional acceptance requirements.\\
+S1 & Truth & $|\eta_b|<5$; both paired masses $110<m_{bb}<130$ GeV.\\
+{\color{blue}S2} & Reconstructed & $p_{T,b}>20$ GeV, $|\eta_b|<5$, $\Delta R_{ij}>0.4$ for all six pairs; both paired masses $110<m_{bb}<130$ GeV.\\ \bottomrule
+\end{tabularx}
+\end{center}
+
+
+
+The standard parton-level variables are
+
+
+
+\begin{equation*}
+p_T=\sqrt{p_x^2+p_y^2},\qquad
+\eta=-\ln\tan(\theta/2),\qquad
+\Delta R_{ij}=\sqrt{(\eta_i-\eta_j)^2+\Delta\phi_{ij}^2},
+\end{equation*}
+with the azimuthal difference wrapped into $(-\pi,\pi]$. Truth pairing uses the two PDG-25 Higgs mother 
+indices, each with one $b$ and one $\bar b$ daughter. Reconstructed pairing tests all three disjoint 
+charge-blind pairings of the four bottom partons and minimizes
+
+\begin{equation}
+\chi^2_{\rm pair}=\left(\frac{m_{ij}-m_h}{\sigma_m}\right)^2+
+\left(\frac{m_{kl}-m_h}{\sigma_m}\right)^2,\qquad \sigma_m=10\ \mathrm{GeV}.\label{eq:pair}
+\end{equation}
+
+
+
+
+
+
+
+\newpage
+\sectionline{$\kh$ dependence of observables}
+
+
+\plotfig{plots/E1/TOTAL/S0/O_Phi/P080_couplings_1.pdf}{\plotcontext; NC+CC, {\color{red}S0}, $\Pmu=80\%$.  }{fig:ophi-s0}
+
+\plotfig{plots/E1/TOTAL/S2/O_Phi/P080_couplings_1.pdf}{Same observable and beam configuration as Fig.~\ref{fig:ophi-s0}, after the {\color{blue}S2}  selection.}{fig:ophi-s2}
+
+
+
+
+\plotfig{plots/E1/TOTAL/S0/O_Theta/P080_couplings_1.pdf}{\plotcontext; NC+CC, {\color{red}S0}, $\Pmu=80\%$.}{fig:otheta-s0}
+
+\plotfig{plots/E1/TOTAL/S2/O_Theta/P080_couplings_1.pdf}{Same as Fig.~\ref{fig:otheta-s0} after {\color{blue}S2} selections.}{fig:otheta-s2}
+
+
+
+
+\plotfig{plots/E1/TOTAL/S0/cosPhi/P080_couplings_1.pdf}{\plotcontext;  NC+CC, {\color{red}S0}, $\Pmu=80\%$. }{fig:cosphi-s0}
+
+\plotfig{plots/E1/TOTAL/S2/cosPhi/P080_couplings_1.pdf}{Same as Fig.~\ref{fig:cosphi-s0} after {\color{blue}S2} selections.}{fig:cosphi-s2}
+
+
+
+
+\plotfig{plots/E1/TOTAL/S0/cosTheta/P080_couplings_1.pdf}{\plotcontext;  NC+CC, {\color{red}S0}, $\Pmu=80\%$. }{fig:costheta-s0}
+
+\plotfig{plots/E1/TOTAL/S2/cosTheta/P080_couplings_1.pdf}{Same as Fig.~\ref{fig:costheta-s0} after {\color{blue}S2} selections.}{fig:costheta-s2}
+
+
+
+
+
+\plotfig{plots/E1/TOTAL/S0/alpha12/P080_couplings_1.pdf}{\plotcontext;  NC+CC, {\color{red}S0}, $\Pmu=80\%$. }{fig:alpha12}
+
+\plotfig{plots/E1/TOTAL/S0/alpha34/P080_couplings_1.pdf}{Same as Fig.~\ref{fig:alpha12} but this time corresponding to the second-pair opening angle $\alpha_{34}$. }{fig:alpha34}
+
+
+
+\plotfig[.35\textheight]{plots/E1/TOTAL/S0/mHH/P080_couplings_1.pdf}{\plotcontext;  NC+CC, {\color{red}S0}, $\Pmu=80\%$. }{fig:mhh-s0}
+
+\plotfig[.35\textheight]{plots/E1/TOTAL/S2/mHH/P080_couplings_1.pdf}{Same as Fig.~\ref{fig:mhh-s0} but this time for the Higgs-pair mass after {\color{blue}S2}.}{fig:mhh-s2}
+
+
+
+\plotfig[.35\textheight]{plots/E1/TOTAL/S2/pT_HH/P080_couplings_1.pdf}{\plotcontext;  NC+CC, S2, $\Pmu=80\%$. $p_{T,HH}=\sqrt{P_x^2+P_y^2}$ in GeV. }{fig:pt}
+
+\plotfig[.35\textheight]{plots/E1/TOTAL/S2/yHH/P080_couplings_1.pdf}{Same as Fig.~\ref{fig:pt} but this time for the laboratory rapidity $y_{HH}$ after {\color{blue}S2}. }{fig:y}
+
+
+
+\newpage
+\sectionline{Polarization dependence of observables}
+
+\plotfig[.34\textheight]{plots/E1/TOTAL/S0/O_Phi/kp1_polarizations.pdf}{\plotcontext; TOTAL, {\color{red}S0}, $\kh=1$. The $O_\Phi$ distribution for all six $\mu^+$ polarizations. Left panel: absolute differential rate; right panel: unit-area shape.}{fig:ophi-pol}
+
+\plotfig[.34\textheight]{plots/E1/TOTAL/S0/O_Theta/kp1_polarizations.pdf}{Same as Fig.~\ref{fig:ophi-pol} but this time for the polarization scan for the $O_\Theta$ distribution. }{fig:otheta-pol}
+
+
+
+\newpage
+\sectionline{Polarization checks for the charged- and neutral-current }
+
+
+\plotfig[.34\textheight]{plots/E1/CC/S0/mHH/kp1_polarizations.pdf}{\plotcontext; CC, {\color{red}S0}, $\kh=1$. Six positive-muon polarizations. }{fig:cc-pol}
+
+\plotfig[.34\textheight]{plots/E1/NC/S0/mHH/kp1_polarizations.pdf}{Same as Fig.~\ref{fig:cc-pol} but this time for the NC comparison. }{fig:nc-pol}
+
+
+
+
+
+\begingroup\footnotesize
+\renewcommand{\refname}{\color{navy}References}
+
+\begin{thebibliography}{99}\setlength{\itemsep}{0pt}\setlength{\parsep}{0pt}
+	
+\bibitem{ATLAS:2024HH}
+G.~Aad \textit{et al.} (ATLAS Collaboration), ``Combination of Searches for Higgs Boson Pair Production in $pp$ Collisions at $\sqrt{s}=13$ TeV with the ATLAS Detector,'' Phys.\ Rev.\ Lett.\ \textbf{133}, 101801 (2024). \href{https://doi.org/10.1103/PhysRevLett.133.101801}{doi:10.1103/PhysRevLett.133.101801}.
+
+\bibitem{MG5}
+J.~Alwall \textit{et al.}, ``The automated computation of tree-level and next-to-leading order differential cross sections, and their matching to parton shower simulations,'' JHEP \textbf{07}, 079 (2014). \href{https://doi.org/10.1007/JHEP07(2014)079}{doi:10.1007/JHEP07(2014)079}.
+
+\bibitem{MadSpin}
+P.~Artoisenet, R.~Frederix, O.~Mattelaer and R.~Rietkerk, ``Automatic spin-entangled decays of heavy resonances in Monte Carlo simulations,'' JHEP \textbf{03}, 015 (2013). \href{https://doi.org/10.1007/JHEP03(2013)015}{doi:10.1007/JHEP03(2013)015}.
+
+\bibitem{PDG2025}
+Particle Data Group, ``Status of Higgs Boson Physics,'' Review of Particle Physics, 2025 update, Table 11.2. \href{https://pdg.lbl.gov/2025/reviews/rpp2025-rev-higgs-boson.pdf}{PDG Higgs review}.
+
+\end{thebibliography}
+
+
+
+
+\clearpage 
+
+%=============================================================
+
+%=============================================================
+
+The two reconstructed Higgs candidates are ordered according
+to their laboratory-frame energies,
+$E_{h_1}^{\mathrm{lab}}\geq E_{h_2}^{\mathrm{lab}}$.
+For correctly charge-identified Higgs decay pairs, the
+four-momenta are labelled as
+%
+\begin{equation}
+	h_1\to b(p_1)\bar b(p_2),
+	\qquad
+	h_2\to b(p_3)\bar b(p_4),
+\end{equation}
+%
+where $p_i=(E_i,\bm p_i)$ denotes the four-momentum of
+the corresponding bottom parton in the laboratory frame.
+
+The total four-momentum of the four-bottom system and its
+laboratory-frame flight direction are defined as
+%
+\begin{equation}
+	P_{4b}=\sum_{i=1}^{4}p_i=(E_{4b},\bm P_{4b}),
+	\qquad
+	\Fhat=\frac{\bm P_{4b}}{|\bm P_{4b}|},
+	\qquad
+	m_{HH}^{2}=P_{4b}^{2}.
+	\label{eq:4b}
+\end{equation}
+%
+The corresponding Higgs-pair invariant mass, transverse
+momentum and laboratory-frame rapidity are given by
+%
+\begin{equation}
+	m_{HH}=\sqrt{E_{4b}^{2}-|\bm P_{4b}|^{2}},
+	\qquad
+	p_{T,HH}=\sqrt{P_x^{2}+P_y^{2}},
+	\qquad
+	y_{HH}=\frac{1}{2}
+	\ln\left(\frac{E_{4b}+P_z}{E_{4b}-P_z}\right).
+\end{equation}
+
+%-------------------------------------------------------------
+
+%-------------------------------------------------------------
+
+The common rest frame of the Higgs-pair system
+(the hard $4b$ frame) is obtained by applying a
+rotation-free Lorentz boost to all four bottom-parton
+momenta, with
+%
+\begin{equation}
+	\bm\beta=\frac{\bm P_{4b}}{E_{4b}},
+	\qquad
+	\gamma=\frac{1}{\sqrt{1-|\bm\beta|^{2}}}.
+\end{equation}
+%
+The transformed energy and three-momentum of each
+bottom parton are
+%
+\begin{align}
+	E_i^*
+	&=\gamma\left(E_i-\bm\beta\cdot\bm p_i\right),
+	\nonumber\\
+	\bm p_i^*
+	&=\bm p_i+
+	\left[
+	\frac{\gamma-1}{\beta^{2}}
+	(\bm\beta\cdot\bm p_i)
+	-\gamma E_i
+	\right]\bm\beta.
+	\label{eq:boost}
+\end{align}
+%
+Consequently, the total four-momentum in this frame satisfies
+%
+\begin{equation}
+	\sum_{i=1}^{4}p_i^*=(m_{HH},\bm 0).
+\end{equation}
+%
+The direction $\Fhat$ is retained from the laboratory frame
+and compared with the rest-frame vectors expressed in the
+same unrotated coordinate axes. In particular, $\Fhat$
+is the flight direction of the complete Higgs-pair system,
+rather than the flight direction of an individual Higgs boson.
+
+%-------------------------------------------------------------
+
+%-------------------------------------------------------------
+
+The unit three-momentum directions of the four bottom
+partons in the common $4b$ rest frame are defined as
+%
+\begin{equation}
+	\bm u_i=\frac{\bm p_i^*}{|\bm p_i^*|},
+	\qquad i=1,2,3,4.
+\end{equation}
+%
+The vectors perpendicular to the two Higgs decay planes
+are constructed from the corresponding cross products:
+%
+\begin{equation}
+	\bm q_{12}
+	=\bm u_1\times\bm u_2
+	=\frac{\bm p_1^*\times\bm p_2^*}
+	{|\bm p_1^*||\bm p_2^*|},
+	\qquad
+	\bm q_{34}
+	=\bm u_3\times\bm u_4
+	=\frac{\bm p_3^*\times\bm p_4^*}
+	{|\bm p_3^*||\bm p_4^*|}.
+\end{equation}
+%
+These vectors are not unit normals. The corresponding
+normalized decay-plane normals are defined by
+%
+\begin{equation}
+	\boxed{
+		\widehat{\bm n}_{12}
+		=\frac{\bm q_{12}}{|\bm q_{12}|}
+	},
+	\qquad
+	\boxed{
+		\widehat{\bm n}_{34}
+		=\frac{\bm q_{34}}{|\bm q_{34}|}
+	}.
+	\label{eq:normalized-normals}
+\end{equation}
+%
+The normalized vectors are defined whenever the corresponding
+cross-product magnitudes are nonzero.
+
+%-------------------------------------------------------------
+
+%-------------------------------------------------------------
+
+Following the proposed angular-correlation construction,
+the raw azimuthal and polar observables are defined as
+%
+\begin{equation}
+	\boxed{
+		O_\Phi=\bm q_{12}\cdot\bm q_{34}
+	},
+	\qquad
+	\boxed{
+		O_\Theta=\bm q_{12}\cdot\Fhat
+	}.
+	\label{eq:richard}
+\end{equation}
+%
+For comparison, the conventional normalized angular
+observables are
+%
+\begin{equation}
+	\boxed{
+		\cos\Phi=
+		\widehat{\bm n}_{12}\cdot\widehat{\bm n}_{34}
+	},
+	\qquad
+	\boxed{
+		\cos\Theta=
+		\widehat{\bm n}_{12}\cdot\Fhat
+	}.
+	\label{eq:unitnormal}
+\end{equation}
+%
+Here, $\Phi$ is the angle between the two oriented
+decay-plane normals, while $\Theta$ is the angle between
+the first decay-plane normal and the laboratory-frame
+flight direction of the Higgs-pair system.
+
+All four observables are dimensionless and satisfy
+%
+\begin{equation}
+	-1\leq O_\Phi,\ O_\Theta,\ \cos\Phi,\ \cos\Theta\leq 1.
+\end{equation}
+
+%-------------------------------------------------------------
+
+%-------------------------------------------------------------
+
+The opening angles between the two bottom partons
+originating from each Higgs candidate, evaluated in the
+common $4b$ rest frame, are defined as
+%
+\begin{equation}
+	\alpha_{12}
+	=\arccos\left(\bm u_1\cdot\bm u_2\right),
+	\qquad
+	\alpha_{34}
+	=\arccos\left(\bm u_3\cdot\bm u_4\right),
+	\qquad
+	0\leq\alpha_{12},\alpha_{34}\leq\pi.
+\end{equation}
+%
+Since the individual momentum directions are normalized,
+%
+\begin{equation}
+	|\bm q_{12}|=\sin\alpha_{12},
+	\qquad
+	|\bm q_{34}|=\sin\alpha_{34}.
+\end{equation}
+%
+It follows that
+%
+\begin{equation}
+	\bm q_{12}
+	=\sin\alpha_{12}\,\widehat{\bm n}_{12},
+	\qquad
+	\bm q_{34}
+	=\sin\alpha_{34}\,\widehat{\bm n}_{34}.
+\end{equation}
+%
+Substituting these expressions into Eq.~\eqref{eq:richard}
+gives the central relationships
+%
+\begin{equation}
+	\boxed{
+		O_\Phi=
+		\sin\alpha_{12}\sin\alpha_{34}\cos\Phi
+	},
+	\qquad
+	\boxed{
+		O_\Theta=
+		\sin\alpha_{12}\cos\Theta
+	}.
+	\label{eq:identities}
+\end{equation}
+%
+These expressions demonstrate that $O_\Phi$ and $O_\Theta$
+retain information about both the orientation of the Higgs
+decay planes and the opening angles of the corresponding
+bottom-parton pairs. Consequently, they may exhibit a
+different dependence on $\kappa_3$ from the conventional
+normalized angular observables.
+
+
+
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}l l l X@{}}\toprule
+Observable & Frame & Binning (range; bins) & Definition / physical meaning\\\midrule
+$O_\Phi$ & $4b$ & $[-1,1]$; 40 & $\bm q_{12}\cdot\bm q_{34}$,  azimuthal product\\
+$O_\Theta$ & $4b$ + lab axis & $[-1,1]$; 40 & $\bm q_{12}\cdot\Fhat$,  polar projection\\
+$\cos\Phi$ & $4b$ & $[-1,1]$; 40 & $\widehat{\bm n}_{12}\cdot\widehat{\bm n}_{34}$\\
+$\cos\Theta$ & $4b$ + lab axis & $[-1,1]$; 40 & $\widehat{\bm n}_{12}\cdot\Fhat$\\
+$\alpha_{12}$ & $4b$ & $[0,\pi]$ rad; 40 & First Higgs daughter opening angle\\
+$\alpha_{34}$ & $4b$ & $[0,\pi]$ rad; 40 & Second Higgs daughter opening angle\\
+$m_{HH}$ & Invariant & $[240,2000]$ GeV; 44 & $\sqrt{P_{4b}^2}$, Higgs-pair mass\\
+$p_{T,HH}$ & Lab & $[0,1000]$ GeV; 40 & $\sqrt{P_x^2+P_y^2}$, recoil\\
+$y_{HH}$ & Lab & $[-8,8]$; 48 & $\frac12\ln[(E_{4b}+P_z)/(E_{4b}-P_z)]$\\\bottomrule
+\end{tabularx}
+\end{center}
+
+
+
+
+\end{document}
+
+
+
+
+
+
+\newpage
+\sectionline{18. Full coupling--polarization scan: $O_\Phi$}
+
+
+The E1 heatmaps complement the focused overlays: each row block corresponds to a fixed polarization and covers the full 23-point $\kh$ scan. The left column gives the absolute differential rate; the right is the normalized-shape ratio to the SM at that polarization. A large absolute rate at an extreme coupling need not imply a proportionately large shape difference near the SM.
+\plotfig[.79\textheight]{plots/E1/TOTAL/S0/O_Phi/all_couplings_polarizations.pdf}{\plotcontext; TOTAL, S0. Complete $O_\Phi$ scan over 23 couplings and six $P$ values. The coupling axis is categorical; each color scale is local to its panel. Masked ratio cells are not interpreted as zero physical rates.}{fig:ophi-map}
+
+
+
+\newpage
+\sectionline{19. Full coupling--polarization scan: $O_\Theta$}
+
+
+The raw polar map probes the full range of hypotheses beyond the seven curves selected for the focused overlays. The production-dependent projection and opening magnitude can vary nonlinearly with the coupling after shape normalization. The six polarization blocks should be compared with their own color bars, because the original plot uses individual color scales.
+\plotfig[.79\textheight]{plots/E1/TOTAL/S0/O_Theta/all_couplings_polarizations.pdf}{\plotcontext; TOTAL, S0. Complete $O_\Theta$ scan. Absolute differential cross sections (left) and normalized-shape ratios to the SM at matching $P$ (right). Independent linear scales require care near unity.}{fig:otheta-map}
+
+
+
+\newpage
+\sectionline{20. Full coupling--polarization scan: $m_{HH}$}
+
+
+The invariant-mass map makes the near-threshold region and coupling dependence particularly apparent. The large rates at some extreme $\kh$ values dominate the absolute scale. A dedicated near-SM map using $0.8,0.9,1,1.1,1.2$ or the full dense near-SM grid, with a ratio scale centred at unity, is a priority for the final publication presentation. Sparse outlying tail ratios should not be overinterpreted.
+\plotfig[.79\textheight]{plots/E1/TOTAL/S0/mHH/all_couplings_polarizations.pdf}{\plotcontext; TOTAL, S0. Full coupling and polarization dependence of $m_{HH}$. Left: fb/GeV; right: normalized-shape ratio. Empty SM-denominator regions and large relative tail fluctuations require numerical-statistics checks.}{fig:mhh-map}
+
+
+
+

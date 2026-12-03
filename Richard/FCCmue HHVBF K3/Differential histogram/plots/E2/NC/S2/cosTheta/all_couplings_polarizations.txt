@@ -1,0 +1,1 @@
+FCC-mue | sqrt(s)=2 TeV | NC | S2. Every available coupling and polarization is shown; the coupling axis is categorical. Empty cells indicate missing samples or zero SM denominators.

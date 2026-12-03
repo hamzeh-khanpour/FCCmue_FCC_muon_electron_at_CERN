@@ -1,0 +1,1 @@
+FCC-mue | sqrt(s)=2 TeV | NC | S1 | P=60%. Bands combine finite-event and integration uncertainties as independent. Ratios use the SM at the same polarization; undefined denominators are masked. Unit-area shapes use valid in-range bins.

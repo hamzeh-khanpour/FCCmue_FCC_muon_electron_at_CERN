@@ -1,0 +1,602 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[left=17mm,right=17mm,top=19mm,bottom=17mm,headheight=13pt,headsep=6pt]{geometry}
+\usepackage[T1]{fontenc}
+
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,bm,booktabs,array,tabularx,graphicx,xcolor,microtype,enumitem,fancyhdr,hyperref,caption,lastpage}
+
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,
+  pdftitle={FCC-mue Higgs-pair differential analysis at 1 TeV},pdfauthor={Hamzeh Khanpour}}
+\definecolor{navy}{RGB}{27,55,83}\definecolor{inkgray}{RGB}{80,88,94}\definecolor{lightline}{RGB}{206,215,221}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\scriptsize\color{navy}FCC-$\mu$e: $hh\to4b$ differential analysis}
+\fancyhead[R]{\scriptsize\color{inkgray}$\sqrt{s}=1$ TeV \;|\; v1.1}
+\fancyfoot[C]{\scriptsize\thepage\,/\,\pageref*{LastPage}}
+\renewcommand{\headrulewidth}{0.35pt}\renewcommand{\footrulewidth}{0pt}
+\setlength{\parskip}{3.1pt}\setlength{\parindent}{0pt}
+\setlist[itemize]{nosep,leftmargin=15pt,topsep=3pt}\setlist[enumerate]{nosep,leftmargin=17pt,topsep=3pt}
+\captionsetup{font=small,labelfont=bf,skip=4pt,hypcap=false}
+\newcommand{\kh}{\kappa_3}
+\newcommand{\sig}{\sigma_{HH}}
+\newcommand{\sfb}{\,\mathrm{fb}}
+\newcommand{\sectionline}[1]{\vspace{2pt}\noindent{\color{navy}\large\bfseries #1}\par\vspace{2pt}\hrule\vspace{5pt}}
+\newcommand{\subsectionline}[1]{\vspace{3pt}{\bfseries\color{navy}#1}\par\vspace{1pt}}
+\newcommand{\Pmu}{P_{\mu^+}}
+\newcommand{\brbb}{\mathcal B_{b\bar b}}
+\newcommand{\Fhat}{\widehat{\bm F}}
+\newcommand{\dsig}[1]{\frac{d\sigma}{d#1}}
+\newcommand{\fshape}[1]{\frac{1}{\sigma_{\rm valid}}\frac{d\sigma}{d#1}}
+\newcommand{\plotfig}[4][.385\textheight]{%
+  \par\noindent\begin{minipage}{\linewidth}\centering
+  \includegraphics[width=.98\linewidth,height=#1,keepaspectratio]{#2}\par
+  \captionof{figure}{#3}\label{#4}\end{minipage}\par\vspace{2pt}}
+\newcommand{\plotcontext}{LO $hh\to b\bar b b\bar b$, $\sqrt{s}=1$ TeV, $P_{e^-}=0$, $C_V=C_{2V}=1$}
+
+
+
+
+\begin{document}
+\thispagestyle{fancy}
+{\color{navy}\LARGE\bfseries Differential Higgs-pair production\\[2pt]
+at an asymmetric $e^-\mu^+$ collider}\par
+{\color{navy}\large Higgs self-coupling and angular correlations at $\sqrt{s}=1$ TeV}\par
+\vspace{2pt}
+{\small Hamzeh Khanpour (AGH University of Krakow)\hfill 30 November 2026}\par
+{\small\color{inkgray}Internal phenomenology note for discussion with Richard Ruiz; CERN v1.1 baseline results.}\par
+\vspace{4pt}
+
+
+
+
+\sectionline{1. Motivation and theoretical framework}
+
+Higgs-pair production probes the trilinear Higgs self-interaction, one of the central ingredients of the electroweak symmetry-breaking potential. In this study, electroweak vector-boson fusion (VBF) in asymmetric electron--antimuon collisions is investigated through the dependence of both the rate and the differential event kinematics on the trilinear coupling. The present note extends the previous inclusive coupling--polarization study to the $4b$ final state, with emphasis on the decay-plane observables proposed by Richard Ruiz.
+
+The benchmark reactions are
+
+\begin{align*}
+\mathrm{CC:}\quad&e^-\mu^+\to\nu_e\bar\nu_\mu\,hh\qquad (W^+W^-\to hh),\\[-2pt]
+\mathrm{NC:}\quad&e^-\mu^+\to e^-\mu^+\,hh\qquad (ZZ\to hh),\\[-2pt]
+&h_1\to b\bar b,\qquad h_2\to b\bar b.
+\end{align*}
+The relevant terms in the specified phenomenological coupling slice may be written
+\begin{equation}
+\begin{split}
+\mathcal L\supset{}&m_W^2 W_\mu^+W^{-\mu}\!\left(\frac{2C_Vh}{v}+\frac{C_{2V}h^2}{v^2}\right)
++\frac{m_Z^2}{2}Z_\mu Z^\mu\!\left(\frac{2C_Vh}{v}+\frac{C_{2V}h^2}{v^2}\right)\\
+&-\kh\frac{m_h^2}{2v}h^3-\frac{m_b^{\mathrm{Yuk}}}{v}h\bar b b,
+\end{split}
+\label{eq:lag}
+\end{equation}
+where $v=(\sqrt{2}G_F)^{-1/2}\simeq246.2$ GeV, $C_V$ and $C_{2V}$ modify the single- and double-Higgs gauge interactions, and $\kh\equiv\lambda_3/\lambda_3^{\rm SM}=C_3$. The scan fixes $C_V=C_{2V}=1$, keeps the bottom Yukawa coupling at its card value, and varies only $C_3$. With $\lambda_3^{\rm SM}=3m_h^2/v$, the $hhh$ Feynman rule is $-3i\kh m_h^2/v$. The Standard Model (SM) point is $\kh=1$. The calculation uses \texttt{HHVBF\_UFO}, adopting the coupling parameterization considered by ATLAS~\cite{ATLAS:2024HH}; this isolated deformation is not a complete SMEFT fit.
+
+
+\subsectionline{Interference and the equal-rate ambiguity}
+
+The full tree amplitudes include Higgs exchange, gauge exchange and the quartic $hhVV$ contact interaction. With the other couplings fixed, $\mathcal M(\kh)=\mathcal M_0+\kh\mathcal M_\lambda$. Consequently the absolute rate in any fixed bin $i$ has the form
+\begin{equation}
+r_i(\kh)=A_i\kh^2+B_i\kh+C_i,
+\qquad \sigma(\kh)=A\kh^2+B\kh+C .\label{eq:quadratic}
+\end{equation}
+Here $A_i$ and $C_i$ are the squared contributions from $\mathcal M_\lambda$ and $\mathcal M_0$, and $B_i$ is their interference. At this order with fixed cuts and branching normalization, $A_i,C_i\geq0$ and $|B_i|\leq2\sqrt{A_i C_i}$. For $A>0$, destructive interference gives a minimum at $\kh^{\rm min}=-B/(2A)$ and an alternative inclusive SM-rate solution $\kh^{\rm alt}=2\kh^{\rm min}-1$. Differential information can distinguish rate-degenerate hypotheses; normalized-bin fractions are ratios of quadratics, not quadratics themselves.
+
+
+
+\newpage
+\sectionline{2. Collider and Monte Carlo setup}
+
+\subsectionline{The exact 1 TeV benchmark}
+For head-on relativistic beams, $\sqrt{s}\simeq 2\sqrt{E_{e^-}E_{\mu^+}}=1000$ GeV. The E1 configuration is fixed throughout this note; no other centre-of-mass energy is considered.
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}l X@{}}\toprule
+Parameter & E1 configuration (v1.1)\\\midrule
+Electron, beam 1 ($+z$) & $E_{e^-}=125$ GeV, $P_{e^-}=0$\\
+Antimuon, beam 2 ($-z$) & $E_{\mu^+}=2000$ GeV, $\Pmu=0,20,40,60,80,100\%$\\
+Centre-of-mass energy & $\sqrt{s}=1$ TeV; no beam PDFs ($\mathrm{lpp1}=\mathrm{lpp2}=0$)\\
+Mass inputs & $m_h=125$, $m_b=m_b^{\rm Yuk}=4.7$ GeV; $m_Z=91.188$, $m_W=80.419$ GeV\\
+Couplings / scale & $C_V=C_{2V}=1$; $C_3=\kh$; $\mu_R=125$ GeV (fixed)\\
+Electroweak inputs & $\alpha_{\rm EW}^{-1}=132.507$, $G_F=1.16639\times10^{-5}\,\mathrm{GeV}^{-2}$\\
+Production model & MadGraph5\_aMC@NLO 3.6.4, LO electroweak; restricted \texttt{HHVBF\_UFO}\\
+Decay / physical normalization & MadSpin on-shell scalar decays; $\brbb=0.582$ fixed (SM)\\\bottomrule
+\end{tabularx}
+\end{center}
+The longitudinal polarization is defined by $\Pmu=(N_R-N_L)/(N_R+N_L)$, so $\Pmu=+1$ denotes a right-handed antimuon beam. For fixed electron polarization,
+\begin{equation}
+\sigma(P)=\frac{1+P}{2}\sigma_R+\frac{1-P}{2}\sigma_L,
+\quad P=\Pmu.\label{eq:polarization}
+\end{equation}
+The charged-current antimuon helicity selection gives $\sigma_L\simeq0$ in the massless limit; therefore $\sigma_{\rm CC}(P)\simeq(1+P)\sigma_{\rm CC}(0)$. The neutral-current contribution involves both chiral couplings. Eq.~\eqref{eq:polarization} also applies to each fixed absolute differential bin. Pure rescaling of a single helicity amplitude leaves the normalized shape unchanged.
+
+\subsectionline{Production and decay chain}
+
+The production is performed with MadGraph5\_aMC@NLO~\cite{MG5} and the restricted \texttt{HHVBF\_UFO} (runtime name \texttt{HHVBF\_UFO\_FCCmue-fccmue})~\cite{Internal}. The stable-Higgs process cards contain the full restricted tree processes, with four matrix-element diagrams per channel:
+\begin{quote}\small\ttfamily
+generate e- mu+ > ve vm\textasciitilde{} h h QCD=0 QED=4 CV=2 C2V=1 C3=1\\
+generate e- mu+ > e- mu+ h h QCD=0 QED=4 CV=2 C2V=1 C3=1
+\end{quote}
+The process-card coupling orders restrict insertions; they are not physical coupling values (in particular CV=2 is not $C_V=2$). The distinct final states CC and NC are summed incoherently. Stable $hh$ events are followed by MadSpin~\cite{MadSpin} with \texttt{spinmode none} and \texttt{decay h > b b\textasciitilde{}}: both Higgs decays are independent on-shell scalar decays. Separate direct-decay pilot samples under the historical width/Yukawa convention validate the factorized procedure; their raw generator rates are not the reported physical $4b$ rates. The runtime Higgs width $0.006382339$ GeV is historical, not a new SM-width prediction.
+
+
+
+\subsectionline{Coupling grid and configured statistics}
+
+\begin{equation*}
+\kh\in\{-10,-5,-3,-2,-1,0,0.1,0.5,0.7,0.8,0.9,1,1.1,1.2,1.3,1.5,1.9,2,3,4,5,7,10\}.
+\end{equation*}
+
+For E1 alone there are $2\times23\times6=276$ physical production configurations, each with a target of $10^5$ events, i.e. $27.6$ million requested events. TOTAL is derived and not generated separately; stable and corresponding decayed events are the same production statistics. CERN LXPLUS/HTCondor production and event-level LHE analysis underpin the plots. The plotting receipt confirms complete E1 figure coverage; the final per-job production manifest is required for independent confirmation of actual counts.
+
+\newpage
+\sectionline{3. Selections and Higgs reconstruction}
+All requirements below refer to bottom partons in the laboratory frame. The $4b$ signal is idealized: no shower, jet clustering, detector response, b-tag efficiency or background model is included. No additional recoil-lepton veto or tagging-jet VBF cut is imposed in these selections.
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}l l X@{}}\toprule
+Selection & Pairing & Requirements applied to all four bottom partons unless stated\\\midrule
+S0 & Truth & Inclusive $hh\to4b$, no additional acceptance requirements.\\
+S1 & Truth & $|\eta_b|<5$; both paired masses $110<m_{bb}<130$ GeV.\\
+S2 & Reconstructed & $p_{T,b}>20$ GeV, $|\eta_b|<5$, $\Delta R_{ij}>0.4$ for all six pairs; both paired masses $110<m_{bb}<130$ GeV.\\
+S2\_truth & Truth & Same cuts as S2, with true Higgs pairing.\\
+S2\_central & Reconstructed & Same cuts as S2, except $|\eta_b|<2.5$.\\\bottomrule
+\end{tabularx}
+\end{center}
+The standard parton-level variables are
+\begin{equation*}
+p_T=\sqrt{p_x^2+p_y^2},\qquad
+\eta=-\ln\tan(\theta/2),\qquad
+\Delta R_{ij}=\sqrt{(\eta_i-\eta_j)^2+\Delta\phi_{ij}^2},
+\end{equation*}
+with the azimuthal difference wrapped into $(-\pi,\pi]$. Truth pairing uses the two PDG-25 Higgs mother indices, each with one $b$ and one $\bar b$ daughter. Reconstructed pairing tests all three disjoint charge-blind pairings of the four bottom partons and minimizes
+\begin{equation}
+\chi^2_{\rm pair}=\left(\frac{m_{ij}-m_h}{\sigma_m}\right)^2+
+\left(\frac{m_{kl}-m_h}{\sigma_m}\right)^2,\qquad \sigma_m=10\ \mathrm{GeV}.\label{eq:pair}
+\end{equation}
+Ties are resolved deterministically; the ambiguity and correctness are recorded in the analysis statistics. In the on-shell idealized sample the mass windows are largely consistency checks, not a realistic model of the experimental mass resolution. The paired Higgs with larger reconstructed laboratory energy is $h_1$; the other is $h_2$. The daughters are oriented $b$ first, $\bar b$ second when the pair has opposite bottom charges. Same-sign reconstructed pairs cannot supply the corresponding signed normal orientation and invalidate the relevant signed observable, rather than being assigned a spurious value.
+
+
+
+
+\sectionline{4. Common four-bottom rest frame}
+
+
+Label the first pair $(p_1,p_2)$ and the second $(p_3,p_4)$ in laboratory coordinates. Form the total four-vector and its lab direction:
+\begin{equation}
+P_{4b}=\sum_{i=1}^4p_i=(E_{4b},\bm P_{4b}),\qquad
+\Fhat=\frac{\bm P_{4b}}{|\bm P_{4b}|},\qquad m_{HH}^2=P_{4b}^2.\label{eq:4b}
+\end{equation}
+The common rest frame (the hard $4b$ frame) is attained using the 
+rotation-free Lorentz boost with $\bm\beta=\bm P_{4b}/E_{4b}$, $\gamma=(1-\bm\beta^2)^{-1/2}$:
+\begin{align}
+E_i^*&=\gamma(E_i-\bm\beta\cdot\bm p_i),\nonumber\\
+\bm p_i^*&=\bm p_i+\left[\frac{\gamma-1}{\beta^2}(\bm\beta\cdot\bm p_i)-\gamma E_i\right]\bm\beta .\label{eq:boost}
+\end{align}
+Thus $\sum_i p_i^*=(m_{HH},\bm 0)$. The direction $\Fhat$ is retained from the laboratory and compared with rest-frame vectors expressed in the unrotated axes. It is not a separately boosted four-vector or the individual Higgs flight axis. This precise mixed-reference convention is part of Richard's definition. A vanishing laboratory flight direction makes the polar observables undefined; it does not invalidate the relative decay-plane azimuth.
+
+
+
+\newpage
+\sectionline{5. Richard's raw observables and conventional angles}
+
+
+Richard's requested construction is applied to all four daughter momenta in the common rest frame. Define unit daughter directions $\bm u_i=\bm p_i^*/|\bm p_i^*|$ and the cross products
+\begin{equation}
+\bm q_{12}=\bm u_1\times\bm u_2
+=\frac{\bm p_1^*\times\bm p_2^*}{|\bm p_1^*||\bm p_2^*|},\qquad
+\bm q_{34}=\bm u_3\times\bm u_4.
+\end{equation}
+These cross products are \emph{not} unit normals. The two requested scalar products are
+\begin{equation}
+\boxed{O_\Phi=\bm q_{12}\cdot\bm q_{34}},\qquad
+\boxed{O_\Theta=\bm q_{12}\cdot\Fhat}.\label{eq:richard}
+\end{equation}
+Richard called these quantities $\cos\Phi$ and $\cos\Theta$ in the original request. We retain $O_\Phi,O_\Theta$ to distinguish the raw products from the conventional unit-normal projections.
+
+The latter use $\widehat{\bm n}_{12}=\bm q_{12}/|\bm q_{12}|$, and similarly for $34$, and are defined as
+\begin{equation}
+\cos\Phi=\widehat{\bm n}_{12}\cdot\widehat{\bm n}_{34},\qquad
+\cos\Theta=\widehat{\bm n}_{12}\cdot\Fhat .\label{eq:unitnormal}
+\end{equation}
+The opening angles in the common rest frame are $\alpha_{12}=\arccos(\bm u_1\cdot\bm u_2)$ and $\alpha_{34}=\arccos(\bm u_3\cdot\bm u_4)$. Since $|\bm q_{ij}|=\sin\alpha_{ij}$, the two central identities are
+\begin{equation}
+\boxed{O_\Phi=\sin\alpha_{12}\sin\alpha_{34}\cos\Phi},\qquad
+\boxed{O_\Theta=\sin\alpha_{12}\cos\Theta}.\label{eq:identities}
+\end{equation}
+The raw quantities retain the opening-angle factors; this is the reason they can carry production-kinematics sensitivity even when a conventional unit-normal angle is insensitive to $\kh$. Interchanging $b$ and $\bar b$ within a pair reverses its oriented normal. Ideal b tagging does not guarantee charge identification; charge-agnostic folded variants $|O_\Phi|,|O_\Theta|,|\cos\Phi|,|\cos\Theta|$ are available in the analysis schema but are not in the default focused plot set. Nonzero daughter directions with zero cross product give a valid raw zero, but no unit normal; undefined quantities are tracked separately.
+
+
+
+\subsectionline{Summary of the nine plotted observables and binning}
+
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}l l l X@{}}\toprule
+Observable & Frame & Binning (range; bins) & Definition / physical meaning\\\midrule
+$O_\Phi$ & $4b$ & $[-1,1]$; 40 & $\bm q_{12}\cdot\bm q_{34}$, raw azimuthal product\\
+$O_\Theta$ & $4b$ + lab axis & $[-1,1]$; 40 & $\bm q_{12}\cdot\Fhat$, raw polar projection\\
+$\cos\Phi$ & $4b$ & $[-1,1]$; 40 & $\widehat{\bm n}_{12}\cdot\widehat{\bm n}_{34}$\\
+$\cos\Theta$ & $4b$ + lab axis & $[-1,1]$; 40 & $\widehat{\bm n}_{12}\cdot\Fhat$\\
+$\alpha_{12}$ & $4b$ & $[0,\pi]$ rad; 40 & First Higgs daughter opening angle\\
+$\alpha_{34}$ & $4b$ & $[0,\pi]$ rad; 40 & Second Higgs daughter opening angle\\
+$m_{HH}$ & Invariant & $[240,2000]$ GeV; 44 & $\sqrt{P_{4b}^2}$, Higgs-pair mass\\
+$p_{T,HH}$ & Lab & $[0,1000]$ GeV; 40 & $\sqrt{P_x^2+P_y^2}$, recoil\\
+$y_{HH}$ & Lab & $[-8,8]$; 48 & $\frac12\ln[(E_{4b}+P_z)/(E_{4b}-P_z)]$\\\bottomrule
+\end{tabularx}
+\end{center}
+The first mass bin $[240,280]$ GeV straddles the physical $2m_h\simeq250$ GeV threshold; it should not be read as evidence of events below threshold. Broad display ranges are common numerical bin definitions, not physical support at this energy.
+
+
+
+
+\newpage
+\sectionline{6. Analytical expectations for scalar decays}
+
+\subsectionline{Relative decay-plane azimuth: an inclusive control}
+
+In the narrow-width factorized scalar-decay limit, each Higgs decays isotropically in its own rest frame. The two Higgs momenta in the common $hh$ rest frame are back-to-back; at fixed nondegenerate production kinematics, independent uniform decay azimuths give independent orientations of the two transverse plane normals around the Higgs axis. The relative angle $\Phi=\arccos(\widehat{\bm n}_{12}\cdot\widehat{\bm n}_{34})$ is uniform on $[0,\pi]$ before acceptance:
+\begin{equation*}
+\frac{1}{N}\frac{dN}{d\Phi}=\frac{1}{\pi},\qquad
+x=\cos\Phi,\qquad
+\left|\frac{d\Phi}{dx}\right|=\frac{1}{\sqrt{1-x^2}}.
+\end{equation*}
+Therefore
+\begin{equation}
+\boxed{\frac{1}{N}\frac{dN}{dx}=\frac{1}{\pi\sqrt{1-x^2}},\quad -1<x<1},\qquad
+p_i=\frac{\arcsin x_{i+1}-\arcsin x_i}{\pi}.\label{eq:arcsine}
+\end{equation}
+The bin-integrated expression is finite even at the endpoints. With bin width $0.05$, the outermost-bin mean density is about $2.02$, compared with $1/\pi\simeq0.318$ at the centre. The U-shaped $\cos\Phi$ spectra are thus a Jacobian effect. Relative azimuthal shape stability under a CP-even $\kh$ variation is expected and is a useful scalar-decay validation rather than a failure of sensitivity. Cuts may modify this distribution.
+
+
+
+\subsectionline{Why Richard's raw products need not follow the arcsine shape}
+
+Let $a=\sin\alpha_{12}\sin\alpha_{34}\geq0$. For a fixed $a>0$, $O_\Phi=a\cos\Phi$ has the conditional density
+\begin{equation}
+f(x\mid a)=\frac{1}{\pi\sqrt{a^2-x^2}},\quad |x|<a;
+\qquad f(x)=\int_{|x|}^{1}da\,g(a)f(x\mid a).\label{eq:mixture}
+\end{equation}
+Here $g(a)$ denotes the opening-magnitude distribution under inclusive independent scalar decays. Zero $a$ contributes at zero if present. Changes of the production spectrum change $g(a)$ and hence the normalized $O_\Phi$ distribution. A central enhancement can originate entirely from geometry and boost, without any new CP-odd or spin correlation.
+
+For the polar projection let $\widehat{\bm h}$ be the first Higgs flight axis in the common frame. The unit normal is transverse to $\widehat{\bm h}$. At fixed production geometry define $b=\sqrt{1-(\Fhat\cdot\widehat{\bm h})^2}$. The projection $\cos\Theta=b\cos\psi$ involves a uniform decay azimuth $\psi$ under the same inclusive assumptions; $O_\Theta$ additionally includes $\sin\alpha_{12}$. Averaging over the production geometry and opening magnitudes does not give a universal flat polar spectrum. These are not ordinary single-Higgs polar helicity angles.
+
+
+
+\subsectionline{Opening angles, invariant mass and rapidity}
+
+
+For on-shell Higgs bosons in the $hh$ frame, $\gamma_h=m_{HH}/(2m_h)$ and $\beta_h^2=1-\gamma_h^{-2}$. For negligible $m_b$, writing $u=\cos\theta_b^*$ for a daughter in the \emph{parent} rest frame gives $E_1^*E_2^*=\gamma_h^2m_h^2(1-\beta_h^2u^2)/4$ in the common frame. From $m_h^2=2E_1^*E_2^*(1-\cos\alpha)$,
+\begin{equation}
+\cos\alpha=1-\frac{2}{\gamma_h^2(1-\beta_h^2u^2)}.\label{eq:opening}
+\end{equation}
+At threshold the daughters are back-to-back; larger Higgs boosts generally make them more collimated. Actual simulations retain finite $m_b$. This explains the connection of $\alpha_{12},\alpha_{34}$ and the raw normal magnitudes to $m_{HH}$, but does not establish independent angular information.
+
+For $M=m_{HH}$, transverse momentum obeys $p_{T,HH}\le(s-M^2)/(2\sqrt s)$ (at threshold about $469$ GeV) when the recoil invariant mass is nonnegative. The laboratory reference boost is $y_{\rm CM}\simeq\frac12\ln(125/2000)=-1.3863$. Hence the rapidity need not be symmetric about zero. It probes the asymmetric beam kinematics and detector coverage.
+
+
+
+\newpage
+\sectionline{7. Differential normalization and statistical conventions}
+
+
+The production rate is converted to the physical factorized $4b$ signal using the fixed SM branching fraction from PDG Table 11.2~\cite{PDG2025}:
+\begin{equation}
+\sigma_{4b}=\sigma_{HH}\,\brbb^2,\qquad \brbb=0.582,\qquad \brbb^2=0.338724.\label{eq:br}
+\end{equation}
+The stable-Higgs generator cross section is converted from pb to fb and multiplied by Eq.~\eqref{eq:br} exactly once. The raw MadSpin decay rate is not multiplied by another decay factor. The decayed events determine relative populations; no $\kh$-dependent branching correction, branching-fraction uncertainty, higher-order electroweak correction or detector efficiency is included here.
+
+For the positive LO sample, let $W=\sum_e w_e$, $Q=\sum_e w_e^2$, and $W_i=\sum_{e\in i}w_e$ for the valid events in bin $i$ after the chosen selection. The sum $W$ is over \emph{all} generated events before selections. The absolute bin rate, density, and unit-normalized density are
+\begin{equation}
+R_i=\sigma_{4b}\frac{W_i}{W},\qquad
+\left(\dsig{X}\right)_i=\frac{R_i}{\Delta X_i},\qquad
+\left(\fshape{X}\right)_i=\frac{f_i}{\Delta X_i},\quad
+f_i=\frac{R_i}{\sum_jR_j}.\label{eq:histnorm}
+\end{equation}
+The sum $\sigma_{\rm valid}=\sum_iR_i$ covers valid in-range values. The absolute integral plus undefined, underflow and overflow rates equals the selected rate. In contrast $\sum_i f_i=1$ by construction. For $m_{HH},p_{T,HH}$ the absolute density is in fb/GeV, for opening angles in fb/rad, and for dimensionless projections and rapidity in fb per unit observable. The normalized densities have inverse-observable units.
+
+CC and NC are independent, distinct final states; therefore $R_i^{\rm TOTAL}=R_i^{\rm CC}+R_i^{\rm NC}$ and the normalized TOTAL distribution is the valid-rate-weighted channel combination, not the unweighted mean of two shapes.
+
+The coupling comparisons show two separate ratios at the same polarization, selection, channel and bin, relative to $\kh=1$:
+\begin{equation}
+R_{\rm abs}(X_i)=\frac{R_i(\kh)}{R_i(1)},\qquad
+R_{\rm shape}(X_i)=\frac{f_i(\kh)}{f_i(1)}.\label{eq:ratios}
+\end{equation}
+The first retains both rate and shape effects; the second isolates shape changes. Bins with zero SM denominator are masked; SM/SM is exactly unity for defined bins. For independent weights, $N_{\rm eff}=W^2/Q$. With $t_i=W_i/W$, $Q_i=\sum_{e\in i}w_e^2$, and $N$ generated events, the code uses the ratio-estimator covariance (exact sample multinomial form for equal weights, delta-method approximation otherwise)
+\begin{equation}
+\operatorname{Cov}(t_i,t_j)=\frac{N}{N-1}\,
+\frac{\delta_{ij}Q_i-t_jQ_i-t_iQ_j+t_it_jQ}{W^2}.\label{eq:cov}
+\end{equation}
+Multiply by $\sigma_{4b}^2$ for finite-event rate covariance. Independent cross-section integration uncertainty is treated as rank one, $t_it_j(\delta\sigma_{4b})^2$. Absolute channel covariances are added; for normalization use $J_{ij}=(\delta_{ij}-f_i)/\sum_k R_k$ to propagate the rate covariance. Thus unit-area shape bins are correlated. Ratio errors are propagated with numerator/denominator covariances; different BSM/SM ratios share their same-polarization SM denominator. The plotted bands combine finite-event and integration errors as independent for display. They are not projected experimental measurement errors. A quantitative likelihood requires the actual sufficient statistics, luminosity, backgrounds, detector model and systematics; do not sum independent-looking one-dimensional significances for the same events.
+
+
+
+\newpage
+\sectionline{8. Reference rates and numerical checks}
+
+
+The following tables are approximate values recovered from the native vector PDFs of the successful focused E1 plotting campaign. They are not substituted for the unpublished full CSV/NPZ numerical result manifest. Rounding can cause tiny differences in the sums. All cross sections in this section are \emph{physical} $hh\to4b$ rates, not stable-$hh$ rates.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrr@{}}\toprule
+SM ($\kh=1$), S0 & $P=0\%$ & $P=80\%$ & $P=100\%$\\\midrule
+$\sigma_{\rm CC}$ [fb]&0.025144&0.045316&0.050236\\
+$\sigma_{\rm NC}$ [fb]&0.003266&0.003836&0.003974\\
+$\sigma_{\rm TOTAL}$ [fb]&0.028410&0.049152&0.054211\\\bottomrule
+\end{tabular}
+\end{center}
+The equivalent stable-$hh$ SM TOTAL rate at $P=80\%$ is approximately $0.1451$ fb after dividing by $\brbb^2$. The CC fraction of the $4b$ rate increases from approximately $88.5\%$ at $P=0$ to $92.2\%$ at $P=80\%$. At $P=100\%$ the CC rate is nearly doubled relative to the unpolarized case; the smaller NC enhancement is about $22\%$. These are expected helicity effects, not an enhanced shape response caused by polarization itself.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrr@{}}\toprule
+SM ($\kh=1$), $P=80\%$ & CC [fb] & NC [fb] & TOTAL [fb]\\\midrule
+S0&0.045316&0.003836&0.049152\\
+S1&0.044891&0.003805&0.048696\\
+S2&0.034584&0.002922&0.037506\\\bottomrule
+\end{tabular}
+\end{center}
+For illustration only, at $1\,\mathrm{ab}^{-1}$ the pure-signal TOTAL S2 rate corresponds to about 37.5 events before any realistic detector/tagging corrections or backgrounds. This is not an experimental sensitivity projection.
+
+
+
+
+\subsectionline{Evidence and coverage}
+
+
+The software archive passes its distributed internal checksums, and the final plotting receipt reports PASS. The E1 archive has 906 distinct PDF/PNG/caption triplets: $3\times3\times9=81$ differential groups (channels, S0/S1/S2, nine observables), each with six fixed-polarization coupling overlays, four fixed-coupling polarization overlays and one full heatmap, plus 15 acceptance figures. All 906 expected E1 PDF paths and their companions are present. Each focused coupling overlay contains $\kh=-1,0,1,1.5,2,5,10$; heatmaps and acceptance curves cover all 23 values. TOTAL is the absolute channel sum. Original figures are reused without modification.
+
+The earlier numerical vector-PDF audit found internally consistent absolute/normalized curves and CC+NC sums, consistent historical stable-Higgs reference closure with Eq.~\eqref{eq:br}, and correct unity ratios for SM/SM. For E1, the inclusive focused $\cos\Phi$ shapes for 84 physical-channel/benchmark samples were compared to bin-integrated Eq.~\eqref{eq:arcsine} using an approximate $10^5$ equal-weight Pearson test: median $\chi^2/39\simeq0.974$, largest $\simeq1.540$. This is a plot-derived scalar check, not a substitute for the final exact event-level flags and weight statistics.
+
+
+
+\subsectionline{Reading the original figures}
+
+
+For four-panel overlays, upper left is the absolute differential density, upper right the normalized density. Lower left is $R_{\rm abs}$ and lower right $R_{\rm shape}$ of Eq.~\eqref{eq:ratios}. The bands represent MC finite-event and integration uncertainties, not projected measurements. For fixed-$\kh$ polarization overlays the two panels show absolute and normalized shapes. Some original $m_{HH}$, $p_{T,HH}$ and $y_{HH}$ ratio panels auto-scale to a restricted SM-supported range; interpret their own x ticks, not vertical alignment with the upper panels. Heatmap color ranges are independent, not necessarily centred at unity. The original numerical export is needed for faithful replotting; these limitations are disclosed rather than fabricating corrected plots.
+
+
+
+\newpage
+\sectionline{9. Richard's azimuthal distribution: $O_\Phi$}
+
+
+At $\Pmu=80\%$ in the combined channel, $O_\Phi$ contains coupling-dependent shape information through the opening factors in Eq.~\eqref{eq:identities}. The distribution is sign-symmetric within the expected statistical fluctuations. The central population $|O_\Phi|<0.2$ is approximately $20.93\%$ (SM) versus $31.08\%$ ($\kh=2$) in S0 and $19.71\%$ versus $30.26\%$ in S2. The redistribution survives cuts; it is production-induced, not a new CP-odd interaction.
+\plotfig{plots/E1/TOTAL/S0/O_Phi/P080_couplings_1.pdf}{\plotcontext; TOTAL, S0, $\Pmu=80\%$. Richard's raw azimuthal product $O_\Phi=\bm q_{12}\cdot\bm q_{34}$ for selected $\kh$. Absolute and shape panels, with same-polarization SM ratios.}{fig:ophi-s0}
+\plotfig{plots/E1/TOTAL/S2/O_Phi/P080_couplings_1.pdf}{Same observable and beam configuration as Fig.~\ref{fig:ophi-s0}, after the S2 resolved-parton selection. The normalized shape differences persist after the cuts.}{fig:ophi-s2}
+
+
+
+\newpage
+\sectionline{10. Richard's polar distribution: $O_\Theta$}
+
+
+The raw projection $O_\Theta=\bm q_{12}\cdot\Fhat$ involves the lab flight reference and the opening magnitude. Unlike a simple uniform polar cosine in a scalar parent rest frame, its shape includes production geometry. In S0 at $P=80\%$ the fraction $|O_\Theta|<0.2$ is about $43.50\%$ (SM) versus $40.77\%$ ($\kh=2$). This observable can have a stronger local than finite-hypothesis response; the coupling dependence need not be monotonic in every normalized bin.
+\plotfig{plots/E1/TOTAL/S0/O_Theta/P080_couplings_1.pdf}{\plotcontext; TOTAL, S0, $\Pmu=80\%$. Richard's raw polar product $O_\Theta=\bm q_{12}\cdot\Fhat$, where $\Fhat$ is retained from the lab four-bottom direction.}{fig:otheta-s0}
+\plotfig{plots/E1/TOTAL/S2/O_Theta/P080_couplings_1.pdf}{Same raw polar product after S2 selections. Normalized distributions isolate the geometrical and acceptance-induced differences; the left panels retain the full rate response.}{fig:otheta-s2}
+
+
+
+\newpage
+\sectionline{11. Conventional relative plane azimuth: $\cos\Phi$}
+
+
+The unit-normal product is a particularly strong control of the independent scalar decays. Equation~\eqref{eq:arcsine} explains the U-shaped spectrum and endpoints. In S0 the central fraction $|\cos\Phi|<0.2$ is about $12.72\%$ (SM) versus $12.98\%$ ($\kh=2$), compared with the theoretical $2\arcsin(0.2)/\pi\simeq12.82\%$. Unlike Fig.~\ref{fig:ophi-s0}, the normalized curves almost coincide. S2 can induce small acceptance correlations.
+\plotfig{plots/E1/TOTAL/S0/cosPhi/P080_couplings_1.pdf}{\plotcontext; TOTAL, S0, $\Pmu=80\%$. Conventional $\cos\Phi=\widehat{\bm n}_{12}\cdot\widehat{\bm n}_{34}$; endpoint enhancement follows the scalar arcsine Jacobian.}{fig:cosphi-s0}
+\plotfig{plots/E1/TOTAL/S2/cosPhi/P080_couplings_1.pdf}{Conventional relative plane azimuth after S2. The normalized-shape ratios remain close to unity across populated bins; absolute-rate separation is not evidence of a new angular correlation.}{fig:cosphi-s2}
+
+
+
+
+\newpage
+\sectionline{12. Conventional polar projection: $\cos\Theta$}
+
+
+This variable is the projection of the unit normal on the fixed lab flight reference in the unrotated common-rest coordinates. As the production-axis distribution changes, its shape can change even for a scalar decay. The S0 fraction $|\cos\Theta|<0.2$ is approximately $37.18\%$ (SM) versus $30.27\%$ at $\kh=2$. Comparison with Fig.~\ref{fig:otheta-s0} separates the plane orientation from its opening magnitude. Neither observable is a single-Higgs helicity-angle distribution.
+\plotfig{plots/E1/TOTAL/S0/cosTheta/P080_couplings_1.pdf}{\plotcontext; TOTAL, S0, $\Pmu=80\%$. Unit-normal polar projection $\cos\Theta=\widehat{\bm n}_{12}\cdot\Fhat$. Production orientation mixes the conditional distributions.}{fig:costheta-s0}
+\plotfig{plots/E1/TOTAL/S2/cosTheta/P080_couplings_1.pdf}{Unit-normal polar projection after S2. The normalized shapes show a sizeable finite-hypothesis difference, motivating a conditional study in $m_{HH}$.}{fig:costheta-s2}
+
+
+
+
+\newpage
+\sectionline{13. Higgs decay opening angles}
+
+
+The angles $\alpha_{12}$ and $\alpha_{34}$ measure the opening within each Higgs candidate in the \emph{common} $hh$ rest frame. Both distributions reflect the boost $\gamma_h=m_{HH}/(2m_h)$ (Eq.~\eqref{eq:opening}) and change with the production spectrum. The two shapes are close, consistent with identical scalar decays, although lab-energy ordering can introduce differences. Their sizeable $\kh$ dependence is not independent of $m_{HH}$; a combined opening-angle statistic or a conditional analysis is preferable to multiplying their one-dimensional likelihoods.
+\plotfig{plots/E1/TOTAL/S0/alpha12/P080_couplings_1.pdf}{\plotcontext; TOTAL, S0, $\Pmu=80\%$. Opening angle $\alpha_{12}=\arccos(\bm u_1\cdot\bm u_2)$ of the first, lab-energy-ordered Higgs candidate, in radians.}{fig:alpha12}
+\plotfig{plots/E1/TOTAL/S0/alpha34/P080_couplings_1.pdf}{Corresponding second-pair opening angle $\alpha_{34}$. The analogous response reflects the shared event boost of the two Higgs bosons, not two statistically independent measurements.}{fig:alpha34}
+
+
+
+\newpage
+\sectionline{14. Higgs-pair invariant mass}
+
+
+The propagator and interference terms in Eq.~\eqref{eq:quadratic} strongly reshape the threshold region. In TOTAL S2 at $P=80\%$, the first three mass bins ($240$--$360$ GeV, physical threshold $250$ GeV) contain about $31.59\%$ of the SM distribution, versus $53.11\%$ for $\kh=2$ and $76.2\%$ for $\kh=5$. The absolute rates and unit-area shapes should both be discussed. These are digitized bin fractions; the actual event-level threshold binning can be refined using existing LHEs.
+\plotfig[.35\textheight]{plots/E1/TOTAL/S0/mHH/P080_couplings_1.pdf}{\plotcontext; TOTAL, S0, $\Pmu=80\%$. Inclusive $m_{HH}=\sqrt{P_{4b}^2}$ density in fb/GeV and normalized shape. The original lower ratio panels use their own x scales.}{fig:mhh-s0}
+\plotfig[.35\textheight]{plots/E1/TOTAL/S2/mHH/P080_couplings_1.pdf}{Higgs-pair mass after S2. Threshold-region shape sensitivity persists. The lower ratio panels again have restricted horizontal autoscaling in the original output.}{fig:mhh-s2}
+
+
+
+
+\newpage
+\sectionline{15. Transverse recoil and laboratory rapidity}
+
+
+The pair transverse momentum probes the recoil against the leptonic final state. Finite-coupling differences can be substantial, particularly in the tails, where very small SM denominators warrant caution. The lab rapidity is shifted toward the higher-energy antimuon direction: the digitized SM S0 mean is about $-1.386$ at $P=80\%$, consistent with the beam boost. It is a useful acceptance diagnostic but a weaker shape discriminator. Both figures are shown with their original axis ranges.
+\plotfig[.35\textheight]{plots/E1/TOTAL/S2/pT_HH/P080_couplings_1.pdf}{\plotcontext; TOTAL, S2, $\Pmu=80\%$. $p_{T,HH}=\sqrt{P_x^2+P_y^2}$ in GeV. Sparse-tail ratios need care; the original lower panels use their own x ticks.}{fig:pt}
+\plotfig[.35\textheight]{plots/E1/TOTAL/S2/yHH/P080_couplings_1.pdf}{Laboratory rapidity $y_{HH}$ after S2. Negative central rapidity reflects the $-z$ antimuon direction. The original ratio x scales differ from the broad upper display.}{fig:y}
+
+
+
+\newpage
+\sectionline{16. Polarization dependence of Richard's observables}
+
+
+Fixing the trilinear coupling to the SM value separates the effect of polarization from anomalous-coupling variations. Positive antimuon polarization substantially increases the total rate, driven by the CC contribution. The normalized $O_\Phi$ and $O_\Theta$ shapes nearly overlap; the same-helicity rate enhancement does not itself introduce a new polarization-dependent angular correlation. The changing CC/NC mixture can still modify normalized TOTAL shapes slightly.
+\plotfig[.34\textheight]{plots/E1/TOTAL/S0/O_Phi/kp1_polarizations.pdf}{\plotcontext; TOTAL, S0, $\kh=1$. Raw $O_\Phi$ for all six $\mu^+$ polarizations. Left panel: absolute differential rate; right panel: unit-area shape.}{fig:ophi-pol}
+\plotfig[.34\textheight]{plots/E1/TOTAL/S0/O_Theta/kp1_polarizations.pdf}{Same polarization scan for raw $O_\Theta$. Most of the polarization effect is manifest as an absolute normalization change, consistent with the dominant CC helicity structure.}{fig:otheta-pol}
+\subsectionline{Discussion}
+Fixed-$\kh$ curves should be interpreted together with the fixed-$P$ coupling scans in Figs.~\ref{fig:ophi-s0}--\ref{fig:otheta-s2}: they answer complementary questions. A useful follow-up is to compare a near-SM set at the same chosen polarization and the exact rate-degenerate alternatives rather than relying only on extreme coupling examples.
+
+
+
+\newpage
+\sectionline{17. Charged- and neutral-current polarization checks}
+
+
+The SM invariant-mass polarization scans illustrate Eq.~\eqref{eq:polarization} independently in the two physical channels. The CC absolute spectra scale nearly as $1+P$, from the almost exclusive right-handed antimuon helicity contribution, whereas NC exhibits a substantially smaller enhancement. Normalized-shape stability is expected for a pure CC rescaling, and is also observed approximately for NC in these plots. Keeping the channels separate is valuable before constructing a realistic combined experimental analysis with different recoil signatures and efficiencies.
+\plotfig[.34\textheight]{plots/E1/CC/S0/mHH/kp1_polarizations.pdf}{\plotcontext; CC, S0, $\kh=1$. Six positive-muon polarizations. Normalized CC $m_{HH}$ shapes are almost the same, while the absolute curves show the expected enhancement.}{fig:cc-pol}
+\plotfig[.34\textheight]{plots/E1/NC/S0/mHH/kp1_polarizations.pdf}{Corresponding NC comparison. Both antimuon chiral couplings contribute, giving weaker rate dependence. Absolute and normalized curves use independently generated physical-channel samples.}{fig:nc-pol}
+
+
+
+\newpage
+\sectionline{18. Full coupling--polarization scan: $O_\Phi$}
+
+
+The E1 heatmaps complement the focused overlays: each row block corresponds to a fixed polarization and covers the full 23-point $\kh$ scan. The left column gives the absolute differential rate; the right is the normalized-shape ratio to the SM at that polarization. A large absolute rate at an extreme coupling need not imply a proportionately large shape difference near the SM.
+\plotfig[.79\textheight]{plots/E1/TOTAL/S0/O_Phi/all_couplings_polarizations.pdf}{\plotcontext; TOTAL, S0. Complete $O_\Phi$ scan over 23 couplings and six $P$ values. The coupling axis is categorical; each color scale is local to its panel. Masked ratio cells are not interpreted as zero physical rates.}{fig:ophi-map}
+
+
+
+\newpage
+\sectionline{19. Full coupling--polarization scan: $O_\Theta$}
+
+
+The raw polar map probes the full range of hypotheses beyond the seven curves selected for the focused overlays. The production-dependent projection and opening magnitude can vary nonlinearly with the coupling after shape normalization. The six polarization blocks should be compared with their own color bars, because the original plot uses individual color scales.
+\plotfig[.79\textheight]{plots/E1/TOTAL/S0/O_Theta/all_couplings_polarizations.pdf}{\plotcontext; TOTAL, S0. Complete $O_\Theta$ scan. Absolute differential cross sections (left) and normalized-shape ratios to the SM at matching $P$ (right). Independent linear scales require care near unity.}{fig:otheta-map}
+
+
+
+\newpage
+\sectionline{20. Full coupling--polarization scan: $m_{HH}$}
+
+
+The invariant-mass map makes the near-threshold region and coupling dependence particularly apparent. The large rates at some extreme $\kh$ values dominate the absolute scale. A dedicated near-SM map using $0.8,0.9,1,1.1,1.2$ or the full dense near-SM grid, with a ratio scale centred at unity, is a priority for the final publication presentation. Sparse outlying tail ratios should not be overinterpreted.
+\plotfig[.79\textheight]{plots/E1/TOTAL/S0/mHH/all_couplings_polarizations.pdf}{\plotcontext; TOTAL, S0. Full coupling and polarization dependence of $m_{HH}$. Left: fb/GeV; right: normalized-shape ratio. Empty SM-denominator regions and large relative tail fluctuations require numerical-statistics checks.}{fig:mhh-map}
+
+
+
+\newpage
+\sectionline{21. Acceptance and selection dependence}
+
+
+At every coupling and polarization define the selection efficiency as
+\begin{equation}
+\epsilon_s(\kh,P)=\frac{\sigma_s(\kh,P)}{\sigma_{S0}(\kh,P)}.\label{eq:accept}
+\end{equation}
+
+S1 primarily removes very forward daughter configurations; S2 imposes transverse-momentum and resolved-parton separation requirements as well. The approximate E1 acceptance ranges across the full grid are $98.97$--$99.66\%$ for S1 and $71.06$--$76.77\%$ for S2. At $P=80\%$, the corresponding SM TOTAL efficiencies are $99.07\%$ and $76.31\%$.
+\plotfig[.34\textheight]{plots/acceptance/E1/TOTAL/S1.pdf}{\plotcontext; TOTAL. S1 truth-level mass and wide-acceptance efficiency versus $\kh$ for all six polarizations, normalized to the inclusive S0 rate.}{fig:acc-s1}
+\plotfig[.34\textheight]{plots/acceptance/E1/TOTAL/S2.pdf}{TOTAL S2 resolved-parton efficiency for the reconstructed pairing. The coupling dependence reflects changes in the production spectrum; overlapping polarization curves are expected when the CC helicity dominates.}{fig:acc-s2}
+
+
+
+\newpage
+\sectionline{22. Truth pairing and central coverage}
+
+
+The reconstructed S2 and S2\_truth efficiencies agree to the precision of the plotted curves in these ideal, on-shell samples. This is not a realistic estimate of pairing performance after showering and detector smearing. The more restrictive central selection substantially reduces the rate: the E1 S2\_central range is approximately $27.22$--$47.92\%$ over the full grid, and at $\kh=1$, $P=80\%$ the TOTAL central efficiency is approximately $30.01\%$. This coupling variation needs to be included in eventual feasibility studies; a constant efficiency across hypotheses is not justified.
+\plotfig[.34\textheight]{plots/acceptance/E1/TOTAL/S2_truth.pdf}{\plotcontext; TOTAL S2\_truth. Identical kinematic requirements to S2 with true pairing, illustrating the idealized pairing closure.}{fig:acc-truth}
+\plotfig[.34\textheight]{plots/acceptance/E1/TOTAL/S2_central.pdf}{TOTAL S2\_central, with $|\eta_b|<2.5$ instead of $|\eta_b|<5$. Central parton-level coverage depends substantially on $\kh$; these efficiencies do not include detector response or b tagging.}{fig:acc-central}
+
+
+
+\newpage
+\sectionline{23. Differential shape sensitivity and rate degeneracy}
+
+
+To quantify normalized-shape differences independently of absolute event yields, define the total variation distance
+\begin{equation}
+D_{\rm TV}(\kh)=\frac12\sum_i|f_i(\kh)-f_i(1)|,\qquad 0\le D_{\rm TV}\le1 .\label{eq:tv}
+\end{equation}
+The table uses the E1 TOTAL S2 distributions at $P=80\%$. Values are approximate extractions from the vector-PDF bin paths in the earlier internal numerical audit, not new cross-section integrations. The last column is an exploratory local derivative proxy from quadratic fits to the seven focused absolute curves: $S_X=\frac12\sum_i|f_i'(1)|$ per unit $\kh$. Here $f_i'=(r_i'-f_iR')/R$, $r_i'=2A_i+B_i$ at SM, and $R=\sum_i r_i$. The dense exact numerical grid and covariance are required for precise local sensitivity.
+\begin{center}\small
+\begin{tabular}{@{}lrrr@{}}\toprule
+Observable & $D_{\rm TV}(1.5)$ & $D_{\rm TV}(2)$ & Local proxy $S_X$\\\midrule
+$m_{HH}$ & $8.43\%$ & $24.06\%$ & 0.242\\
+$\alpha_{12}$ & $6.69\%$ & $20.98\%$ & 0.207\\
+$\alpha_{34}$ & $6.86\%$ & $21.34\%$ & 0.207\\
+$p_{T,HH}$ & $6.67\%$ & $16.27\%$ & 0.047\\
+$\cos\Theta$ & $3.53\%$ & $13.02\%$ & 0.176\\
+$O_\Phi$ & $3.05\%$ & $12.58\%$ & 0.044\\
+$O_\Theta$ & $4.71\%$ & $5.11\%$ & 0.154\\
+$y_{HH}$ & $1.47\%$ & $4.28\%$ & 0.078\\
+$\cos\Phi$ & $1.06\%$ & $1.88\%$ & 0.009\\\bottomrule
+\end{tabular}
+\end{center}
+The strongest single shape response is $m_{HH}$. The opening angles are sensitive but correlated with it. The projected polar observables deserve a dedicated near-SM comparison; $O_\Phi$ and $p_{T,HH}$ show substantial finite-hypothesis discrimination. The small conventional $\cos\Phi$ differences are of the order of Monte Carlo variations or selection distortions. These values rank shape differences, not experimental confidence levels.
+
+
+
+\subsectionline{Can differential distributions resolve the inclusive rate ambiguity?}
+
+
+Using the seven focused inclusive $m_{HH}$ integrals at $P=80\%$, approximate quadratic-fit minima and equal-SM-rate alternatives are
+\begin{center}\small
+\begin{tabular}{@{}lrrr@{}}\toprule
+Channel & $\kh^{\rm min}$ & $\kh^{\rm alt}$ & $\sigma(2)/\sigma(1)$\\\midrule
+CC & 1.549 & 2.097 & 0.891\\
+NC & 1.653 & 2.305 & 0.739\\
+TOTAL & 1.555 & 2.110 & 0.879\\\bottomrule
+\end{tabular}
+\end{center}
+The $\kh=2$ shape comparison is a nearby example, \emph{not} exactly rate-degenerate. The exact alternatives should be refitted from all 23 absolute-bin values, and after S2 since $\epsilon(\kh,P)$ is not constant. In an ideal pure-signal Poisson model with luminosity $L$,
+\begin{equation}
+I(\kh)=L\sum_i\frac{(r_i')^2}{r_i}
+=L\frac{(R')^2}{R}+LR\sum_i\frac{(f_i')^2}{f_i},\quad R=\sum_i r_i.
+\end{equation}
+This separates rate from shape information. Multiple correlated projections are not independent datasets. A realistic likelihood must include experimental efficiencies, backgrounds and nuisance parameters; no projected limit is claimed here.
+
+
+
+
+\newpage
+\sectionline{24. Conclusions and next scientific steps}
+
+
+The 1 TeV differential analysis addresses the central quantities requested by Richard. The most important findings are:
+\begin{enumerate}
+\item The raw azimuthal and polar products $O_\Phi$ and $O_\Theta$ retain opening-angle/production geometry information; they are not interchangeable with the conventional normalized-normal projections.
+\item The inclusive unit-normal $\cos\Phi$ spectrum follows the scalar arcsine expectation and is nearly coupling independent after normalization. This is an important control of the independent scalar decays.
+\item The strongest one-dimensional shape response is the HH mass, particularly in the low-mass region. Opening angles and the polar/raw projections respond through correlated kinematic effects.
+\item Positive antimuon polarization primarily enhances the CC signal rate; the normalized spectra change little. NC provides a complementary recoil channel with weaker polarization dependence.
+\item The broad resolved-parton selection retains roughly $71$--$77\%$ of the E1 signal, but central acceptance is much smaller and coupling dependent. Detector coverage and acceptance modelling are essential for a realistic interpretation.
+\end{enumerate}
+The key next question is whether the angular observables contain information beyond $m_{HH}$ when comparing the SM with a matched-rate alternative. Construct conditional distributions and joint histograms
+\begin{equation*}
+\frac{d^2\sigma}{dm_{HH}\,dO_\Phi},\qquad
+\frac{d^2\sigma}{dm_{HH}\,dO_\Theta},
+\end{equation*}
+and compare angular shapes in mass intervals (or reweight to common mass spectra). These are proposed calculations, not results shown in this note. Use existing LHE events for this reanalysis; add charge-agnostic folded angular observables, near-SM plots, and compare rate-only, shape-only and combined likelihoods with correlations.
+
+
+
+\subsectionline{Current review limitations and reproducibility}
+
+
+The original E1 plots and source package have been verified. Before publication, retrieve the numerical delivery (job manifest, rates, cutflows, histogram CSVs and sufficient statistics) to verify event counts, covariance, undefined angular fractions, pairing and exact differential quadratic fits. Correct common x limits in kinematic ratio panels and use unity-centred/common heatmap scales. The source figures are preserved here. No evidence requires repeating baseline production. This LO, signal-only, parton-level study is not a detector-level sensitivity forecast.
+
+
+
+\begingroup\footnotesize
+\renewcommand{\refname}{\color{navy}References}
+
+\begin{thebibliography}{99}\setlength{\itemsep}{0pt}\setlength{\parsep}{0pt}
+	
+\bibitem{ATLAS:2024HH}
+G.~Aad \textit{et al.} (ATLAS Collaboration), ``Combination of Searches for Higgs Boson Pair Production in $pp$ Collisions at $\sqrt{s}=13$ TeV with the ATLAS Detector,'' Phys.\ Rev.\ Lett.\ \textbf{133}, 101801 (2024). \href{https://doi.org/10.1103/PhysRevLett.133.101801}{doi:10.1103/PhysRevLett.133.101801}.
+\bibitem{MG5}
+J.~Alwall \textit{et al.}, ``The automated computation of tree-level and next-to-leading order differential cross sections, and their matching to parton shower simulations,'' JHEP \textbf{07}, 079 (2014). \href{https://doi.org/10.1007/JHEP07(2014)079}{doi:10.1007/JHEP07(2014)079}.
+\bibitem{MadSpin}
+P.~Artoisenet, R.~Frederix, O.~Mattelaer and R.~Rietkerk, ``Automatic spin-entangled decays of heavy resonances in Monte Carlo simulations,'' JHEP \textbf{03}, 015 (2013). \href{https://doi.org/10.1007/JHEP03(2013)015}{doi:10.1007/JHEP03(2013)015}.
+\bibitem{PDG2025}
+Particle Data Group, ``Status of Higgs Boson Physics,'' Review of Particle Physics, 2025 update, Table 11.2. \href{https://pdg.lbl.gov/2025/reviews/rpp2025-rev-higgs-boson.pdf}{PDG Higgs review}.
+\bibitem{Internal}
+FCC-$\mu$e differential-analysis v1.1 source and focused E1 plot archive, internal CERN campaign files; Richard Ruiz, project correspondence of 10 November 2026 (angular definitions).
+
+\end{thebibliography}
+
+
+\endgroup
+\end{document}
+
+

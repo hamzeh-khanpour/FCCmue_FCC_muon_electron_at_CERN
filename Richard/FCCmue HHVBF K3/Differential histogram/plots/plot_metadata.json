@@ -1,0 +1,12 @@
+{
+  "data_manifest_sha256": "90ff58811cd4f76c8fd5a9fff381913a364f135782a2136545694ec662a5f962",
+  "filters": {
+    "channels": null,
+    "energies": null,
+    "observables": null,
+    "selections": null
+  },
+  "groups_plotted": 162,
+  "mode": "focused",
+  "pdf_count": 1812
+}
