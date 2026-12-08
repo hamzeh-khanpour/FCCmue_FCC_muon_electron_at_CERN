@@ -1,0 +1,222 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[left=17mm,right=17mm,top=19mm,bottom=17mm,headheight=13pt,headsep=6pt]{geometry}
+\usepackage[T1]{fontenc}
+
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,bm,booktabs,array,tabularx,graphicx,xcolor,microtype,enumitem,fancyhdr,hyperref,caption,lastpage}
+
+\hypersetup{colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,
+  pdftitle={FCC-mue Higgs-pair double-differential analysis at 1 TeV},pdfauthor={Hamzeh Khanpour}}
+
+\definecolor{navy}{RGB}{27,55,83}
+\definecolor{inkgray}{RGB}{80,88,94}
+\definecolor{lightline}{RGB}{206,215,221}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\scriptsize\color{navy}FCC-$\mu$e: $hh\to4b$}
+\fancyhead[R]{\scriptsize\color{inkgray}$\sqrt{s}=1$ TeV}
+\fancyfoot[C]{\scriptsize\thepage\,/\,\pageref*{LastPage}}
+
+\renewcommand{\headrulewidth}{0.35pt}\renewcommand{\footrulewidth}{0pt}
+
+\setlength{\parskip}{3.1pt}\setlength{\parindent}{0pt}
+\setlist[itemize]{nosep,leftmargin=15pt,topsep=3pt}\setlist[enumerate]{nosep,leftmargin=17pt,topsep=3pt}
+\captionsetup{font=small,labelfont=bf,skip=4pt,hypcap=false}
+\newcommand{\kh}{\kappa_3}
+\newcommand{\sig}{\sigma_{HH}}
+\newcommand{\sfb}{\,\mathrm{fb}}
+\newcommand{\sectionline}[1]{\vspace{2pt}\noindent{\color{navy}\large\bfseries #1}\par\vspace{2pt}\hrule\vspace{5pt}}
+\newcommand{\subsectionline}[1]{\vspace{3pt}{\bfseries\color{navy}#1}\par\vspace{1pt}}
+\newcommand{\Pmu}{P_{\mu^+}}
+\newcommand{\brbb}{\mathcal B_{b\bar b}}
+\newcommand{\Fhat}{\widehat{\bm F}}
+\newcommand{\dsig}[1]{\frac{d\sigma}{d#1}}
+\newcommand{\fshape}[1]{\frac{1}{\sigma_{\rm valid}}\frac{d\sigma}{d#1}}
+
+\newcommand{\plotfig}[4][.385\textheight]{%
+\par\noindent\begin{minipage}{\linewidth}\centering
+\includegraphics[width=.98\linewidth,height=#1,keepaspectratio]{#2}\par
+\captionof{figure}{#3}\label{#4}\end{minipage}\par\vspace{2pt}}
+
+\newcommand{\plotcontext}{LO $hh\to b\bar b b\bar b$, $\sqrt{s}=1$ TeV, $P_{e^-}=0$, $C_V=C_{2V}=1$}
+
+
+\usepackage{comment}
+
+
+
+
+% Compile from the parent directory "Double Differential Histogram".
+% The original plots/tables are in FCCmue_2D_P80_Final/P80_Main_Physics_Plots.
+% The seven compact composites below are regenerated from those tables.
+% Unpack the supplied Richard_Note_Figures directory at the exact path below.
+\newcommand{\notefigdir}{FCCmue_2D_P80_Final/Richard_Note_Figures}
+\newcommand{\ddsig}[1]{\frac{d^2\sigma}{dm_{HH}\,d#1}}
+\newcommand{\xchi}{|\cos\chi|}
+\newcommand{\noteplot}[4]{%
+\begin{center}
+\begin{minipage}{\linewidth}\centering
+\includegraphics[width=\linewidth,height=#1,keepaspectratio]{\notefigdir/#2.pdf}
+\captionof{figure}{#3}\label{#4}
+\end{minipage}
+\end{center}}
+
+\begin{document}
+\thispagestyle{fancy}
+{\color{navy}\LARGE\bfseries Double-Differential Higgs-Pair Production and Angular Sensitivity to the Higgs Self-Coupling\par}
+\vspace{2pt}
+{\large\color{navy}An asymmetric $e^-\mu^+$ collider at $\sqrt{s}=1$ TeV\par}
+{\small\color{inkgray}Hamzeh Khanpour \hfill 8 December 2026\\
+Internal follow-up note for discussion with Richard Ruiz.}
+
+\sectionline{Physics setup and motivation}
+We extend the previous single-differential study~\cite{PreviousNote} to joint mass--angle distributions, asking whether angular correlations retain sensitivity to $\kh$ beyond the Higgs-pair invariant-mass spectrum. The signal processes are
+\begin{align*}
+\mathrm{CC}:&\quad e^-\mu^+\to\nu_e\bar\nu_\mu\,hh, &
+\mathrm{NC}:&\quad e^-\mu^+\to e^-\mu^+\,hh,\\[-2pt]
+& h_1\to b\bar b,\qquad h_2\to b\bar b. &&
+\end{align*}
+We use $E_{\mu^+}=2$ TeV, $E_{e^-}=125$ GeV, $\Pmu=+80\%$, $P_{e^-}=0$, and sum CC and NC. The LO production uses MadGraph5\_aMC@NLO~\cite{MG5} and the restricted \texttt{HHVBF\_UFO}~\cite{ATLAS:2024HH}, followed by MadSpin~\cite{MadSpin} with \texttt{spinmode none}. We vary only $\kh=\lambda_3/\lambda_3^{\rm SM}$, with $\lambda_3^{\rm SM}=3m_h^2/v$, $C_V=C_{2V}=1$ and fixed bottom Yukawa coupling. The trilinear interaction is $\mathcal L\supset-\kh m_h^2 h^3/(2v)$ (the $hhh$ rule is $-3i\kh m_h^2/v$). The physical $4b$ rates include $\brbb^2$ once. The existing 46 samples (23 couplings, two channels, $10^5$ events each) are reused; the archived 1D closure is recorded as passed for every sample.
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}l l X@{}}\toprule
+Selection & Pairing & Requirements on the four bottom partons\\\midrule
+{\color{red}S0}&Truth&Inclusive $hh\to4b$, no additional acceptance cuts.\\
+{\color{blue}S2}&Reconstructed&$p_{T,b}>20$ GeV, $|\eta_b|<5$, $\Delta R_{ij}>0.4$ for all six pairs; both paired masses $110<m_{bb}<130$ GeV.\\\bottomrule
+\end{tabularx}
+\end{center}
+For S2, the three disjoint charge-blind pairings are tested and the one minimizing $\chi^2_{\rm pair}=\sum_{a=1}^2(m_{bb,a}-m_h)^2/(10~\mathrm{GeV})^2$ is chosen. This is a resolved-parton selection, not detector simulation.
+
+\sectionline{Observable definitions}
+Order the Higgs candidates by decreasing lab energy and label their charge-identified daughters as $(p_1,p_2)$ and $(p_3,p_4)$, with $b$ preceding $\bar b$ in each pair. Define
+\begin{equation}
+P_{4b}=\sum_i p_i=(E_{4b},\bm P_{4b}),\quad
+m_{HH}=\sqrt{P_{4b}^2},\quad
+\Fhat=\frac{\bm P_{4b}}{|\bm P_{4b}|}.
+\end{equation}
+Boost all four momenta to the common $4b$ rest frame with velocity $\bm P_{4b}/E_{4b}$ without rotating the axes. With $\bm u_i=\bm p_i^*/|\bm p_i^*|$, define $\bm q_{12}=\bm u_1\times\bm u_2$, $\bm q_{34}=\bm u_3\times\bm u_4$, and $\widehat{\bm n}_{ij}=\bm q_{ij}/|\bm q_{ij}|$. The four principal variables are
+\begin{equation}
+\boxed{\begin{aligned}
+O_\Phi&=\bm q_{12}\cdot\bm q_{34},&
+O_\Theta&=\bm q_{12}\cdot\Fhat,\\
+\cos\Theta&=\widehat{\bm n}_{12}\cdot\Fhat,&
+\cos\chi&=\frac{\bm p_1^*+\bm p_2^*}{|\bm p_1^*+\bm p_2^*|}\cdot\Fhat.
+\end{aligned}}
+\end{equation}
+The lab direction $\Fhat$ is retained as an external reference. Undefined axes or normals are excluded from the corresponding observable. We show the folded production orientation $\xchi$, which does not require $b/\bar b$ charge identification. For equal-mass energy-ordered Higgs bosons, $\cos\chi\geq0$. It is not the incoming-vector-boson scattering angle.
+
+\newpage
+\sectionline{Absolute double-differential cross sections}
+For a dimensionless observable $X\in\{O_\Phi,O_\Theta,\cos\Theta,\xchi\}$, the physical bin-averaged cross section is
+\begin{equation}
+\left.\ddsig{X}\right|_{ij}
+=\frac{\sigma_{ij}}{\Delta m_i\Delta X_j},
+\qquad
+\sum_{ij}\sigma_{ij}=\sigma_{\rm valid}.
+\label{eq:bin}
+\end{equation}
+The heatmaps use 25 GeV mass bins between 250 and 1000 GeV and angular bins of width 0.05. Integrating over either variable gives its corresponding marginal over the same valid range. Figure~\ref{fig:heatmaps} shows the absolute distributions, not normalized shapes or BSM/SM ratios.
+
+\noteplot{.46\textheight}{Fig01_absolute_heatmaps}{Absolute $\ddsig{X}$ in fb/GeV for the four observables, inclusive S0. Upper row: SM; lower row: $\kh=2$. All panels use a common logarithmic color scale; grey denotes bins with zero simulated entries.}{fig:heatmaps}
+
+\subsectionline{Mass dependence}
+The self-coupling contribution contains the virtual-Higgs propagator, schematically $\mathcal M_{\lambda_3}\propto \kh/(m_{HH}^2-m_h^2)$. Its interference with the remaining production amplitudes changes the mass spectrum. For S0 the fraction below 350 GeV grows from $29.16\%$ at $\kh=1$ to $53.30\%$ at $\kh=2$ and $73.16\%$ at $\kh=3$. The corresponding S2 fractions are $27.81\%$, $50.60\%$ and $71.69\%$. This response need not be monotonic over the full coupling scan.
+
+\subsectionline{Mass-sliced presentation}
+The following figures compare four generated benchmarks, $\kh=\{1,1.5,2,3\}$, in three representative mass intervals. For an interval $[m_a,m_b]$, the ordinate is
+\begin{equation}
+\left\langle\ddsig{X}\right\rangle_{[m_a,m_b]}
+=\frac{1}{m_b-m_a}\int_{m_a}^{m_b}dm_{HH}\,\ddsig{X}.
+\label{eq:slice}
+\end{equation}
+The division by the mass width is essential: the ordinate remains in fb/GeV. No shape normalization or mass matching is applied in Figs.~\ref{fig:ophi}--\ref{fig:chi}. The three intervals are representative rather than exhaustive.
+
+\newpage
+\sectionline{Richard's raw azimuthal and polar observables}
+\noteplot{.365\textheight}{Fig02_O_Phi_mass_slices}{Absolute mass-bin-averaged $\ddsig{O_\Phi}$ for S0 (top) and S2 (bottom); three mass intervals and four generated coupling benchmarks.}{fig:ophi}
+\noteplot{.365\textheight}{Fig03_O_Theta_mass_slices}{As in Fig.~\ref{fig:ophi}, for the raw polar projection $\ddsig{O_\Theta}$.}{fig:otheta}
+
+With $\alpha_{ij}=\arccos(\bm u_i\cdot\bm u_j)$ and $\cos\Phi=\widehat{\bm n}_{12}\cdot\widehat{\bm n}_{34}$,
+\[
+O_\Phi=\sin\alpha_{12}\sin\alpha_{34}\cos\Phi,\qquad
+O_\Theta=\sin\alpha_{12}\cos\Theta.
+\]
+At fixed $m_{HH}$, the on-shell Higgs boost is $\gamma_h=m_{HH}/(2m_h)$. This drives the opening-angle dependence of $O_\Phi$. The polar observable additionally refers to the lab flight axis. Its coupling-dependent angular shape changes motivate the mass-matching test below.
+
+\newpage
+\sectionline{Normalized polar projection and production orientation}
+\noteplot{.365\textheight}{Fig04_cosTheta_mass_slices}{Absolute mass-bin-averaged $\ddsig{\cos\Theta}$; S0 and S2. Removing the cross-product magnitude does not remove all coupling-dependent polar-shape differences.}{fig:costheta}
+\noteplot{.365\textheight}{Fig05_abs_cosChi_mass_slices}{Absolute mass-bin-averaged $\ddsig{\xchi}$. The folded direction requires Higgs reconstruction, but not bottom-charge identification.}{fig:chi}
+
+The normal $\widehat{\bm n}_{12}$ is perpendicular to $\bm p_{h_1}^*$. Writing its orientation about the Higgs axis in terms of an angle $\psi$ (measured from the projection of $\Fhat$ onto the perpendicular plane) gives
+\[
+\cos\Theta=\sin\chi\cos\psi,\qquad
+O_\Theta=\sin\alpha_{12}\sin\chi\cos\psi.
+\]
+In the intermediate and higher mass intervals the SM favors large $\xchi$, whereas larger $\kh$ values can favor less aligned configurations. This suggests a production-geometry origin for part of the polar response; the exact amplitude-level origin remains to be studied.
+
+\newpage
+\sectionline{Complementary angular information: mass matching}
+An angular distribution can change simply because the mass spectrum changes. To isolate residual angular dependence we form the conditional density
+\begin{equation}
+f_{\kh}(X\mid m)=\frac{d^2\sigma_{\kh}/(dm\,dX)}{d\sigma_{\kh}/dm},\quad
+\widetilde f_{\kh}(X)=\int dm\, f_{\rm SM}(m)\,f_{\kh}(X\mid m),\quad
+R_{\rm match}(X)=\frac{\widetilde f_{\kh}(X)}{\widetilde f_{\rm SM}(X)}.
+\label{eq:match}
+\end{equation}
+Here $m=m_{HH}$ and $f_{\rm SM}(m)$ is the unit-normalized SM mass spectrum for the same selection and valid observable range. In practice the integral is evaluated using 5 GeV mass intervals with common populated mass support, renormalized for each comparison. More than 99.99\% of the SM mass probability is retained in the displayed comparisons. This is a \emph{dimensionless one-dimensional shape ratio}, not a double-differential cross section or a total-rate match.
+
+\noteplot{.43\textheight}{Fig06_mass_matched}{Mass-matched BSM/SM angular-density ratios for S0 (top) and S2 (bottom). Generated BSM points $\kh=1.9,2,3$ are compared with the SM. The horizontal dashed line is unity; vertical scales differ between observables.}{fig:match}
+
+The $O_\Phi$ ratio is close to unity, consistent with scalar-decay factorization at fixed mass in S0. Both polar projections retain coherent deviations, and the production-orientation variable exhibits the largest residual shape deformation. Finite mass bins, acceptance and MC fluctuations can leave small residual differences even for control observables.
+
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}\toprule
+Observable & $D_{\rm TV}$ (S0) & $D_{\rm TV}$ (S2)\\\midrule
+$\cos\Phi$ (control) & 1.19\% & 1.24\%\\
+$O_\Phi$ & 1.36\% & 1.50\%\\
+$O_\Theta$ & 6.22\% & 6.57\%\\
+$\cos\Theta$ & 7.05\% & 7.23\%\\
+$\xchi$ & 15.19\% & 14.90\%\\\bottomrule
+\end{tabular}
+\captionof{table}{Total variation distance $D_{\rm TV}=\tfrac12\int dX\,|\widetilde f_{2}(X)-\widetilde f_{\rm SM}(X)|$ after matching, SM versus $\kh=2$. The conventional azimuthal control is included for comparison. These are descriptive shape differences, not statistical significances.}
+\label{tab:tv}
+\end{center}
+The hierarchy persists under S2. For example, the mass-matched S0 fraction with $|\cos\Theta|>0.8$ increases from $6.52\%$ (SM) to $12.22\%$ ($\kh=2$). The comparisons are preliminary: full MC covariance and mass-matching uncertainty propagation are outstanding.
+
+\newpage
+\sectionline{Rate degeneracy and implications for $\kh$}
+With other couplings fixed at LO, $\mathcal M=\mathcal M_0+\kh\mathcal M_1$ and the integrated cross section is quadratic. In fb, the fits to the 23 existing coupling benchmarks yield
+\begin{align}
+\sigma_{4b}^{\rm S0}(\kh)&=0.160671-0.164442\kh+0.052864\kh^2,\\
+\sigma_{4b}^{\rm S2}(\kh)&=0.119996-0.120885\kh+0.038357\kh^2.
+\end{align}
+The second solution with the fitted SM rate is $\kh^{\rm alt}=-B/C-1$ for $\sigma=A+B\kh+C\kh^2$.
+
+\noteplot{.34\textheight}{Fig07_rate_degeneracy}{Quadratic rate fits, with available generated benchmarks in the displayed interval. Filled markers denote fitted SM and alternative equal-rate predictions, not independently generated alternative samples.}{fig:rate}
+
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}\toprule
+Quantity & S0 & S2\\\midrule
+Generated SM rate [fb] & 0.049152 & 0.037506\\
+Generated $\kh=2$ rate [fb] & 0.043220 & 0.031697\\
+Interference minimum & 1.55533 & 1.57579\\
+Second fitted equal-rate solution & 2.11067 & 2.15158\\
+Fit $\chi^2/N_{\rm dof}$ & $14.55/20$ & $12.89/20$\\\bottomrule
+\end{tabular}
+\captionof{table}{Physical four-bottom rates and fitted degeneracy parameters.}
+\end{center}
+
+\subsectionline{Conclusions and next steps}
+The invariant mass is strongly coupling dependent; much of the azimuthal response is induced by this mass dependence. The polar projections and especially $\xchi$ retain shape differences after mass matching, motivating joint mass--angle measurements for resolving the rate ambiguity. The generated $\kh=2$ point is near, but not at, either fitted alternative solution. No claim of experimental precision or exclusion is made. Next steps are uncertainty propagation, common-support likelihood tests at the fitted equal-rate values, and assessment of backgrounds, charge identification and detector effects.
+
+{\small\setlength{\parskip}{0pt}
+\begin{thebibliography}{9}
+\setlength{\itemsep}{0pt}
+\bibitem{PreviousNote} H. Khanpour, \emph{Higgs Self-Coupling and Angular Correlations at an Asymmetric $e^-\mu^+$ Collider at $\sqrt{s}=1$ TeV}, internal discussion note (2026).
+\bibitem{ATLAS:2024HH} G. Aad et al. (ATLAS), Phys. Rev. Lett. \textbf{133}, 101801 (2024).
+\bibitem{MG5} J. Alwall et al., JHEP \textbf{07}, 079 (2014).
+\bibitem{MadSpin} P. Artoisenet et al., JHEP \textbf{03}, 015 (2013).
+\end{thebibliography}
+}
+\end{document}

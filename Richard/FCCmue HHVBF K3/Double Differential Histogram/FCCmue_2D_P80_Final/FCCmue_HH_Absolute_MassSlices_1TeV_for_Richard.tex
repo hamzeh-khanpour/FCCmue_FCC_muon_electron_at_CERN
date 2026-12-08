@@ -1,0 +1,121 @@
+
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=17mm,right=17mm,top=19mm,bottom=17mm,headheight=14pt,headsep=6pt]{geometry}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+
+\usepackage{lmodern,amsmath,amssymb,bm,booktabs,tabularx,graphicx,xcolor,microtype,fancyhdr,caption,lastpage,hyperref}
+
+\definecolor{navy}{RGB}{27,55,83}
+\definecolor{inkgray}{RGB}{80,88,94}
+\hypersetup{colorlinks=true,linkcolor=navy,pdftitle={FCC-mue: Absolute double-differential Higgs-pair cross sections at 1 TeV},pdfauthor={Hamzeh Khanpour}}
+
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\scriptsize\color{navy}FCC-$\mu$e: $hh\to4b$}
+\fancyhead[R]{\scriptsize\color{inkgray}$\sqrt{s}=1$ TeV}
+\fancyfoot[C]{\scriptsize\thepage\,/\,\pageref*{LastPage}}
+\renewcommand{\headrulewidth}{0.35pt}\renewcommand{\footrulewidth}{0pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}
+\captionsetup{font=small,labelfont=bf,skip=3pt,hypcap=false}
+\newcommand{\sectionline}[1]{\par\medskip{\color{navy}\large\bfseries #1}\par\vspace{2pt}\hrule\vspace{4pt}}
+\newcommand{\kh}{\kappa_3}
+\newcommand{\Fhat}{\widehat{\bm F}}
+\newcommand{\ddsig}[1]{\frac{d^2\sigma}{dm_{HH}\,d#1}}
+% Compile from the parent directory "Double Differential Histogram".
+% The eight PDFs are used as supplied, without regeneration or alteration.
+\newcommand{\plotroot}{FCCmue_2D_P80_Final/P80_Absolute_DoubleDifferential/E1/TOTAL/P080}
+% Also support compiling next to the independently extracted figure archive.
+
+\IfFileExists{\plotroot/S0/O_Phi/richard/C_absolute_mass_slices.pdf}{}{\renewcommand{\plotroot}{P80_Absolute_DoubleDifferential/E1/TOTAL/P080}}
+
+\newcommand{\absoluteplot}[4]{%
+  \begin{figure}[!ht]
+  \centering
+  \includegraphics[width=\linewidth]{\plotroot/#1/#2/richard/C_absolute_mass_slices.pdf}
+  \caption{Double-differential cross section $\ddsig{#3}$ for Higgs-pair
+  	production in $e^-\mu^+$ collisions at
+  	$\sqrt{s}=1~\mathrm{TeV}$, combining the
+  	charged-current (CC) and neutral-current (NC)
+  	channels with $hh\to b\bar{b}b\bar{b}$.
+  	The beam polarizations are $P_{\mu^+}=+80\%$
+  	and $P_{e^-}=0$ and for #1, #4.}\label{fig:#1-#2}
+  \end{figure}}
+
+\begin{document}
+
+{\color{navy} \bfseries Absolute Double-Differential Higgs-Pair Cross Sections in Mass Intervals\par}
+
+\sectionline{Physics setup}
+We extend the previous single-differential study to absolute joint mass--angle cross sections for the two signal channels
+
+\begin{align*}
+\mathrm{CC}:\quad &e^-\mu^+\to\nu_e\bar\nu_\mu\,hh,\\[-2pt]
+\mathrm{NC}:\quad &e^-\mu^+\to e^-\mu^+\,hh,\qquad h_1,h_2\to b\bar b.
+\end{align*}
+
+The beam energies are $E_{\mu^+}=2$ TeV and $E_{e^-}=125$ GeV, with $P_{\mu^+}=+80\%$ and $P_{e^-}=0$. The combined CC+NC signal is evaluated at leading order using the existing MadGraph5\_aMC@NLO and MadSpin samples with the restricted \texttt{HHVBF\_UFO}. Only $\kh=\lambda_3/\lambda_3^{\mathrm{SM}}$ is varied; $C_V=C_{2V}=1$ and the bottom Yukawa coupling is fixed. The physical $4b$ normalization includes $\mathcal B(h\to b\bar b)^2$ once. The figures retain the seven benchmarks
+\[
+\kh=\{-1,\,0,\,1,\,1.5,\,2,\,5,\,10\},\qquad \kh^{\rm SM}=1.
+\]
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}l l X@{}}\toprule
+Selection & Pairing & Requirements on the four bottom partons\\\midrule
+S0 & Truth & Inclusive $hh\to4b$; no additional acceptance cuts.\\
+S2 & Reconstructed & $p_{T,b}>20$ GeV, $|\eta_b|<5$, $\Delta R_{ij}>0.4$ for all six pairs; both paired masses $110<m_{bb}<130$ GeV.\\\bottomrule
+\end{tabularx}
+\end{center}
+For S2, the three disjoint pairings are tested and the one minimizing $\chi^2_{\rm pair}=\sum_{a=1}^2(m_{bb,a}-m_h)^2/(10~\mathrm{GeV})^2$ is selected. This is a parton-level selection, not detector simulation.
+
+\sectionline{Observables and normalization}
+
+Order the Higgs candidates by decreasing laboratory energy and label their charge-identified daughters as $(p_1,p_2)$ and $(p_3,p_4)$, with $b$ preceding $\bar b$. Define $P_{4b}=\sum_i p_i=(E_{4b},\bm P_{4b})$, $m_{HH}=\sqrt{P_{4b}^2}$ and $\Fhat=\bm P_{4b}/|\bm P_{4b}|$. Boost all four momenta to the common $4b$ rest frame without rotating the coordinate axes. With $\bm u_i=\bm p_i^*/|\bm p_i^*|$, $\bm q_{ij}=\bm u_i\times\bm u_j$ and $\widehat{\bm n}_{ij}=\bm q_{ij}/|\bm q_{ij}|$, the angular variables are
+
+\begin{align*}
+O_\Phi&=\bm q_{12}\cdot\bm q_{34}, & O_\Theta&=\bm q_{12}\cdot\Fhat,\\
+\cos\Theta&=\widehat{\bm n}_{12}\cdot\Fhat,&
+\cos\chi&=\frac{\bm p_1^*+\bm p_2^*}{|\bm p_1^*+\bm p_2^*|}\cdot\Fhat.
+\end{align*}
+
+The lab direction $\Fhat$ is retained as an external reference. For equal-mass, energy-ordered Higgs bosons, $\cos\chi\geq0$. The supplied $\cos\chi$ histograms have no entries at negative values, so the plotted $[0,1]$ distribution also represents $|\cos\chi|$ for these samples.
+\[
+\boxed{\ddsig{O_\Phi},\quad\ddsig{O_\Theta},\quad\ddsig{\cos\Theta},\quad\ddsig{|\cos\chi|}}
+\]
+For each mass interval $[m_i,m_{i+1})$, the angular histogram displays the bin-averaged absolute density
+\[
+\left\langle\ddsig{X}\right\rangle_{ij}
+=\frac{\sigma_{ij}}{(m_{i+1}-m_i)\,\Delta X_j}
+\quad [\mathrm{fb/GeV}],
+\]
+where $\sigma_{ij}$ is the physical cross section in the corresponding mass-angle bin. The six mass intervals have edges $250,300,350,400,500,650,1000$ GeV; $\Delta X_j=0.05$. The vertical axes are logarithmic (zero bins omitted), and their scales may differ between panels. 
+
+
+\clearpage
+
+\sectionline{Azimuthal observable: $O_\Phi$}
+\absoluteplot{S0}{O_Phi}{O_\Phi}{inclusive truth-level pairing}
+\absoluteplot{S2}{O_Phi}{O_\Phi}{resolved four-bottom parton selection}
+
+\clearpage
+
+\sectionline{Raw polar observable: $O_\Theta$}
+\absoluteplot{S0}{O_Theta}{O_\Theta}{inclusive truth-level pairing}
+\absoluteplot{S2}{O_Theta}{O_\Theta}{resolved four-bottom parton selection}
+
+
+\clearpage
+
+\sectionline{Normalized polar observable: $\cos\Theta$}
+\absoluteplot{S0}{cosTheta}{\cos\Theta}{inclusive truth-level pairing}
+\absoluteplot{S2}{cosTheta}{\cos\Theta}{resolved four-bottom parton selection}
+
+\clearpage
+
+\sectionline{Higgs production orientation: $|\cos\chi|$}
+\absoluteplot{S0}{cosChi}{|\cos\chi|}{inclusive truth-level pairing}
+\absoluteplot{S2}{cosChi}{|\cos\chi|}{resolved four-bottom parton selection}
+
+\end{document}
+
+
