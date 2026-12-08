@@ -1,0 +1,12 @@
+{
+  "mg5": "/eos/user/h/hakhanpo/MG5_aMC_v3_6_4",
+  "eos": "/eos/user/h/hakhanpo/FCCmue_HHVBF_4b_Differential_v1_1",
+  "xrootd": "root://eosuser.cern.ch",
+  "worker_setup": "",
+  "worker_python": "/usr/bin/python3",
+  "production": {"cpus":1,"memory":"4GB","disk":"12GB","flavour":"tomorrow"},
+  "analysis": {"cpus":1,"memory":"2GB","disk":"4GB","flavour":"workday"},
+  "plotting": {"cpus":1,"memory":"4GB","disk":"12GB","flavour":"tomorrow"},
+  "min_afs_free_gib": 0.3,
+  "min_eos_headroom_gb": 20.0
+}

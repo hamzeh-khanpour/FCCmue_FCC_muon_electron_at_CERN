@@ -1,0 +1,517 @@
+{
+  "status": "PASS",
+  "figures_per_format": 32,
+  "notes": [
+    "CSV densities and projections checked; no event-level revalidation.",
+    "No uncertainty bands: cross-bin covariance not available in CSV.",
+    "Sparse positive bins shown; not significance plots.",
+    "3D panels have independent z scales.",
+    "Mass-matched ratios from original 5 GeV diagnostic CSV; support may differ by hypothesis."
+  ],
+  "records": [
+    {
+      "selection": "S0",
+      "group": "richard",
+      "observable": "O_Phi",
+      "kappa3": -1,
+      "integrated_sigma_fb": 0.37764958624905265,
+      "density_integral_fb": 0.37764958624905265,
+      "mass_matched_SM_support": 0.99995
+    },
+    {
+      "selection": "S0",
+      "group": "richard",
+      "observable": "O_Phi",
+      "kappa3": 0,
+      "integrated_sigma_fb": 0.16078686321568436,
+      "density_integral_fb": 0.16078686321568436,
+      "mass_matched_SM_support": 0.9999607804785403
+    },
+    {
+      "selection": "S0",
+      "group": "richard",
+      "observable": "O_Phi",
+      "kappa3": 1,
+      "integrated_sigma_fb": 0.04915239545310526,
+      "density_integral_fb": 0.04915239545310526,
+      "mass_matched_SM_support": 1.0
+    },
+    {
+      "selection": "S0",
+      "group": "richard",
+      "observable": "O_Phi",
+      "kappa3": 1.5,
+      "integrated_sigma_fb": 0.03294158644802306,
+      "density_integral_fb": 0.03294158644802306,
+      "mass_matched_SM_support": 0.9999707804785403
+    },
+    {
+      "selection": "S0",
+      "group": "richard",
+      "observable": "O_Phi",
+      "kappa3": 2,
+      "integrated_sigma_fb": 0.04321996299354176,
+      "density_integral_fb": 0.04321996299354176,
+      "mass_matched_SM_support": 0.9999707804785403
+    },
+    {
+      "selection": "S0",
+      "group": "richard",
+      "observable": "O_Phi",
+      "kappa3": 5,
+      "integrated_sigma_fb": 0.6601046537515836,
+      "density_integral_fb": 0.6601046537515836,
+      "mass_matched_SM_support": 0.9996076585643792
+    },
+    {
+      "selection": "S0",
+      "group": "richard",
+      "observable": "O_Phi",
+      "kappa3": 10,
+      "integrated_sigma_fb": 3.803845115707427,
+      "density_integral_fb": 3.803845115707427,
+      "mass_matched_SM_support": 0.9993723414356208
+    },
+    {
+      "selection": "S0",
+      "group": "richard",
+      "observable": "O_Theta",
+      "kappa3": -1,
+      "integrated_sigma_fb": 0.3776495862490526,
+      "density_integral_fb": 0.3776495862490526,
+      "mass_matched_SM_support": 0.99995
+    },
+    {
+      "selection": "S0",
+      "group": "richard",
+      "observable": "O_Theta",
+      "kappa3": 0,
+      "integrated_sigma_fb": 0.16078686321568436,
+      "density_integral_fb": 0.16078686321568436,
+      "mass_matched_SM_support": 0.9999607804785403
+    },
+    {
+      "selection": "S0",
+      "group": "richard",
+      "observable": "O_Theta",
+      "kappa3": 1,
+      "integrated_sigma_fb": 0.049152395453105256,
+      "density_integral_fb": 0.049152395453105256,
+      "mass_matched_SM_support": 1.0
+    },
+    {
+      "selection": "S0",
+      "group": "richard",
+      "observable": "O_Theta",
+      "kappa3": 1.5,
+      "integrated_sigma_fb": 0.03294158644802306,
+      "density_integral_fb": 0.03294158644802306,
+      "mass_matched_SM_support": 0.9999707804785403
+    },
+    {
+      "selection": "S0",
+      "group": "richard",
+      "observable": "O_Theta",
+      "kappa3": 2,
+      "integrated_sigma_fb": 0.04321996299354174,
+      "density_integral_fb": 0.04321996299354174,
+      "mass_matched_SM_support": 0.9999707804785403
+    },
+    {
+      "selection": "S0",
+      "group": "richard",
+      "observable": "O_Theta",
+      "kappa3": 5,
+      "integrated_sigma_fb": 0.6601046537515837,
+      "density_integral_fb": 0.6601046537515837,
+      "mass_matched_SM_support": 0.9996076585643792
+    },
+    {
+      "selection": "S0",
+      "group": "richard",
+      "observable": "O_Theta",
+      "kappa3": 10,
+      "integrated_sigma_fb": 3.8038451157074262,
+      "density_integral_fb": 3.8038451157074262,
+      "mass_matched_SM_support": 0.9993723414356208
+    },
+    {
+      "selection": "S0",
+      "group": "richard",
+      "observable": "cosTheta",
+      "kappa3": -1,
+      "integrated_sigma_fb": 0.37764958624905265,
+      "density_integral_fb": 0.37764958624905265,
+      "mass_matched_SM_support": 0.99995
+    },
+    {
+      "selection": "S0",
+      "group": "richard",
+      "observable": "cosTheta",
+      "kappa3": 0,
+      "integrated_sigma_fb": 0.1607868632156843,
+      "density_integral_fb": 0.1607868632156843,
+      "mass_matched_SM_support": 0.9999607804785403
+    },
+    {
+      "selection": "S0",
+      "group": "richard",
+      "observable": "cosTheta",
+      "kappa3": 1,
+      "integrated_sigma_fb": 0.049152395453105256,
+      "density_integral_fb": 0.049152395453105256,
+      "mass_matched_SM_support": 1.0
+    },
+    {
+      "selection": "S0",
+      "group": "richard",
+      "observable": "cosTheta",
+      "kappa3": 1.5,
+      "integrated_sigma_fb": 0.03294158644802306,
+      "density_integral_fb": 0.03294158644802306,
+      "mass_matched_SM_support": 0.9999707804785403
+    },
+    {
+      "selection": "S0",
+      "group": "richard",
+      "observable": "cosTheta",
+      "kappa3": 2,
+      "integrated_sigma_fb": 0.04321996299354173,
+      "density_integral_fb": 0.04321996299354173,
+      "mass_matched_SM_support": 0.9999707804785403
+    },
+    {
+      "selection": "S0",
+      "group": "richard",
+      "observable": "cosTheta",
+      "kappa3": 5,
+      "integrated_sigma_fb": 0.6601046537515842,
+      "density_integral_fb": 0.6601046537515841,
+      "mass_matched_SM_support": 0.9996076585643792
+    },
+    {
+      "selection": "S0",
+      "group": "richard",
+      "observable": "cosTheta",
+      "kappa3": 10,
+      "integrated_sigma_fb": 3.8038451157074307,
+      "density_integral_fb": 3.8038451157074302,
+      "mass_matched_SM_support": 0.9993723414356208
+    },
+    {
+      "selection": "S0",
+      "group": "richard",
+      "observable": "cosChi",
+      "kappa3": -1,
+      "integrated_sigma_fb": 0.3776495862490526,
+      "density_integral_fb": 0.3776495862490526,
+      "mass_matched_SM_support": 0.99995
+    },
+    {
+      "selection": "S0",
+      "group": "richard",
+      "observable": "cosChi",
+      "kappa3": 0,
+      "integrated_sigma_fb": 0.16078686321568453,
+      "density_integral_fb": 0.16078686321568456,
+      "mass_matched_SM_support": 0.9999607804785403
+    },
+    {
+      "selection": "S0",
+      "group": "richard",
+      "observable": "cosChi",
+      "kappa3": 1,
+      "integrated_sigma_fb": 0.04915239545310529,
+      "density_integral_fb": 0.04915239545310529,
+      "mass_matched_SM_support": 1.0
+    },
+    {
+      "selection": "S0",
+      "group": "richard",
+      "observable": "cosChi",
+      "kappa3": 1.5,
+      "integrated_sigma_fb": 0.03294158644802305,
+      "density_integral_fb": 0.03294158644802305,
+      "mass_matched_SM_support": 0.9999707804785403
+    },
+    {
+      "selection": "S0",
+      "group": "richard",
+      "observable": "cosChi",
+      "kappa3": 2,
+      "integrated_sigma_fb": 0.04321996299354178,
+      "density_integral_fb": 0.04321996299354178,
+      "mass_matched_SM_support": 0.9999707804785403
+    },
+    {
+      "selection": "S0",
+      "group": "richard",
+      "observable": "cosChi",
+      "kappa3": 5,
+      "integrated_sigma_fb": 0.6601046537515831,
+      "density_integral_fb": 0.6601046537515831,
+      "mass_matched_SM_support": 0.9996076585643793
+    },
+    {
+      "selection": "S0",
+      "group": "richard",
+      "observable": "cosChi",
+      "kappa3": 10,
+      "integrated_sigma_fb": 3.803845115707422,
+      "density_integral_fb": 3.803845115707422,
+      "mass_matched_SM_support": 0.9993723414356208
+    },
+    {
+      "selection": "S2",
+      "group": "richard",
+      "observable": "O_Phi",
+      "kappa3": -1,
+      "integrated_sigma_fb": 0.2788739556911428,
+      "density_integral_fb": 0.2788739556911428,
+      "mass_matched_SM_support": 0.9998568662490923
+    },
+    {
+      "selection": "S2",
+      "group": "richard",
+      "observable": "O_Phi",
+      "kappa3": 0,
+      "integrated_sigma_fb": 0.11991913129953646,
+      "density_integral_fb": 0.11991913129953645,
+      "mass_matched_SM_support": 0.9999486022540631
+    },
+    {
+      "selection": "S2",
+      "group": "richard",
+      "observable": "O_Phi",
+      "kappa3": 1,
+      "integrated_sigma_fb": 0.03750618617858702,
+      "density_integral_fb": 0.03750618617858702,
+      "mass_matched_SM_support": 1.0
+    },
+    {
+      "selection": "S2",
+      "group": "richard",
+      "observable": "O_Phi",
+      "kappa3": 1.5,
+      "integrated_sigma_fb": 0.02496859126396076,
+      "density_integral_fb": 0.02496859126396076,
+      "mass_matched_SM_support": 0.9999617073976304
+    },
+    {
+      "selection": "S2",
+      "group": "richard",
+      "observable": "O_Phi",
+      "kappa3": 2,
+      "integrated_sigma_fb": 0.03169713757564388,
+      "density_integral_fb": 0.03169713757564388,
+      "mass_matched_SM_support": 0.9999496250823953
+    },
+    {
+      "selection": "S2",
+      "group": "richard",
+      "observable": "O_Phi",
+      "kappa3": 5,
+      "integrated_sigma_fb": 0.4748857974999467,
+      "density_integral_fb": 0.4748857974999467,
+      "mass_matched_SM_support": 0.9993193637380834
+    },
+    {
+      "selection": "S2",
+      "group": "richard",
+      "observable": "O_Phi",
+      "kappa3": 10,
+      "integrated_sigma_fb": 2.7458832434243554,
+      "density_integral_fb": 2.7458832434243554,
+      "mass_matched_SM_support": 0.9993537566518753
+    },
+    {
+      "selection": "S2",
+      "group": "richard",
+      "observable": "O_Theta",
+      "kappa3": -1,
+      "integrated_sigma_fb": 0.27887395569114276,
+      "density_integral_fb": 0.27887395569114276,
+      "mass_matched_SM_support": 0.9998568662490923
+    },
+    {
+      "selection": "S2",
+      "group": "richard",
+      "observable": "O_Theta",
+      "kappa3": 0,
+      "integrated_sigma_fb": 0.11991913129953642,
+      "density_integral_fb": 0.11991913129953642,
+      "mass_matched_SM_support": 0.9999486022540631
+    },
+    {
+      "selection": "S2",
+      "group": "richard",
+      "observable": "O_Theta",
+      "kappa3": 1,
+      "integrated_sigma_fb": 0.03750618617858701,
+      "density_integral_fb": 0.03750618617858701,
+      "mass_matched_SM_support": 1.0
+    },
+    {
+      "selection": "S2",
+      "group": "richard",
+      "observable": "O_Theta",
+      "kappa3": 1.5,
+      "integrated_sigma_fb": 0.02496859126396076,
+      "density_integral_fb": 0.02496859126396076,
+      "mass_matched_SM_support": 0.9999617073976304
+    },
+    {
+      "selection": "S2",
+      "group": "richard",
+      "observable": "O_Theta",
+      "kappa3": 2,
+      "integrated_sigma_fb": 0.03169713757564387,
+      "density_integral_fb": 0.03169713757564388,
+      "mass_matched_SM_support": 0.9999496250823953
+    },
+    {
+      "selection": "S2",
+      "group": "richard",
+      "observable": "O_Theta",
+      "kappa3": 5,
+      "integrated_sigma_fb": 0.47488579749994697,
+      "density_integral_fb": 0.4748857974999469,
+      "mass_matched_SM_support": 0.9993193637380836
+    },
+    {
+      "selection": "S2",
+      "group": "richard",
+      "observable": "O_Theta",
+      "kappa3": 10,
+      "integrated_sigma_fb": 2.745883243424356,
+      "density_integral_fb": 2.745883243424356,
+      "mass_matched_SM_support": 0.9993537566518753
+    },
+    {
+      "selection": "S2",
+      "group": "richard",
+      "observable": "cosTheta",
+      "kappa3": -1,
+      "integrated_sigma_fb": 0.2788739556911428,
+      "density_integral_fb": 0.2788739556911428,
+      "mass_matched_SM_support": 0.9998568662490923
+    },
+    {
+      "selection": "S2",
+      "group": "richard",
+      "observable": "cosTheta",
+      "kappa3": 0,
+      "integrated_sigma_fb": 0.1199191312995364,
+      "density_integral_fb": 0.1199191312995364,
+      "mass_matched_SM_support": 0.9999486022540631
+    },
+    {
+      "selection": "S2",
+      "group": "richard",
+      "observable": "cosTheta",
+      "kappa3": 1,
+      "integrated_sigma_fb": 0.03750618617858701,
+      "density_integral_fb": 0.03750618617858701,
+      "mass_matched_SM_support": 1.0
+    },
+    {
+      "selection": "S2",
+      "group": "richard",
+      "observable": "cosTheta",
+      "kappa3": 1.5,
+      "integrated_sigma_fb": 0.02496859126396076,
+      "density_integral_fb": 0.02496859126396076,
+      "mass_matched_SM_support": 0.9999617073976304
+    },
+    {
+      "selection": "S2",
+      "group": "richard",
+      "observable": "cosTheta",
+      "kappa3": 2,
+      "integrated_sigma_fb": 0.031697137575643866,
+      "density_integral_fb": 0.031697137575643866,
+      "mass_matched_SM_support": 0.9999496250823953
+    },
+    {
+      "selection": "S2",
+      "group": "richard",
+      "observable": "cosTheta",
+      "kappa3": 5,
+      "integrated_sigma_fb": 0.4748857974999469,
+      "density_integral_fb": 0.4748857974999469,
+      "mass_matched_SM_support": 0.9993193637380834
+    },
+    {
+      "selection": "S2",
+      "group": "richard",
+      "observable": "cosTheta",
+      "kappa3": 10,
+      "integrated_sigma_fb": 2.7458832434243567,
+      "density_integral_fb": 2.7458832434243567,
+      "mass_matched_SM_support": 0.9993537566518753
+    },
+    {
+      "selection": "S2",
+      "group": "richard",
+      "observable": "cosChi",
+      "kappa3": -1,
+      "integrated_sigma_fb": 0.2788739556911427,
+      "density_integral_fb": 0.2788739556911427,
+      "mass_matched_SM_support": 0.9998568662490923
+    },
+    {
+      "selection": "S2",
+      "group": "richard",
+      "observable": "cosChi",
+      "kappa3": 0,
+      "integrated_sigma_fb": 0.11991913129953659,
+      "density_integral_fb": 0.11991913129953659,
+      "mass_matched_SM_support": 0.9999486022540631
+    },
+    {
+      "selection": "S2",
+      "group": "richard",
+      "observable": "cosChi",
+      "kappa3": 1,
+      "integrated_sigma_fb": 0.03750618617858702,
+      "density_integral_fb": 0.03750618617858702,
+      "mass_matched_SM_support": 1.0
+    },
+    {
+      "selection": "S2",
+      "group": "richard",
+      "observable": "cosChi",
+      "kappa3": 1.5,
+      "integrated_sigma_fb": 0.024968591263960758,
+      "density_integral_fb": 0.02496859126396076,
+      "mass_matched_SM_support": 0.9999617073976304
+    },
+    {
+      "selection": "S2",
+      "group": "richard",
+      "observable": "cosChi",
+      "kappa3": 2,
+      "integrated_sigma_fb": 0.03169713757564389,
+      "density_integral_fb": 0.03169713757564389,
+      "mass_matched_SM_support": 0.9999496250823953
+    },
+    {
+      "selection": "S2",
+      "group": "richard",
+      "observable": "cosChi",
+      "kappa3": 5,
+      "integrated_sigma_fb": 0.4748857974999471,
+      "density_integral_fb": 0.4748857974999472,
+      "mass_matched_SM_support": 0.9993193637380836
+    },
+    {
+      "selection": "S2",
+      "group": "richard",
+      "observable": "cosChi",
+      "kappa3": 10,
+      "integrated_sigma_fb": 2.7458832434243554,
+      "density_integral_fb": 2.7458832434243563,
+      "mass_matched_SM_support": 0.9993537566518753
+    }
+  ]
+}

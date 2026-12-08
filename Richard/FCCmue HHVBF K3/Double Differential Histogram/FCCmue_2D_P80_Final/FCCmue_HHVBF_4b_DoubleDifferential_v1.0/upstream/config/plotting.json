@@ -1,0 +1,8 @@
+{
+  "selected_kappa3": [-1,0,1,1.5,2,5,10],
+  "coupling_group_size": 7,
+  "polarization_kappa3": [0,1,2,5],
+  "selections": ["S0","S1","S2"],
+  "channels": ["CC","NC","TOTAL"],
+  "dpi": 250
+}

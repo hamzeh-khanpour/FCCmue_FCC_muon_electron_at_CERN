@@ -1,0 +1,18 @@
+test_cards (test_core.GridTests.test_cards) ... ok
+test_grid (test_core.GridTests.test_grid) ... ok
+test_boost (test_core.PhysicsTests.test_boost) ... ok
+test_charge_sign_and_invalid_ancestry (test_core.PhysicsTests.test_charge_sign_and_invalid_ancestry) ... ok
+test_degenerate_normals_and_flight (test_core.PhysicsTests.test_degenerate_normals_and_flight) ... ok
+test_histogram_covariance (test_core.PhysicsTests.test_histogram_covariance) ... ok
+test_lhe_ancestry_angles (test_core.PhysicsTests.test_lhe_ancestry_angles) ... ok
+test_truncated_lhe (test_core.PhysicsTests.test_truncated_lhe) ... ok
+test_analysis_end_to_end (test_core.WorkflowTests.test_analysis_end_to_end) ... ok
+test_simulated_transfer_collect_export_plot (test_core.WorkflowTests.test_simulated_transfer_collect_export_plot)
+Only synthetic local fixtures, never a claim of CERN output. ... ok
+test_submit_syntax (test_core.WorkflowTests.test_submit_syntax) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 9.318s
+
+OK
+analysis pilot-sm E1_CC_P000_kp1 PASS

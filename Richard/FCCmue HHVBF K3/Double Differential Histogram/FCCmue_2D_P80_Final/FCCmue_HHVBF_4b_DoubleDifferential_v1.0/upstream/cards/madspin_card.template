@@ -1,0 +1,4 @@
+set spinmode none
+set seed @DECAY_SEED@
+decay h > b b~
+launch

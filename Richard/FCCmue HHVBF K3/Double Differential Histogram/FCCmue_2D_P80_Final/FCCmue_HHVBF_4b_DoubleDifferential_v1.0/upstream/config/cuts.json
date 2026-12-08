@@ -1,0 +1,7 @@
+{
+  "S0": {"pairing":"truth"},
+  "S1": {"pairing":"truth","eta_max":5.0,"mass_window":[110,130]},
+  "S2": {"pairing":"reco","pt_min":20,"eta_max":5.0,"dr_min":0.4,"mass_window":[110,130]},
+  "S2_truth": {"pairing":"truth","pt_min":20,"eta_max":5.0,"dr_min":0.4,"mass_window":[110,130]},
+  "S2_central": {"pairing":"reco","pt_min":20,"eta_max":2.5,"dr_min":0.4,"mass_window":[110,130]}
+}

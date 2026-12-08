@@ -1,0 +1,7 @@
+set automatic_html_opening False
+set group_subprocesses False
+set gauge unitary
+import model HHVBF_UFO_FCCmue-fccmue
+generate e- mu+ > ve vm~ h h QCD=0 QED=4 CV=2 C2V=1 C3=1 @1
+add process e- mu+ > e- mu+ h h QCD=0 QED=4 CV=2 C2V=1 C3=1 @2
+output @OUTPUT@

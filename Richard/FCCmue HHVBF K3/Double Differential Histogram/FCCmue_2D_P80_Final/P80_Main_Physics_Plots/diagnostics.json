@@ -1,0 +1,642 @@
+[
+  {
+    "channel": "TOTAL",
+    "energy": "E1",
+    "pol": 80,
+    "rate_fit": {
+      "chi2": 14.550395055595493,
+      "coefficients_fb": [
+        0.16067112091144342,
+        -0.1644421888010275,
+        0.05286392977536007
+      ],
+      "matched_kappa": 2.110669023279351,
+      "max_abs_pull": 2.0442528782262723,
+      "minimum_kappa": 1.5553345116396755,
+      "ndof": 20,
+      "note": "Rate fit only; matched value is not a generated event sample.",
+      "status": "PASS"
+    },
+    "selection": "S0"
+  },
+  {
+    "channel": "TOTAL",
+    "energy": "E1",
+    "finite_hypothesis_tests": [
+      {
+        "joint_q_per_fb_inv": 0.015128282465497547,
+        "kappa3": 1.9,
+        "mass_q_per_fb_inv": 0.014635831688481687,
+        "note": "Actual sample; common populated cell mask; signal-only, no backgrounds or MC-nuisance treatment.",
+        "rate_q_per_fb_inv": 0.0024030025143049853,
+        "retained_BSM_fraction": 0.9997279745199074,
+        "retained_SM_fraction": 0.9996939023927013
+      },
+      {
+        "joint_q_per_fb_inv": 0.01776185666371722,
+        "kappa3": 2,
+        "mass_q_per_fb_inv": 0.017253305671760557,
+        "note": "Actual sample; common populated cell mask; signal-only, no backgrounds or MC-nuisance treatment.",
+        "rate_q_per_fb_inv": 0.0007778446044089411,
+        "retained_BSM_fraction": 0.9998516449993887,
+        "retained_SM_fraction": 0.9997376585643791
+      },
+      {
+        "joint_q_per_fb_inv": 0.1339114305588362,
+        "kappa3": 3,
+        "mass_q_per_fb_inv": 0.1333925386051843,
+        "note": "Actual sample; common populated cell mask; signal-only, no backgrounds or MC-nuisance treatment.",
+        "rate_q_per_fb_inv": 0.08295136280666475,
+        "retained_BSM_fraction": 0.9995794858829246,
+        "retained_SM_fraction": 0.997693121914161
+      }
+    ],
+    "information": {
+      "gain_joint_over_mass": 1.0587340060135901,
+      "joint_per_fb_inv": 0.09181183032344548,
+      "mass_per_fb_inv": 0.08671850512211371,
+      "note": "Observable-specific common mask, finite-difference derivative, signal only; MC derivative noise can inflate gain. Not an experimental precision or a cross-observable ranking.",
+      "rate_per_fb_inv": 0.07018150759659442,
+      "retained_SM_fraction": 0.9996939023927013,
+      "status": "diagnostic"
+    },
+    "observable": "O_Phi",
+    "pol": 80,
+    "quadratic_bin_audit": {
+      "evaluated": 230,
+      "note": "Independent per-bin fits; sparse and failed physical/pull checks flagged. No off-grid histograms advertised as generated data.",
+      "passed": 230
+    },
+    "selection": "S0"
+  },
+  {
+    "channel": "TOTAL",
+    "energy": "E1",
+    "finite_hypothesis_tests": [
+      {
+        "joint_q_per_fb_inv": 0.016641842089165942,
+        "kappa3": 1.9,
+        "mass_q_per_fb_inv": 0.014642924229033254,
+        "note": "Actual sample; common populated cell mask; signal-only, no backgrounds or MC-nuisance treatment.",
+        "rate_q_per_fb_inv": 0.0024071958220900497,
+        "retained_BSM_fraction": 0.9992041783606488,
+        "retained_SM_fraction": 0.9994115609570806
+      },
+      {
+        "joint_q_per_fb_inv": 0.019944195680153952,
+        "kappa3": 2,
+        "mass_q_per_fb_inv": 0.017263516158250475,
+        "note": "Actual sample; common populated cell mask; signal-only, no backgrounds or MC-nuisance treatment.",
+        "rate_q_per_fb_inv": 0.0007828283372518247,
+        "retained_BSM_fraction": 0.9991876994648751,
+        "retained_SM_fraction": 0.9995084390429193
+      },
+      {
+        "joint_q_per_fb_inv": 0.1474977041934287,
+        "kappa3": 3,
+        "mass_q_per_fb_inv": 0.13346215787415772,
+        "note": "Actual sample; common populated cell mask; signal-only, no backgrounds or MC-nuisance treatment.",
+        "rate_q_per_fb_inv": 0.08270827407282604,
+        "retained_BSM_fraction": 0.9993011682352306,
+        "retained_SM_fraction": 0.9995084390429193
+      }
+    ],
+    "information": {
+      "gain_joint_over_mass": 1.0906248816308242,
+      "joint_per_fb_inv": 0.09456726633335345,
+      "mass_per_fb_inv": 0.08670925074801697,
+      "note": "Observable-specific common mask, finite-difference derivative, signal only; MC derivative noise can inflate gain. Not an experimental precision or a cross-observable ranking.",
+      "rate_per_fb_inv": 0.07019702020453054,
+      "retained_SM_fraction": 0.9994115609570806,
+      "status": "diagnostic"
+    },
+    "observable": "O_Theta",
+    "pol": 80,
+    "quadratic_bin_audit": {
+      "evaluated": 226,
+      "note": "Independent per-bin fits; sparse and failed physical/pull checks flagged. No off-grid histograms advertised as generated data.",
+      "passed": 226
+    },
+    "selection": "S0"
+  },
+  {
+    "channel": "TOTAL",
+    "energy": "E1",
+    "finite_hypothesis_tests": [
+      {
+        "joint_q_per_fb_inv": 0.017170379292971605,
+        "kappa3": 1.9,
+        "mass_q_per_fb_inv": 0.014637285262286099,
+        "note": "Actual sample; common populated cell mask; signal-only, no backgrounds or MC-nuisance treatment.",
+        "rate_q_per_fb_inv": 0.0024044256776812427,
+        "retained_BSM_fraction": 1.0,
+        "retained_SM_fraction": 1.0
+      },
+      {
+        "joint_q_per_fb_inv": 0.020599576463863116,
+        "kappa3": 2,
+        "mass_q_per_fb_inv": 0.0172563173893863,
+        "note": "Actual sample; common populated cell mask; signal-only, no backgrounds or MC-nuisance treatment.",
+        "rate_q_per_fb_inv": 0.0007794008684541432,
+        "retained_BSM_fraction": 1.0,
+        "retained_SM_fraction": 1.0
+      },
+      {
+        "joint_q_per_fb_inv": 0.14886107490920816,
+        "kappa3": 3,
+        "mass_q_per_fb_inv": 0.13339770573862006,
+        "note": "Actual sample; common populated cell mask; signal-only, no backgrounds or MC-nuisance treatment.",
+        "rate_q_per_fb_inv": 0.08290982364192036,
+        "retained_BSM_fraction": 0.9997259811772329,
+        "retained_SM_fraction": 0.9983498537789762
+      }
+    ],
+    "information": {
+      "gain_joint_over_mass": 1.097728105866413,
+      "joint_per_fb_inv": 0.0952095938018026,
+      "mass_per_fb_inv": 0.0867333115486332,
+      "note": "Observable-specific common mask, finite-difference derivative, signal only; MC derivative noise can inflate gain. Not an experimental precision or a cross-observable ranking.",
+      "rate_per_fb_inv": 0.07022696034908746,
+      "retained_SM_fraction": 1.0,
+      "status": "diagnostic"
+    },
+    "observable": "cosTheta",
+    "pol": 80,
+    "quadratic_bin_audit": {
+      "evaluated": 240,
+      "note": "Independent per-bin fits; sparse and failed physical/pull checks flagged. No off-grid histograms advertised as generated data.",
+      "passed": 240
+    },
+    "selection": "S0"
+  },
+  {
+    "channel": "TOTAL",
+    "energy": "E1",
+    "finite_hypothesis_tests": [
+      {
+        "joint_q_per_fb_inv": 0.022494757755359907,
+        "kappa3": 1.9,
+        "mass_q_per_fb_inv": 0.01463728526228608,
+        "note": "Actual sample; common populated cell mask; signal-only, no backgrounds or MC-nuisance treatment.",
+        "rate_q_per_fb_inv": 0.0024044256776812566,
+        "retained_BSM_fraction": 1.0,
+        "retained_SM_fraction": 1.0
+      },
+      {
+        "joint_q_per_fb_inv": 0.027828130265280176,
+        "kappa3": 2,
+        "mass_q_per_fb_inv": 0.01725631738938636,
+        "note": "Actual sample; common populated cell mask; signal-only, no backgrounds or MC-nuisance treatment.",
+        "rate_q_per_fb_inv": 0.0007794008684541449,
+        "retained_BSM_fraction": 1.0,
+        "retained_SM_fraction": 1.0
+      },
+      {
+        "joint_q_per_fb_inv": 0.18166222032608242,
+        "kappa3": 3,
+        "mass_q_per_fb_inv": 0.13342350616438517,
+        "note": "Actual sample; common populated cell mask; signal-only, no backgrounds or MC-nuisance treatment.",
+        "rate_q_per_fb_inv": 0.08278789443998652,
+        "retained_BSM_fraction": 1.0,
+        "retained_SM_fraction": 1.0
+      }
+    ],
+    "information": {
+      "gain_joint_over_mass": 1.1264675314948733,
+      "joint_per_fb_inv": 0.09770225935856361,
+      "mass_per_fb_inv": 0.0867333115486323,
+      "note": "Observable-specific common mask, finite-difference derivative, signal only; MC derivative noise can inflate gain. Not an experimental precision or a cross-observable ranking.",
+      "rate_per_fb_inv": 0.07022696034908656,
+      "retained_SM_fraction": 1.0,
+      "status": "diagnostic"
+    },
+    "observable": "cosChi",
+    "pol": 80,
+    "quadratic_bin_audit": {
+      "evaluated": 120,
+      "note": "Independent per-bin fits; sparse and failed physical/pull checks flagged. No off-grid histograms advertised as generated data.",
+      "passed": 119
+    },
+    "selection": "S0"
+  },
+  {
+    "channel": "TOTAL",
+    "energy": "E1",
+    "finite_hypothesis_tests": [
+      {
+        "joint_q_per_fb_inv": 0.022494757755359907,
+        "kappa3": 1.9,
+        "mass_q_per_fb_inv": 0.014637285262286082,
+        "note": "Actual sample; common populated cell mask; signal-only, no backgrounds or MC-nuisance treatment.",
+        "rate_q_per_fb_inv": 0.0024044256776812704,
+        "retained_BSM_fraction": 1.0,
+        "retained_SM_fraction": 1.0
+      },
+      {
+        "joint_q_per_fb_inv": 0.027828130265280176,
+        "kappa3": 2,
+        "mass_q_per_fb_inv": 0.01725631738938636,
+        "note": "Actual sample; common populated cell mask; signal-only, no backgrounds or MC-nuisance treatment.",
+        "rate_q_per_fb_inv": 0.0007794008684541536,
+        "retained_BSM_fraction": 1.0,
+        "retained_SM_fraction": 1.0
+      },
+      {
+        "joint_q_per_fb_inv": 0.18166222032608242,
+        "kappa3": 3,
+        "mass_q_per_fb_inv": 0.1334235061643852,
+        "note": "Actual sample; common populated cell mask; signal-only, no backgrounds or MC-nuisance treatment.",
+        "rate_q_per_fb_inv": 0.0827878944399865,
+        "retained_BSM_fraction": 1.0,
+        "retained_SM_fraction": 1.0
+      }
+    ],
+    "information": {
+      "gain_joint_over_mass": 1.1264675314948733,
+      "joint_per_fb_inv": 0.09770225935856361,
+      "mass_per_fb_inv": 0.0867333115486323,
+      "note": "Observable-specific common mask, finite-difference derivative, signal only; MC derivative noise can inflate gain. Not an experimental precision or a cross-observable ranking.",
+      "rate_per_fb_inv": 0.07022696034908654,
+      "retained_SM_fraction": 1.0,
+      "status": "diagnostic"
+    },
+    "observable": "abs_cosChi",
+    "pol": 80,
+    "quadratic_bin_audit": {
+      "evaluated": 120,
+      "note": "Independent per-bin fits; sparse and failed physical/pull checks flagged. No off-grid histograms advertised as generated data.",
+      "passed": 119
+    },
+    "selection": "S0"
+  },
+  {
+    "channel": "TOTAL",
+    "energy": "E1",
+    "finite_hypothesis_tests": [
+      {
+        "joint_q_per_fb_inv": 0.014861529142402597,
+        "kappa3": 1.9,
+        "mass_q_per_fb_inv": 0.014637285262286125,
+        "note": "Actual sample; common populated cell mask; signal-only, no backgrounds or MC-nuisance treatment.",
+        "rate_q_per_fb_inv": 0.002404425677681253,
+        "retained_BSM_fraction": 1.0,
+        "retained_SM_fraction": 1.0
+      },
+      {
+        "joint_q_per_fb_inv": 0.01750050326834591,
+        "kappa3": 2,
+        "mass_q_per_fb_inv": 0.017256317389386315,
+        "note": "Actual sample; common populated cell mask; signal-only, no backgrounds or MC-nuisance treatment.",
+        "rate_q_per_fb_inv": 0.0007794008684541519,
+        "retained_BSM_fraction": 1.0,
+        "retained_SM_fraction": 1.0
+      },
+      {
+        "joint_q_per_fb_inv": 0.13377291760211163,
+        "kappa3": 3,
+        "mass_q_per_fb_inv": 0.133423506164385,
+        "note": "Actual sample; common populated cell mask; signal-only, no backgrounds or MC-nuisance treatment.",
+        "rate_q_per_fb_inv": 0.08278789443998635,
+        "retained_BSM_fraction": 1.0,
+        "retained_SM_fraction": 1.0
+      }
+    ],
+    "information": {
+      "gain_joint_over_mass": 1.0681415870038429,
+      "joint_per_fb_inv": 0.09264345704365541,
+      "mass_per_fb_inv": 0.08673331154863284,
+      "note": "Observable-specific common mask, finite-difference derivative, signal only; MC derivative noise can inflate gain. Not an experimental precision or a cross-observable ranking.",
+      "rate_per_fb_inv": 0.07022696034908715,
+      "retained_SM_fraction": 1.0,
+      "status": "diagnostic"
+    },
+    "observable": "cosPhi",
+    "pol": 80,
+    "quadratic_bin_audit": {
+      "evaluated": 240,
+      "note": "Independent per-bin fits; sparse and failed physical/pull checks flagged. No off-grid histograms advertised as generated data.",
+      "passed": 240
+    },
+    "selection": "S0"
+  },
+  {
+    "channel": "TOTAL",
+    "energy": "E1",
+    "pol": 80,
+    "rate_fit": {
+      "chi2": 12.88663846481835,
+      "coefficients_fb": [
+        0.11999605834109413,
+        -0.12088474334827412,
+        0.03835685360676487
+      ],
+      "matched_kappa": 2.151581320709634,
+      "max_abs_pull": 1.7749657745180185,
+      "minimum_kappa": 1.575790660354817,
+      "ndof": 20,
+      "note": "Rate fit only; matched value is not a generated event sample.",
+      "status": "PASS"
+    },
+    "selection": "S2"
+  },
+  {
+    "channel": "TOTAL",
+    "energy": "E1",
+    "finite_hypothesis_tests": [
+      {
+        "joint_q_per_fb_inv": 0.01134870543438224,
+        "kappa3": 1.9,
+        "mass_q_per_fb_inv": 0.010886491435157485,
+        "note": "Actual sample; common populated cell mask; signal-only, no backgrounds or MC-nuisance treatment.",
+        "rate_q_per_fb_inv": 0.002445266782628852,
+        "retained_BSM_fraction": 0.9995945763155718,
+        "retained_SM_fraction": 0.9996148366948886
+      },
+      {
+        "joint_q_per_fb_inv": 0.012951400813516246,
+        "kappa3": 2,
+        "mass_q_per_fb_inv": 0.01249598701264931,
+        "note": "Actual sample; common populated cell mask; signal-only, no backgrounds or MC-nuisance treatment.",
+        "rate_q_per_fb_inv": 0.0010035847778941571,
+        "retained_BSM_fraction": 0.9996365440679497,
+        "retained_SM_fraction": 0.9995574936037094
+      },
+      {
+        "joint_q_per_fb_inv": 0.09297396227552691,
+        "kappa3": 3,
+        "mass_q_per_fb_inv": 0.09247686258555597,
+        "note": "Actual sample; common populated cell mask; signal-only, no backgrounds or MC-nuisance treatment.",
+        "rate_q_per_fb_inv": 0.05470223027465308,
+        "retained_BSM_fraction": 0.9992421270855638,
+        "retained_SM_fraction": 0.9966864443341455
+      }
+    ],
+    "information": {
+      "gain_joint_over_mass": 1.0689025338327969,
+      "joint_per_fb_inv": 0.06985060317189272,
+      "mass_per_fb_inv": 0.06534796294422397,
+      "note": "Observable-specific common mask, finite-difference derivative, signal only; MC derivative noise can inflate gain. Not an experimental precision or a cross-observable ranking.",
+      "rate_per_fb_inv": 0.05286359216097263,
+      "retained_SM_fraction": 0.9997489566155577,
+      "status": "diagnostic"
+    },
+    "observable": "O_Phi",
+    "pol": 80,
+    "quadratic_bin_audit": {
+      "evaluated": 228,
+      "note": "Independent per-bin fits; sparse and failed physical/pull checks flagged. No off-grid histograms advertised as generated data.",
+      "passed": 228
+    },
+    "selection": "S2"
+  },
+  {
+    "channel": "TOTAL",
+    "energy": "E1",
+    "finite_hypothesis_tests": [
+      {
+        "joint_q_per_fb_inv": 0.012680277777500672,
+        "kappa3": 1.9,
+        "mass_q_per_fb_inv": 0.010886336156573228,
+        "note": "Actual sample; common populated cell mask; signal-only, no backgrounds or MC-nuisance treatment.",
+        "rate_q_per_fb_inv": 0.002442782500264175,
+        "retained_BSM_fraction": 0.9990979708900921,
+        "retained_SM_fraction": 0.999054767255994
+      },
+      {
+        "joint_q_per_fb_inv": 0.014877498872516506,
+        "kappa3": 2,
+        "mass_q_per_fb_inv": 0.012504817206615716,
+        "note": "Actual sample; common populated cell mask; signal-only, no backgrounds or MC-nuisance treatment.",
+        "rate_q_per_fb_inv": 0.0010073553393358647,
+        "retained_BSM_fraction": 0.9991698073973131,
+        "retained_SM_fraction": 0.9994264421680368
+      },
+      {
+        "joint_q_per_fb_inv": 0.10521992619792986,
+        "kappa3": 3,
+        "mass_q_per_fb_inv": 0.09254567120720643,
+        "note": "Actual sample; common populated cell mask; signal-only, no backgrounds or MC-nuisance treatment.",
+        "rate_q_per_fb_inv": 0.054495234269143586,
+        "retained_BSM_fraction": 0.9990253031640929,
+        "retained_SM_fraction": 0.999054767255994
+      }
+    ],
+    "information": {
+      "gain_joint_over_mass": 1.1211662472743567,
+      "joint_per_fb_inv": 0.07325306398456001,
+      "mass_per_fb_inv": 0.06533648703985155,
+      "note": "Observable-specific common mask, finite-difference derivative, signal only; MC derivative noise can inflate gain. Not an experimental precision or a cross-observable ranking.",
+      "rate_per_fb_inv": 0.05288574789303966,
+      "retained_SM_fraction": 0.9993005048740249,
+      "status": "diagnostic"
+    },
+    "observable": "O_Theta",
+    "pol": 80,
+    "quadratic_bin_audit": {
+      "evaluated": 226,
+      "note": "Independent per-bin fits; sparse and failed physical/pull checks flagged. No off-grid histograms advertised as generated data.",
+      "passed": 226
+    },
+    "selection": "S2"
+  },
+  {
+    "channel": "TOTAL",
+    "energy": "E1",
+    "finite_hypothesis_tests": [
+      {
+        "joint_q_per_fb_inv": 0.01299978165536758,
+        "kappa3": 1.9,
+        "mass_q_per_fb_inv": 0.010887100293434553,
+        "note": "Actual sample; common populated cell mask; signal-only, no backgrounds or MC-nuisance treatment.",
+        "rate_q_per_fb_inv": 0.0024458530281927376,
+        "retained_BSM_fraction": 1.0,
+        "retained_SM_fraction": 1.0
+      },
+      {
+        "joint_q_per_fb_inv": 0.015306932939500126,
+        "kappa3": 2,
+        "mass_q_per_fb_inv": 0.012494863897731667,
+        "note": "Actual sample; common populated cell mask; signal-only, no backgrounds or MC-nuisance treatment.",
+        "rate_q_per_fb_inv": 0.00100303324078432,
+        "retained_BSM_fraction": 0.9999009776096315,
+        "retained_SM_fraction": 0.9997571392422149
+      },
+      {
+        "joint_q_per_fb_inv": 0.10603901606792855,
+        "kappa3": 3,
+        "mass_q_per_fb_inv": 0.0924872193107584,
+        "note": "Actual sample; common populated cell mask; signal-only, no backgrounds or MC-nuisance treatment.",
+        "rate_q_per_fb_inv": 0.054680171096792726,
+        "retained_BSM_fraction": 0.9991896495814646,
+        "retained_SM_fraction": 0.9968879440045648
+      }
+    ],
+    "information": {
+      "gain_joint_over_mass": 1.1288306768167038,
+      "joint_per_fb_inv": 0.0737895658902227,
+      "mass_per_fb_inv": 0.06536814369565935,
+      "note": "Observable-specific common mask, finite-difference derivative, signal only; MC derivative noise can inflate gain. Not an experimental precision or a cross-observable ranking.",
+      "rate_per_fb_inv": 0.052964710999554285,
+      "retained_SM_fraction": 0.9998095598164839,
+      "status": "diagnostic"
+    },
+    "observable": "cosTheta",
+    "pol": 80,
+    "quadratic_bin_audit": {
+      "evaluated": 240,
+      "note": "Independent per-bin fits; sparse and failed physical/pull checks flagged. No off-grid histograms advertised as generated data.",
+      "passed": 240
+    },
+    "selection": "S2"
+  },
+  {
+    "channel": "TOTAL",
+    "energy": "E1",
+    "finite_hypothesis_tests": [
+      {
+        "joint_q_per_fb_inv": 0.016897763972562638,
+        "kappa3": 1.9,
+        "mass_q_per_fb_inv": 0.010887100293434567,
+        "note": "Actual sample; common populated cell mask; signal-only, no backgrounds or MC-nuisance treatment.",
+        "rate_q_per_fb_inv": 0.002445853028192755,
+        "retained_BSM_fraction": 1.0,
+        "retained_SM_fraction": 1.0
+      },
+      {
+        "joint_q_per_fb_inv": 0.02061107985022402,
+        "kappa3": 2,
+        "mass_q_per_fb_inv": 0.012497798269140327,
+        "note": "Actual sample; common populated cell mask; signal-only, no backgrounds or MC-nuisance treatment.",
+        "rate_q_per_fb_inv": 0.001004947655170561,
+        "retained_BSM_fraction": 1.0,
+        "retained_SM_fraction": 1.0
+      },
+      {
+        "joint_q_per_fb_inv": 0.12997143543310802,
+        "kappa3": 3,
+        "mass_q_per_fb_inv": 0.09249910504227944,
+        "note": "Actual sample; common populated cell mask; signal-only, no backgrounds or MC-nuisance treatment.",
+        "rate_q_per_fb_inv": 0.05455062618279842,
+        "retained_BSM_fraction": 1.0,
+        "retained_SM_fraction": 1.0
+      }
+    ],
+    "information": {
+      "gain_joint_over_mass": 1.1410732729169024,
+      "joint_per_fb_inv": 0.07458454400683348,
+      "mass_per_fb_inv": 0.06536350099251254,
+      "note": "Observable-specific common mask, finite-difference derivative, signal only; MC derivative noise can inflate gain. Not an experimental precision or a cross-observable ranking.",
+      "rate_per_fb_inv": 0.052933633232339426,
+      "retained_SM_fraction": 1.0,
+      "status": "diagnostic"
+    },
+    "observable": "cosChi",
+    "pol": 80,
+    "quadratic_bin_audit": {
+      "evaluated": 120,
+      "note": "Independent per-bin fits; sparse and failed physical/pull checks flagged. No off-grid histograms advertised as generated data.",
+      "passed": 120
+    },
+    "selection": "S2"
+  },
+  {
+    "channel": "TOTAL",
+    "energy": "E1",
+    "finite_hypothesis_tests": [
+      {
+        "joint_q_per_fb_inv": 0.016897763972562638,
+        "kappa3": 1.9,
+        "mass_q_per_fb_inv": 0.010887100293434569,
+        "note": "Actual sample; common populated cell mask; signal-only, no backgrounds or MC-nuisance treatment.",
+        "rate_q_per_fb_inv": 0.0024458530281927515,
+        "retained_BSM_fraction": 1.0,
+        "retained_SM_fraction": 1.0
+      },
+      {
+        "joint_q_per_fb_inv": 0.02061107985022402,
+        "kappa3": 2,
+        "mass_q_per_fb_inv": 0.012497798269140326,
+        "note": "Actual sample; common populated cell mask; signal-only, no backgrounds or MC-nuisance treatment.",
+        "rate_q_per_fb_inv": 0.0010049476551705645,
+        "retained_BSM_fraction": 1.0,
+        "retained_SM_fraction": 1.0
+      },
+      {
+        "joint_q_per_fb_inv": 0.12997143543310802,
+        "kappa3": 3,
+        "mass_q_per_fb_inv": 0.09249910504227944,
+        "note": "Actual sample; common populated cell mask; signal-only, no backgrounds or MC-nuisance treatment.",
+        "rate_q_per_fb_inv": 0.054550626182798406,
+        "retained_BSM_fraction": 1.0,
+        "retained_SM_fraction": 1.0
+      }
+    ],
+    "information": {
+      "gain_joint_over_mass": 1.1410732729169024,
+      "joint_per_fb_inv": 0.07458454400683348,
+      "mass_per_fb_inv": 0.06536350099251254,
+      "note": "Observable-specific common mask, finite-difference derivative, signal only; MC derivative noise can inflate gain. Not an experimental precision or a cross-observable ranking.",
+      "rate_per_fb_inv": 0.052933633232339405,
+      "retained_SM_fraction": 1.0,
+      "status": "diagnostic"
+    },
+    "observable": "abs_cosChi",
+    "pol": 80,
+    "quadratic_bin_audit": {
+      "evaluated": 120,
+      "note": "Independent per-bin fits; sparse and failed physical/pull checks flagged. No off-grid histograms advertised as generated data.",
+      "passed": 120
+    },
+    "selection": "S2"
+  },
+  {
+    "channel": "TOTAL",
+    "energy": "E1",
+    "finite_hypothesis_tests": [
+      {
+        "joint_q_per_fb_inv": 0.011111406018148914,
+        "kappa3": 1.9,
+        "mass_q_per_fb_inv": 0.010887100293434567,
+        "note": "Actual sample; common populated cell mask; signal-only, no backgrounds or MC-nuisance treatment.",
+        "rate_q_per_fb_inv": 0.002445853028192748,
+        "retained_BSM_fraction": 1.0,
+        "retained_SM_fraction": 1.0
+      },
+      {
+        "joint_q_per_fb_inv": 0.012717092421377654,
+        "kappa3": 2,
+        "mass_q_per_fb_inv": 0.012497798269140322,
+        "note": "Actual sample; common populated cell mask; signal-only, no backgrounds or MC-nuisance treatment.",
+        "rate_q_per_fb_inv": 0.0010049476551705766,
+        "retained_BSM_fraction": 1.0,
+        "retained_SM_fraction": 1.0
+      },
+      {
+        "joint_q_per_fb_inv": 0.09281086644651221,
+        "kappa3": 3,
+        "mass_q_per_fb_inv": 0.09249910504227933,
+        "note": "Actual sample; common populated cell mask; signal-only, no backgrounds or MC-nuisance treatment.",
+        "rate_q_per_fb_inv": 0.054550626182798365,
+        "retained_BSM_fraction": 1.0,
+        "retained_SM_fraction": 1.0
+      }
+    ],
+    "information": {
+      "gain_joint_over_mass": 1.0887987355429891,
+      "joint_per_fb_inv": 0.07116769723131147,
+      "mass_per_fb_inv": 0.06536350099251337,
+      "note": "Observable-specific common mask, finite-difference derivative, signal only; MC derivative noise can inflate gain. Not an experimental precision or a cross-observable ranking.",
+      "rate_per_fb_inv": 0.05293363323234032,
+      "retained_SM_fraction": 1.0,
+      "status": "diagnostic"
+    },
+    "observable": "cosPhi",
+    "pol": 80,
+    "quadratic_bin_audit": {
+      "evaluated": 240,
+      "note": "Independent per-bin fits; sparse and failed physical/pull checks flagged. No off-grid histograms advertised as generated data.",
+      "passed": 240
+    },
+    "selection": "S2"
+  }
+]

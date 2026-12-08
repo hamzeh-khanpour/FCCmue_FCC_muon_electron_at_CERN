@@ -1,0 +1,30 @@
+Richard Ruiz — email received 10 November 2026, approximately 12:48 p.m., transcribed from user-provided message
+
+0. For the process e-mu+ > hh vv/emu, group together the WW/ZZ fusion
+channels, so that you model one giant process (incl. all interfering
+diagrams):
+generate e- mu+ > h h xx xx
+
+1. For fixed beam configuration (energies, etc.), the cross section
+depends on (a) beam polarization and (b) Higgs self-coupling. Plot:
+(a) xsec vs polarization of muon beam
+(b) xsec vs self coupling
+(c) xsec vs (polarization,self-coupling)
+(benchmark = SM)
+
+2. Generate events with h1->bbx, h2->bbx, assuming 100% reconstruction
+efficiencies and 100% tagging/ID rate. Now
+- Label pb1,pb2 momenta from h1; pb3,pb4 momenta from h2
+- Build momentum 4b system in the lab frame, call P4b(lab)
+- Extract 3-direction of P4b(lab), call P4bHat
+- Boost P4b and all pbk to rest frame of 4b system, call Hard/4b frame.
+- Build cross products:
+(a) q12 = pb1(hard)xpb2(hard) / |pb1(hard)||pb2(hard)|
+(b) q34 = pb3(hard)xpb4(hard) / |pb3(hard)||pb4(hard)|
+- Build dot products:
+(a) azimuthal: cosPhi = q12 . q34
+(b) polar: cosTheta = q12 . P4bHat
+- Plot dsigma vs cosPhi [SM+/-BSM x 4-6 pol]
+- Plot dsigma vs cosTheta [SM+/-BSM x 4-6 pol]
+
+NOTE (added by handoff editor): `xx` is an undeclared placeholder in this transcription, not necessarily valid MG5 syntax. The q-vectors are not unit normals; refer to the handoff scientific corrections. `bbx` is Richard's shorthand for b bbar decay products, not a literal MG5 syntax.

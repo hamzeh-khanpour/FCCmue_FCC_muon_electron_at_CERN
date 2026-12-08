@@ -1,0 +1,122 @@
+{
+  "samples": [
+    {
+      "archive": "smclosure_v1_1_E1_CC_HH_P000.tar.gz",
+      "job": {
+        "campaign": "production",
+        "channel": "CC",
+        "decay_seed": 81000112,
+        "electron_GeV": 125,
+        "energy": "E1",
+        "events": 30000,
+        "id": "E1_CC_P000_kp1",
+        "kappa3": 1,
+        "muplus_GeV": 2000,
+        "pol": 0,
+        "seed": 64110037
+      },
+      "status": "PASS",
+      "validation": {
+        "error_fb": 0.00013408139999999998,
+        "events": 30000,
+        "idwtup": -4,
+        "lhe_sha256": "a77b255bdcde4bc6546cde6414a35d36fd47da66af21a0de78b792db1381bacb",
+        "max_momentum_residual_GeV": 7.812893882614112e-08,
+        "max_weight": 7.42573e-05,
+        "min_weight": 7.42573e-05,
+        "sigma_fb": 0.0742573,
+        "sumw": 2.2277190000015934,
+        "sumw2": 0.00016542439809873484
+      }
+    },
+    {
+      "archive": "smclosure_v1_1_E1_NC_HH_P000.tar.gz",
+      "job": {
+        "campaign": "production",
+        "channel": "NC",
+        "decay_seed": 81001492,
+        "electron_GeV": 125,
+        "energy": "E1",
+        "events": 30000,
+        "id": "E1_NC_P000_kp1",
+        "kappa3": 1,
+        "muplus_GeV": 2000,
+        "pol": 0,
+        "seed": 64120037
+      },
+      "status": "PASS",
+      "validation": {
+        "error_fb": 1.5040149999999999e-05,
+        "events": 30000,
+        "idwtup": -4,
+        "lhe_sha256": "a2aa112960e2f955f2b19aa07800577b5b5868b59644c609daff7b29507ac6a8",
+        "max_momentum_residual_GeV": 7.91517087658328e-08,
+        "max_weight": 9.6359e-06,
+        "min_weight": 9.6359e-06,
+        "sigma_fb": 0.009635900000000001,
+        "sumw": 0.2890770000000856,
+        "sumw2": 2.7855170643009228e-06
+      }
+    },
+    {
+      "archive": "smclosure_v1_1_E2_CC_HH_P000.tar.gz",
+      "job": {
+        "campaign": "production",
+        "channel": "CC",
+        "decay_seed": 81002872,
+        "electron_GeV": 200,
+        "energy": "E2",
+        "events": 30000,
+        "id": "E2_CC_P000_kp1",
+        "kappa3": 1,
+        "muplus_GeV": 5000,
+        "pol": 0,
+        "seed": 64210037
+      },
+      "status": "PASS",
+      "validation": {
+        "error_fb": 0.0006545875,
+        "events": 30000,
+        "idwtup": -4,
+        "lhe_sha256": "baa67cd0b3ed45be2062b7c94996af602cfa436c6f41509813e4a97ecd2337eb",
+        "max_momentum_residual_GeV": 1.628652088726791e-07,
+        "max_weight": 0.000419742,
+        "min_weight": 0.000419742,
+        "sigma_fb": 0.419742,
+        "sumw": 12.592260000001488,
+        "sumw2": 0.005285500396916242
+      }
+    },
+    {
+      "archive": "smclosure_v1_1_E2_NC_HH_P000.tar.gz",
+      "job": {
+        "campaign": "production",
+        "channel": "NC",
+        "decay_seed": 81004252,
+        "electron_GeV": 200,
+        "energy": "E2",
+        "events": 30000,
+        "id": "E2_NC_P000_kp1",
+        "kappa3": 1,
+        "muplus_GeV": 5000,
+        "pol": 0,
+        "seed": 64220037
+      },
+      "status": "PASS",
+      "validation": {
+        "error_fb": 8.026378e-05,
+        "events": 30000,
+        "idwtup": -4,
+        "lhe_sha256": "ebecd0b57cc17cee671022ec480929dd2052cd166c38a3f11ffcb8a52c8f4536",
+        "max_momentum_residual_GeV": 1.5825279757576761e-07,
+        "max_weight": 5.47123e-05,
+        "min_weight": 5.47123e-05,
+        "sigma_fb": 0.0547123,
+        "sumw": 1.6413690000008514,
+        "sumw2": 8.980307313868506e-05
+      }
+    }
+  ],
+  "scope": "Archived actual stable-HH LHE validation only; no generation/decays run",
+  "total_events": 120000
+}
