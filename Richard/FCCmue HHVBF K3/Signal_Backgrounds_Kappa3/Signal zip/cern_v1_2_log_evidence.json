@@ -1,0 +1,100 @@
+{
+  "status": "HISTORICAL_LOG_ONLY_NOT_COMPLETED_OUTPUT",
+  "release": "FCCmue_CC_HH_4b_Signal_E1_P0_P80_1M_PY3.11_EOS_MG373_v1.2",
+  "tests_passed": 119,
+  "preflight": "PASS",
+  "free_logical_GB": 910.47,
+  "environment_cluster": 13829826,
+  "worker": "b9p20p5287.cern.ch",
+  "staged_files": 5154,
+  "optional_missing_links": 2,
+  "native_export": "PREPARED",
+  "physics_cluster": 13829828,
+  "stable_events_reported": 18000,
+  "completed_physics": 0,
+  "all_six_exit_code": 1,
+  "madspin_error": "InvalidCmd : Unknown options nb_core",
+  "secondary_error": "tr: invalid option -- '\\'",
+  "rates": [
+    {
+      "pol": 0,
+      "kappa3": 0,
+      "sigma_fb": 0.24449999999999997,
+      "error_fb": 0.00165,
+      "events": 3000,
+      "reference_fb": 0.24425,
+      "reference_error_fb": 0.00049412,
+      "pull": 0.14514648325886445
+    },
+    {
+      "pol": 0,
+      "kappa3": 1,
+      "sigma_fb": 0.07461000000000001,
+      "error_fb": 0.0005049000000000001,
+      "events": 3000,
+      "reference_fb": 0.0742573,
+      "reference_error_fb": 0.00013408139999999998,
+      "pull": 0.6751530505089065
+    },
+    {
+      "pol": 0,
+      "kappa3": 5,
+      "sigma_fb": 1.013,
+      "error_fb": 0.002678,
+      "events": 3000,
+      "reference_fb": 1.01909,
+      "reference_error_fb": 0.001294914,
+      "pull": -2.0473062018263746
+    },
+    {
+      "pol": 80,
+      "kappa3": 0,
+      "sigma_fb": 0.4411,
+      "error_fb": 0.002338,
+      "events": 3000,
+      "reference_fb": 0.44121,
+      "reference_error_fb": 0.00077816,
+      "pull": -0.044641088879896616
+    },
+    {
+      "pol": 80,
+      "kappa3": 1,
+      "sigma_fb": 0.1336,
+      "error_fb": 0.000597,
+      "events": 3000,
+      "reference_fb": 0.1336171,
+      "reference_error_fb": 0.0002250586,
+      "pull": -0.026801968784869786
+    },
+    {
+      "pol": 80,
+      "kappa3": 5,
+      "sigma_fb": 1.8259999999999998,
+      "error_fb": 0.009713,
+      "events": 3000,
+      "reference_fb": 1.83548,
+      "reference_error_fb": 0.0021421920000000002,
+      "pull": -0.953106337710464
+    }
+  ],
+  "ratios": [
+    {
+      "kappa3": 0,
+      "ratio": 1.8040899795501024,
+      "error": 0.01548114012211214,
+      "pull": 0.2641911072337975
+    },
+    {
+      "kappa3": 1,
+      "ratio": 1.7906446856989677,
+      "error": 0.014521113409030874,
+      "pull": -0.644255990399064
+    },
+    {
+      "kappa3": 5,
+      "ratio": 1.8025666337611057,
+      "error": 0.010707231116913057,
+      "pull": 0.23971031661504244
+    }
+  ]
+}
