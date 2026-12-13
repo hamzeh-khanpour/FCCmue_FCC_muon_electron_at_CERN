@@ -1,0 +1,338 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=20mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,graphicx,float,hyperref,xcolor,array,tabularx}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\hypersetup{colorlinks=true,urlcolor=blue,linkcolor=black}
+\setlength{\emergencystretch}{2em}\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\title{\textbf{Independent scientific review}\\FCC-$\mu e$ charged-current Higgs-pair production\\\large SM signal and retained four-bottom templates}
+\author{Scientific and numerical audit of analysis v1.1}
+\date{12 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We independently audited the recovered collected distributions from the 14-million-event baseline study at $\sqrt{s}=1$ TeV. The three software packages passed their external SHA-256 and 520 internal checksum checks. The received result archive is truncated, but all 14 histogram collections, cutflows, cross sections and cutflow covariance matrices (17 files in total) match their hashes in the recovered collection marker. We independently verified all 9,800 expected templates, 2,184 comparable projections, 8,106 1D covariance matrices, 1,120 2D area checks, and 787 recovered figure CSVs. The mass and selection behavior is consistent with on-shell scalar decays and common reconstruction. After the double-mass requirement the FULL and pure-EW shapes nearly coincide with HH, and the Hbb diagnostic is exceptionally HH-like. Its card allows a second resonance; it cannot be interpreted as a pure single-H background. External signal and native direct-decay normalization are not matched. We recommend retaining the baseline and studying mass--angular categories rather than imposing harder cuts. Complete archive provenance, actual event-level reconstruction and matched native amplitude validation remain pending.
+\end{abstract}
+\clearpage
+\tableofcontents
+\clearpage
+\section{Evidence, integrity and scope}
+The inputs are the exact signal v1.3, background v1.5 and analysis v1.1 source archives supplied by the user, and the result export \texttt{sm\_c4db18ab28844084a285aaa1d1fed7d3.tar.gz}. Source archives passed their external digests and ZIP CRC checks; 130 signal, 159 background and 231 analysis internal hashes match. The received gzip stream has premature EOF (353,353,728 bytes received). Streaming recovery yielded 3,951 complete members: 14 NPZ files, 789 CSVs, 789 JSONs, 787 PDFs, 786 PNGs and 786 captions. The collection marker lists 18 files, of which 17 are present and hash-verified; \texttt{metadata.json} is missing, as is the final figure manifest. The analysis source signature is \texttt{ccd6f168bd743eb4...}, matching the recovered figure collection path. Figure metadata names one common source manifest. Without collection metadata and original receipts this is not full end-to-end provenance certification. The partial transfer hash is recorded for identification, not validated against a CERN export sidecar.
+
+E1: directly verified aggregate arrays and CSVs. E2: source inspection and independent analytic tests. E3: theoretical expectations and historical evidence. E4: pending actual native LHE, effective cards and per-chunk receipts. These levels must not be conflated. The earlier failed v1.2 MadSpin log is historical only. No raw event cache, source LHE or native production receipt was available here. No generation or analysis source was modified.
+\section{Collider and amplitude definitions}
+For $e^-$ along $+z$ and $\mu^+$ along $-z$, the nominal beam energies are 125 and 2000 GeV. In the massless beam approximation,
+\[
+s=4E_eE_\mu=10^6\ {\rm GeV}^2,\quad y_{\rm CM}=\tfrac12\ln(125/2000)=-1.386294.
+\]
+The two polarizations are $P_{\mu^+}=0,+0.8$ and $P_e=0$. The source signal card uses the restricted HHVBF UFO, unitary gauge and MG5 3.7.3. The signal process is $\nu_e\bar\nu_\mu HH$, with both H decays forced to $b\bar b$. Source inputs $m_H=125$, $m_b=4.7$ GeV, $G_F=1.16639\times10^{-5}$ GeV$^{-2}$, $1/\alpha_{\rm EW}=132.507$, $\alpha_s=0.118$; the actual background effective SLHA and width conventions remain unprovided. Background G0 disables the nominal $p_T$, $\eta$ and separation cuts; decay-chain modes use a finite BW window (\texttt{bwcutoff=15}). The native generation phase spaces must still be compared.
+
+In the SM potential, with the physical field $h$ and $v=(\sqrt{2}G_F)^{-1/2}$,
+\[
+V(h)=\frac{m_H^2}{2}h^2+\frac{m_H^2}{2v}h^3+\frac{m_H^2}{8v^2}h^4.
+\]
+The trilinear vertex strength is $3m_H^2/v$; the charged gauge interactions include $2m_W^2hW^+W^-/v$ and $m_W^2h^2W^+W^-/v^2$. The restricted model varies $C_3=\kappa_3$ at $C_V=C_{2V}=1$. The VBF topologies are s-channel H exchange, contact $WWHH$, and t/u W exchange; the actual native exported diagram set must be inspected to certify completeness. At fixed inputs the amplitude is $\mathcal M=\mathcal M_0+\kappa_3\mathcal M_1$, so $\sigma=A+B\kappa_3+C\kappa_3^2$ (and similarly binwise), including the cross term. No new coupling fit is performed from the SM-only collection.
+
+\subsection{Actual process cards and overlap}
+\small
+\begin{tabularx}{\linewidth}{lX}
+\toprule ID & Native process card (all include $e^-\mu^+\to\nu_e\bar\nu_\mu$)\\\midrule
+SIG & \texttt{h h QCD=0 QED=4 CV=2 C2V=1 C3=1}; MadSpin $h\to b\bar b$.\\
+A01 & \texttt{b b\string~ b b\string~ QCD<=2 QED<=6}, full coherent.\\
+A02 & \texttt{b b\string~ b b\string~ QCD==0 QED==6}, pure EW.\\
+A05 & \texttt{h b b\string~ QCD=0 QED<=5, (h > b b\string~)}, resonance diagnostic.\\
+A06 & \texttt{h z QCD=0 QED<=4, (h > b b\string~), (z > b b\string~)}.\\
+A07 & \texttt{z z QCD=0 QED<=4, (z > b b\string~)}.\\
+A08 & \texttt{z b b\string~ QCD=0 QED<=5, (z > b b\string~)}.\\
+\bottomrule
+\end{tabularx}
+\normalsize
+
+A01 includes the EW and QCD amplitude sectors and their cross term within the specified tree orders. A03 and derived A04 are excluded from active v1.1 output, not from A01 physics. A01/A02 both contain HH. The decay-chain diagnostics are overlapping approximations, not an exclusive gauge-invariant partition. In particular A05 permits $h^\ast\to b\bar b$ or $Z^\ast\to b\bar b$ in the remaining pair; A08 can also contain a second pole. MG decay-chain syntax selects resonant diagrams with finite widths and spin correlations \cite{mgdecay}. No diagram count or gauge test on the actual native export is independently established here.
+
+\section{Normalization and polarization}
+The code \texttt{inputs.py:rates} combines ten stable signal integration estimates by inverse variance, then applies $0.582^2=0.338724$ once. The SM stable rates implied by the recovered table are 0.07428404 and 0.13369571 fb for P0/P80; the 4b rates are 0.02516179 and 0.04528595 fb. Raw MadSpin LHE weights are not those physical pooled event weights. The code checks stable and decayed event correspondence and treats validated signal as equal-weight. For background chunk $c$:
+\[
+f_{ci}=\frac{\sum_e w_e I_{ei}}{\sum_e w_e},\qquad
+\sigma_i=\sum_c\frac{N_c}{\sum_dN_d}\sigma_c f_{ci}.
+\]
+All 14 recovered groups report 10 chunks, one million events each. Native direct four-bottom samples require no extra branching factor. Aggregate checks independently reproduce cutflow ratios and histogram integrals; the original receipts are needed to recompute the native integration estimates independently.
+
+The reference signal SLHA has $\Gamma_H=0.006382339$ GeV and $m_{Yb}=4.7$ GeV. The tree diagnostic
+\[
+\Gamma_{bb}=\frac{3G_Fm_Hm_{Yb}^2}{4\pi\sqrt2}(1-4m_b^2/m_H^2)^{3/2}
+\]
+gives 0.005390779 GeV, ratio 0.84464 for the \emph{source signal card}, not an actual native background branching fraction. The external 0.582 is a separate physical convention. The actual background native tree branching fraction and V01/V02 closure are not in the received data. Therefore absolute curves are independent template comparisons only. Do not define $B=\sigma_{\rm FULL}-\sigma_{\rm external\ NWA}$, add resonance diagnostics, or compute a physical significance. Even a matched subtraction contains interference.
+
+For the ideal massless CC initial state, $\sigma(P)\simeq(1+P)\sigma(0)$. The inclusive ratios independently calculated below are consistent with 1.8 within quoted numerical errors. The same enhancement of signal and references does not yield intrinsic rejection. Selection efficiencies are stable within the small fluctuations shown in the full tables.
+\begin{table}[H]\centering\small
+\caption{Inclusive polarization ratios; independent MC and integration errors.}
+\begin{tabular}{lrrr}\toprule Sample & P80/P0 & Numerical error & Pull vs 1.8\\\midrule
+SM HH & 1.799790 & 0.000751 & -0.28\\
+A01 FULL & 1.800364 & 0.000809 & 0.45\\
+A02 EW & 1.800465 & 0.000800 & 0.58\\
+A05 Hbb & 1.800103 & 0.000791 & 0.13\\
+A06 HZ & 1.799644 & 0.000796 & -0.45\\
+A07 ZZ & 1.799644 & 0.000762 & -0.47\\
+A08 Zbb & 1.799590 & 0.000784 & -0.52\\
+\bottomrule\end{tabular}\end{table}
+\section{Common reconstruction and selection}
+The actual implementation uses $p=(E,p_x,p_y,p_z)$ with $m^2=E^2-|\mathbf p|^2$. It orders the bottom partons by flavour, considers $(b_1\bar b_1)(b_2\bar b_2)$ and $(b_1\bar b_2)(b_2\bar b_1)$, chooses the minimum $D_{HH}=\sum_i(m_i-125)^2$, then orders the two candidates by decreasing lab energy with a deterministic tie break. Each candidate contains two distinct partons and the total $m_{4b}$ is independent of pairing. $D_{HZ}$ minimizes both H/Z assignments, $D_{ZZ}$ minimizes both Z distances. The source correctly applies the mass window to the best pairing before selecting, not the best passing pairing. Historical branches are separate.
+
+\begin{tabularx}{\linewidth}{lX}\toprule
+PL00 & Exactly two b and two antibottom partons, exclusive CC final state checked on input.\\
+PL01 & All $|\eta_b|<5$.\\
+PL01\_PT & PL01 and all $p_{T,b}>20$ GeV.\\
+PL02 & PL01\_PT and $\min_{i<j}\Delta R_{ij}>0.4$, all six pairs.\\
+PL03 & PL02 and $110<m_1,m_2<130$ GeV.\\
+PL\_REF & Acceptance and two masses only; independent of resolved cuts.\\
+\bottomrule\end{tabularx}
+
+$\eta=\operatorname{asinh}(p_z/p_T)$ and $y=\operatorname{atanh}(p_z/E)$ differ for massive particles. $\Delta R=\sqrt{(\Delta\eta)^2+(\Delta\phi)^2}$ with wrapped azimuth. Source checks positive weights, exclusive identities, beam and momentum closure, bottom mass tolerance and stable-decayed Higgs matching. A separate analytic scalar calculation reconstructed $m_1=m_2=125$ GeV and $m_{4b}=277.308492477$ GeV, plus recoil mass 722.670247 GeV, agreeing with the vectorized common implementation. All common masks pass for that toy. The source suite ran 51/51 tests. This is not a real-event independent test.
+
+The baseline cuts are reasonable at LO direct-parton level. Exact bottom charge is not a general experimental observable; $\Delta R>0.4$ is not jet clustering. No shower, hadronization, detector resolution, tagging or mistagging is modeled. Do not translate the efficiencies directly into experimental acceptance.
+\section{Cutflow results}
+All cross sections below preserve their own native or external normalization. Full errors and selected event counts are provided in CSV. Relative and cumulative efficiency uncertainty propagation was independently reproduced from the supplied common-cut covariance matrices with zero discrepancy at stored precision.
+\begin{table}[H]\centering\small
+\caption{P0 absolute cross sections [fb].}
+\begin{tabular}{lrrrrr}\toprule Sample & PL00 & PL01 & PL01\_PT & PL02 & PL03\\\midrule
+SM HH & 0.025162 & 0.024931 & 0.019956 & 0.019234 & 0.019234\\
+A01 FULL & 0.779541 & 0.774100 & 0.253386 & 0.206961 & 0.028539\\
+A02 EW & 0.371981 & 0.369766 & 0.212319 & 0.197235 & 0.028682\\
+A05 Hbb & 0.186022 & 0.184646 & 0.137098 & 0.130477 & 0.052391\\
+A06 HZ & 0.116651 & 0.115992 & 0.083387 & 0.078847 & 0.001718\\
+A07 ZZ & 0.140747 & 0.140188 & 0.088483 & 0.082915 & 0.001015\\
+A08 Zbb & 0.468509 & 0.466178 & 0.271574 & 0.252390 & 0.003819\\
+\bottomrule\end{tabular}\end{table}\begin{table}[H]\centering\small
+\caption{P0 selected event counts; each starts with 1,000,000.}
+\begin{tabular}{lrrrrr}\toprule Sample & PL00 & PL01 & PL01\_PT & PL02 & PL03\\\midrule
+SM HH & 1,000,000 & 990,833 & 793,101 & 764,400 & 764,400\\
+A01 FULL & 1,000,000 & 993,020 & 325,044 & 265,490 & 36,610\\
+A02 EW & 1,000,000 & 994,046 & 570,778 & 530,228 & 77,106\\
+A05 Hbb & 1,000,000 & 992,600 & 737,000 & 701,403 & 281,638\\
+A06 HZ & 1,000,000 & 994,350 & 714,841 & 675,919 & 14,724\\
+A07 ZZ & 1,000,000 & 996,028 & 628,667 & 589,108 & 7,215\\
+A08 Zbb & 1,000,000 & 995,026 & 579,656 & 538,710 & 8,151\\
+\bottomrule\end{tabular}\end{table}\begin{table}[H]\centering\small
+\caption{P0 cumulative selection efficiencies [percent].}
+\begin{tabular}{lrrrrr}\toprule Sample & PL00 & PL01 & PL01\_PT & PL02 & PL03\\\midrule
+SM HH & 100.000 & 99.083 & 79.310 & 76.440 & 76.440\\
+A01 FULL & 100.000 & 99.302 & 32.504 & 26.549 & 3.661\\
+A02 EW & 100.000 & 99.405 & 57.078 & 53.023 & 7.711\\
+A05 Hbb & 100.000 & 99.260 & 73.700 & 70.140 & 28.164\\
+A06 HZ & 100.000 & 99.435 & 71.484 & 67.592 & 1.472\\
+A07 ZZ & 100.000 & 99.603 & 62.867 & 58.911 & 0.721\\
+A08 Zbb & 100.000 & 99.503 & 57.966 & 53.871 & 0.815\\
+\bottomrule\end{tabular}\end{table}\begin{table}[H]\centering\small
+\caption{P0 relative efficiencies [percent].}
+\begin{tabular}{lrrrrr}\toprule Sample & PL00 & PL01 & PL01\_PT & PL02 & PL03\\\midrule
+SM HH & -- & 99.083 & 80.044 & 96.381 & 100.000\\
+A01 FULL & -- & 99.302 & 32.733 & 81.678 & 13.790\\
+A02 EW & -- & 99.405 & 57.420 & 92.896 & 14.542\\
+A05 Hbb & -- & 99.260 & 74.249 & 95.170 & 40.154\\
+A06 HZ & -- & 99.435 & 71.890 & 94.555 & 2.178\\
+A07 ZZ & -- & 99.603 & 63.117 & 93.707 & 1.225\\
+A08 Zbb & -- & 99.503 & 58.255 & 92.936 & 1.513\\
+\bottomrule\end{tabular}\end{table}\begin{table}[H]\centering\small
+\caption{P80 absolute cross sections [fb].}
+\begin{tabular}{lrrrrr}\toprule Sample & PL00 & PL01 & PL01\_PT & PL02 & PL03\\\midrule
+SM HH & 0.045286 & 0.044869 & 0.035885 & 0.034589 & 0.034589\\
+A01 FULL & 1.403457 & 1.393400 & 0.455707 & 0.372332 & 0.051275\\
+A02 EW & 0.669739 & 0.665743 & 0.382046 & 0.354885 & 0.051631\\
+A05 Hbb & 0.334859 & 0.332395 & 0.247264 & 0.235317 & 0.094665\\
+A06 HZ & 0.209931 & 0.208705 & 0.150037 & 0.141981 & 0.003068\\
+A07 ZZ & 0.253295 & 0.252305 & 0.159400 & 0.149454 & 0.001835\\
+A08 Zbb & 0.843123 & 0.838989 & 0.488255 & 0.453820 & 0.006886\\
+\bottomrule\end{tabular}\end{table}\begin{table}[H]\centering\small
+\caption{P80 selected event counts; each starts with 1,000,000.}
+\begin{tabular}{lrrrrr}\toprule Sample & PL00 & PL01 & PL01\_PT & PL02 & PL03\\\midrule
+SM HH & 1,000,000 & 990,786 & 792,403 & 763,795 & 763,795\\
+A01 FULL & 1,000,000 & 992,834 & 324,703 & 265,296 & 36,535\\
+A02 EW & 1,000,000 & 994,033 & 570,439 & 529,885 & 77,091\\
+A05 Hbb & 1,000,000 & 992,642 & 738,412 & 702,735 & 282,700\\
+A06 HZ & 1,000,000 & 994,158 & 714,695 & 676,320 & 14,614\\
+A07 ZZ & 1,000,000 & 996,094 & 629,305 & 590,041 & 7,243\\
+A08 Zbb & 1,000,000 & 995,096 & 579,103 & 538,261 & 8,167\\
+\bottomrule\end{tabular}\end{table}\begin{table}[H]\centering\small
+\caption{P80 cumulative selection efficiencies [percent].}
+\begin{tabular}{lrrrrr}\toprule Sample & PL00 & PL01 & PL01\_PT & PL02 & PL03\\\midrule
+SM HH & 100.000 & 99.079 & 79.240 & 76.380 & 76.380\\
+A01 FULL & 100.000 & 99.283 & 32.470 & 26.530 & 3.653\\
+A02 EW & 100.000 & 99.403 & 57.044 & 52.989 & 7.709\\
+A05 Hbb & 100.000 & 99.264 & 73.841 & 70.273 & 28.270\\
+A06 HZ & 100.000 & 99.416 & 71.470 & 67.632 & 1.461\\
+A07 ZZ & 100.000 & 99.609 & 62.931 & 59.004 & 0.724\\
+A08 Zbb & 100.000 & 99.510 & 57.910 & 53.826 & 0.817\\
+\bottomrule\end{tabular}\end{table}\begin{table}[H]\centering\small
+\caption{P80 relative efficiencies [percent].}
+\begin{tabular}{lrrrrr}\toprule Sample & PL00 & PL01 & PL01\_PT & PL02 & PL03\\\midrule
+SM HH & -- & 99.079 & 79.977 & 96.390 & 100.000\\
+A01 FULL & -- & 99.283 & 32.705 & 81.704 & 13.771\\
+A02 EW & -- & 99.403 & 57.386 & 92.891 & 14.549\\
+A05 Hbb & -- & 99.264 & 74.389 & 95.168 & 40.229\\
+A06 HZ & -- & 99.416 & 71.889 & 94.631 & 2.161\\
+A07 ZZ & -- & 99.609 & 63.177 & 93.761 & 1.228\\
+A08 Zbb & -- & 99.510 & 58.196 & 92.947 & 1.517\\
+\bottomrule\end{tabular}\end{table}\begin{figure}[H]\centering
+\includegraphics[width=.485\linewidth]{figures/P0_cutflow_efficiency.pdf}
+\includegraphics[width=.485\linewidth]{figures/P80_cutflow_efficiency.pdf}
+\caption{Cumulative cutflows independently regenerated from the recovered CSV.}\end{figure}\begin{figure}[H]\centering
+\includegraphics[width=.485\linewidth]{figures/P0_cutflow_sigma_fb.pdf}
+\includegraphics[width=.485\linewidth]{figures/P80_cutflow_sigma_fb.pdf}
+\caption{Absolute rates on a log scale; overlays are not additive.}\end{figure}
+The $\eta$ cut does very little; the $p_T$ threshold removes about two-thirds of the inclusive FULL rate. After PL03, SM efficiency remains 76.44\% and 76.3795\% at P0/P80; FULL efficiency is 3.6610\% and 3.6535\%. HZ, ZZ and Zbb are strongly reduced. A05 retains about 28.2\%, which is not an ordinary independent background fraction. Historical cutflows and PL\_REF are preserved in the full tables; the historical three-pair or any-passing pairing must not be conflated with the common PL03 definition.
+
+\section{Mass reconstruction and kinematic closure}
+MadSpin \texttt{spinmode none} omits off-shell effects and production--decay spin correlations \cite{madspin}; scalar Higgs is a natural use case. In all four common plotting stages and both polarizations, both signal mass-zoom histograms have no entries outside [124,126) GeV. In P80 PL03 the two neighboring bins contain 381039 and 382756 entries for $m_1$, 381482 and 382313 for $m_2$. The bin boundary is exactly 125 GeV; the nominal 5 GeV histograms and 1 GeV zoom cannot resolve the physical width. This is consistent with on-shell numerical jitter, not evidence for two resonances. Unbinned native data are necessary to verify the exact mass residual distribution. For diagnostic visualizations use centered bins, but do not modify physical inputs.
+
+Both PL02 and PL03 have 764400 (P0) or 763795 (P80) signal entries: the source mask includes the mass selection, and the on-shell signal naturally passes it. This is not an experimental 100\% mass-window efficiency.
+\begin{figure}[H]\centering
+\includegraphics[width=.485\linewidth]{figures/P80_PL00_m1_zoom_shape.pdf}
+\includegraphics[width=.485\linewidth]{figures/P80_PL00_m2_zoom_shape.pdf}
+\caption{Independent normalized mass zooms before cuts. Normalization uses the displayed histogram in-range domain, not all events outside the zoom.}\end{figure}\begin{figure}[H]\centering
+\includegraphics[width=.485\linewidth]{figures/P80_PL03_m1_zoom_shape.pdf}
+\includegraphics[width=.485\linewidth]{figures/P80_PL03_m2_zoom_shape.pdf}
+\caption{Mass zooms after PL03; signal and overlapping H-containing native samples peak near 125 GeV.}\end{figure}
+The physical relation $m_{4b}^2=(\sum_i p_i)^2=(p_{H_1}+p_{H_2})^2$ implies $m_{4b}\ge m_1+m_2$. The exact 250 GeV edge in $m_{4b}\times O_\Phi$ has zero signal entries below it for all four common plotting stages and both polarizations. The ordinary 20 GeV $m_{4b}$ bins do not resolve this edge exactly. No PL03 group has entries below 220 GeV or beyond 1 TeV; there are no undefined or flow entries for this mass at PL03. All common mass, $p_{T,b4}$, min-$\Delta R$ and $\max|\eta|$ boundary checks at wholly excluded bins pass. Some inclusive pair-mass entries legitimately exceed the 500 GeV plotting range. Event-by-event inequality and strict boundary atoms cannot be certified from aggregate histograms.
+\begin{figure}[H]\centering
+\includegraphics[width=.485\linewidth]{figures/P80_PL00_m4b_shape.pdf}
+\includegraphics[width=.485\linewidth]{figures/P80_PL03_m4b_shape.pdf}
+\caption{Four-bottom spectrum. The signal threshold is kinematic; resonant reference populations below HH threshold are reduced by the baseline.}\end{figure}\begin{figure}[H]\centering
+\includegraphics[width=.485\linewidth]{figures/P80_PL02_m1__m2_shape.pdf}
+\includegraphics[width=.485\linewidth]{figures/P80_PL03_m1__m2_shape.pdf}
+\caption{Common-scale reconstructed mass planes, zoomed. Four representative templates, not a decomposition.}\end{figure}
+At exclusive LO, $\mathbf p_T^{\rm miss}=-\mathbf p_{T,4b}$ and $m_{\rm recoil}=m_{\nu\nu}$. All 210 comparisons of the three equivalent 1D histogram pairs across 14 groups and five stages match exactly, including counts. These are redundant inputs, not independent discriminatory variables. The common mass projections also agree.
+
+\section{The A05 diagnostic anomaly}
+\begin{table}[H]\centering\small
+\caption{P80 A05/FULL comparison. Errors assume independent samples, not theory uncertainties.}
+\begin{tabular}{lrrrr}\toprule Stage & A05 [fb] & FULL [fb] & A05/FULL & Numerical error\\\midrule
+PL00 & 0.334859 & 1.403457 & 0.2386 & 0.0001\\
+PL01 & 0.332395 & 1.393400 & 0.2385 & 0.0001\\
+PL01\_PT & 0.247264 & 0.455707 & 0.5426 & 0.0009\\
+PL02 & 0.235317 & 0.372332 & 0.6320 & 0.0012\\
+PL03 & 0.094665 & 0.051275 & 1.8462 & 0.0100\\
+PL\_REF & 0.122590 & 0.066480 & 1.8440 & 0.0087\\
+\bottomrule\end{tabular}\end{table}
+At PL03 the ratios are $1.83575\pm0.00990$ (P0) and $1.84621\pm0.00996$ (P80). The numerical excess is roughly 141 and 142 combined marginal numerical standard errors, respectively; this is not a physical hypothesis significance. It cannot be explained by ordinary MC fluctuation under the stored error model.
+
+The most important evidence is the near identity of shapes: for P80 PL03 the normalized $m_{4b}$ separation is 0.000776 between HH and A05, and 0.00010 for $O_\Phi$. The A05 fraction with $D_{HH}<1$ GeV$^2$ is 96.45\%, compared to 89.71\% FULL and 89.64\% pure EW. For A05 272665 of 282700 entries occupy the tight first distance bin. The supplied A05 card allows a second H resonance in the production pair, and the original gauge/coupling-order audit explicitly warns about HH/HZ overlap. A double-resonant enhancement and different identical-particle assignments are plausible explanations; a numerical factor of two is suggestive, not proof. Interference, native widths and model schemes must also be checked. The existing aggregate evidence does not establish a unique mechanism. Treat A05 only as a diagnostic; inspect its actual matrix elements and compare with matched V02. Do not veto diagrams arbitrarily. A08 can similarly overlap double-resonant configurations.
+\section{Numerical histogram and statistical audit}
+Expected inventory: 83 observables (67 1D, 16 2D) $\times6$ common stages, plus 5 historical stages $\times18$ entries, plus $4\times7\times4$ mass-sliced angular templates; 700 per configuration, 9800 in total. The independent catalogue comparison found zero missing or extra expected keys. All arrays are finite, nonnegative, dimensionally consistent and have correct entry counts and rates (apart from mass slices, which are validated through their summed closure rather than the full-stage rate). All in-range plus flow/undefined contributions are accounted for. The sum for a 4-entry observable is $4\sigma$; all six separations integrate to $6\sigma$. There are 2184 direct 2D-to-1D projections with equal binning; maximum residual $1.13\times10^{-13}$ fb. The mass-slice L1 closure residual is at most $2.48\times10^{-14}$ fb.
+
+For event multiplicities $c_{ei}$ and weights $w_e$, define $f_i=\sum w_ec_{ei}/W$. The covariance estimator is
+\[
+C_{ij}=\frac{N}{N-1}\frac{\sum_e w_e^2(c_{ei}-f_i)(c_{ej}-f_j)}{W^2}.
+\]
+The source separately propagates integration uncertainty, with independent chunk and integration/shape assumptions. Event-level multi-entry moments are used. The covariance of normalized shape uses $J_{ij}=(\delta_{ij}-p_i)/\sum v_i$. The stored 8106 one-dimensional matrices pass symmetry, diagonal and PSD checks (minimum eigenvalue about $-4.02\times10^{-23}$ fb$^2$, roundoff). 1120 common-stage 2D area-variance checks also pass; full arbitrary 2D covariance is not stored. Correlated cutflow errors reproduce the supplied output. Empty bins can have zero estimated MC variance and must not be interpreted as exact physical zero. The audit cannot reconstruct chunk covariances or verify independence without receipts.
+
+\section{Publication-figure audit}
+The recovered 787 figure CSVs independently agree with NPZ bin values, densities, edges, error formulas, counts and ratios where present. 27 original PNGs and 5 original PDFs rendered independently were visually inspected, spanning Families I--IV, inclusive and selected masses, log and linear displays, ratios, momenta and angular maps. No material rendering error was identified in this sample. The 787 recovered PDF files are not all visually inspected, and the full figure manifest is unavailable. The original styles, annotations and axis labels are generally professional, but mass and momentum zooms improve readability. The 2D captions should state native/external and overlap limitations as explicitly as the 1D captions; a shared linear scale can hide low-density panels. In-range shape normalization excludes flow entries; zooms have a different normalization domain.
+
+The command with explicit families I--IV requests 816 figure products (704 1D absolute/normalized, 32 additional logs, 80 2D products), but only 787 PDF/CSV and 786 PNG products are recoverable from the truncated stream. No cutflow or polarization graphics were requested by that explicit family-filter call; the source suppresses those auxiliary graphics when the family filter is nonempty. This review independently regenerated 36 vector PDFs and 36 PNGs, including cutflows and principal normalized comparisons; selected examples inspected. These are review figures from real recovered numerical results, not simulations.
+\section{Angular observables and independent information}
+In the four-bottom rest frame, define $\hat{\mathbf F}=\mathbf P_{4b}/|\mathbf P_{4b}|$ in the lab and boost without an extra spatial rotation. With $\hat{\mathbf u}_i=\mathbf p_i^\ast/|\mathbf p_i^\ast|$, $\mathbf q_{12}=\hat{\mathbf u}_1\times\hat{\mathbf u}_2$ and $\mathbf q_{34}$ similarly,
+\[
+\begin{aligned}
+O_\Phi&=\mathbf q_{12}\cdot\mathbf q_{34},&
+O_\Theta&=\mathbf q_{12}\cdot\hat{\mathbf F},\\
+\cos\Theta&=\frac{\mathbf q_{12}}{|\mathbf q_{12}|}\cdot\hat{\mathbf F},&
+|\cos\chi|&=|\hat{\mathbf p}_{H_1}^\ast\cdot\hat{\mathbf F}|.
+\end{aligned}
+\]
+The signed quantities lie in [-1,1] and the absolute orientation in [0,1]. These are not four mutually independent angles: $O_\Theta=|\mathbf q_{12}|\cos\Theta$ and $O_\Phi=|\mathbf q_{12}||\mathbf q_{34}|\cos\Phi$. At fixed pair momentum the plane normal is perpendicular to it, constraining the possible orientation angles. Source uses explicit undefined values for degenerate axes/plane normals, and the analytic reference computation passed. Original data needed for eventwise equalities. Exact flavour-charge ordering determines the signs and is an idealization.
+
+The recovered normalized shapes show that angular information is useful against ZZ/HZ/Zbb but much less against the already HH-rich FULL, EW and especially A05 after PL03. The mass--angular conditional tables quantify the added information at common mass edges. Example: at P80 PL03 for FULL, $m_{4b}\times O_\Phi$ separation 0.010359 compared with 0.007728 for its same-binning mass marginal, increment 0.002632. In the 300--400 GeV slice the angular separation alone is $0.001110\pm0.000300$ (269228 signal, 12886 FULL entries). A05 has joint separation 0.001768 vs 0.001320 mass marginal. For ZZ the increment is 0.039207. This is exploratory discrimination, not a $\kappa_3$ sensitivity estimate.
+\begin{figure}[H]\centering
+\includegraphics[width=.485\linewidth]{figures/P80_PL03_O_Phi_shape.pdf}
+\includegraphics[width=.485\linewidth]{figures/P80_PL03_O_Theta_shape.pdf}
+\caption{Raw angular variables after common double-mass selection.}\end{figure}\begin{figure}[H]\centering
+\includegraphics[width=.485\linewidth]{figures/P80_PL03_cosTheta_shape.pdf}
+\includegraphics[width=.485\linewidth]{figures/P80_PL03_abs_coschi_shape.pdf}
+\caption{Normalized polar and Higgs orientation observables after PL03.}\end{figure}\begin{figure}[H]\centering
+\includegraphics[width=.485\linewidth]{figures/P80_PL03_m4b__O_Phi_shape.pdf}
+\includegraphics[width=.485\linewidth]{figures/P80_PL03_m4b__abs_coschi_shape.pdf}
+\caption{Mass--angular correlations with common linear scales; consult numerical arrays for sparse bins.}\end{figure}
+\section{Discrimination ranking and candidate cuts}
+For each positive template separately, normalized in-range integrated bin probabilities $p_i,q_i$ define
+\[
+\mathcal S=\frac12\sum_i\frac{(p_i-q_i)^2}{p_i+q_i}.
+\]
+We also compute TV, overlap, Jensen--Shannon divergence and an in-sample binned likelihood-order AUC (not out-of-sample classifier performance). Exclude multi-entry histograms from event-cut rankings. Report in-range coverage; different zooms may have different conditioning. Delta-method errors using normalized 1D covariance are provided; no arbitrary 2D covariance is assumed. The tables span both polarizations and PL00--PL03. Rankings are exploratory and affected by binning and sparse tails.
+
+\begin{table}[H]\centering\small\caption{P80 PL03 separation by reference; dimensionless.}\begin{tabular}{lrrrrrr}\toprule Observable & FULL & EW & Hbb & HZ & ZZ & Zbb\\\midrule
+DHH & 0.05425 & 0.05462 & 0.01807 & 0.92087 & 0.98493 & 0.95219\\
+m1\_zoom & 0.04082 & 0.04153 & 0.01227 & 0.53629 & 0.81689 & 0.68030\\
+m2\_zoom & 0.04274 & 0.04334 & 0.01308 & 0.55157 & 0.84142 & 0.69739\\
+min\_mbb & 0.00944 & 0.00959 & 0.00087 & 0.33520 & 0.71695 & 0.50343\\
+m4b & 0.00733 & 0.00709 & 0.00078 & 0.16275 & 0.51729 & 0.32097\\
+pt\_b4 & 0.00018 & 0.00011 & 0.00002 & 0.00571 & 0.02970 & 0.01500\\
+min\_dr & 0.00055 & 0.00049 & 0.00005 & 0.03805 & 0.07676 & 0.05499\\
+ptmiss & 0.00100 & 0.00093 & 0.00013 & 0.03259 & 0.08240 & 0.05850\\
+m\_nunu & 0.00223 & 0.00173 & 0.00017 & 0.05755 & 0.18418 & 0.11895\\
+O\_Phi & 0.00103 & 0.00110 & 0.00010 & 0.05230 & 0.15978 & 0.10059\\
+O\_Theta & 0.00045 & 0.00031 & 0.00007 & 0.01983 & 0.01660 & 0.01893\\
+cosTheta & 0.00098 & 0.00082 & 0.00011 & 0.04443 & 0.07889 & 0.06556\\
+abs\_coschi & 0.00187 & 0.00161 & 0.00018 & 0.10416 & 0.19701 & 0.15250\\
+m4b\_\_O\_Phi & 0.01036 & 0.00960 & 0.00177 & 0.18450 & 0.54136 & 0.34446\\
+\bottomrule\end{tabular}\end{table}
+Before PL03 the mass and competing-resonance variables dominate. After PL03, DHH, fine mass shapes and resonance scores remain the strongest for FULL/EW, but their absolute separation is weak (DHH 0.05425 vs FULL). For A05 even DHH is only 0.01807. The non-mass variables are almost indistinguishable from HH in A05. This is strong evidence against using an additional generic hard cut as the solution to the A05 problem. For HZ/ZZ/Zbb the mass, competing Z hypotheses and $m_{4b}$ are much stronger; angular variables add meaningful shape information.
+
+For single bin-edge thresholds we integrate bin unions including overflow or underflow as appropriate, divide by the full selected rate, reject undefined values and propagate the 1D covariance. An exact strict-boundary cut on events at the edge is not recoverable. For 2D windows from PL02 we use both mass axes jointly (not a product of marginals); report point estimates, since arbitrary 2D cut covariances are absent.
+\begin{table}[H]\centering\small
+\caption{P80 PL03 single-cut scans. FULL is an inclusive reference, not a signal-free background.}
+\begin{tabular}{lrrrr}\toprule Candidate (binned) & Signal [\%] & FULL [\%] & Rejection [\%] & Eff. ratio\\\midrule
+pt\_b4 ge 30 & 69.56 & 68.91 & 31.09 & 1.009\\
+pt\_b4 ge 40 & 37.27 & 36.58 & 63.42 & 1.019\\
+min\_dr ge 0.6 & 95.24 & 95.05 & 4.95 & 1.002\\
+max\_abs\_eta lt 2.5 & 38.99 & 40.92 & 59.08 & 0.953\\
+m4b ge 260 & 99.00 & 97.08 & 2.92 & 1.020\\
+m4b ge 300 & 89.57 & 85.69 & 14.31 & 1.045\\
+m4b ge 400 & 54.32 & 50.42 & 49.58 & 1.077\\
+abs\_coschi ge 0.8 & 62.03 & 58.85 & 41.15 & 1.054\\
+DHZ\_minus\_DHH ge 400 & 95.65 & 90.14 & 9.86 & 1.061\\
+DZZ\_minus\_DHH ge 400 & 98.21 & 94.76 & 5.24 & 1.036\\
+DHH lt 1 & 100.00 & 89.71 & 10.29 & 1.115\\
+\bottomrule\end{tabular}\end{table}\begin{table}[H]\centering\small
+\caption{P80 PL02 alternate mass windows; all observed signal events pass these binned windows.}
+\begin{tabular}{lrr}\toprule Both masses [GeV] & FULL [\%] & Hbb [\%]\\\midrule
+100--150 & 19.44 & 45.13\\
+105--145 & 16.78 & 42.80\\
+110--130 & 13.77 & 40.23\\
+110--140 & 14.92 & 41.16\\
+115--135 & 13.55 & 39.98\\
+120--130 & 12.73 & 39.21\\
+120--135 & 13.04 & 39.49\\
+120--140 & 13.42 & 39.80\\
+\bottomrule\end{tabular}\end{table}
+The 120--130 GeV mass window rejects 87.27\% of FULL relative to PL02 rather than 86.23\% for the existing 110--130 window. The incremental improvement is small and the ideal signal efficiency depends on on-shell decays. A $D_{HH}<1$ GeV$^2$ diagnostic removes 10.29\% of selected FULL with zero observed signal loss, but sub-GeV mass cuts are not realistic experimental recommendations. Hardening the softest parton to 30 GeV retains 69.56\% signal and 68.91\% FULL, and 40 GeV retains only 37.27\% and 36.58\%. Increasing min-$\Delta R$ to 0.6 keeps 95.24\% and 95.05\%. Central $|\eta|<2.5$ is actually unfavorable. $m_{4b}\ge400$ GeV loses 45.68\% of signal and is especially risky for self-coupling information near threshold. No final cut is approved.
+
+A conservative candidate is unchanged PL03. A resonance-oriented scan can test $D_{HZ}-D_{HH}\ge400$ GeV$^2$ (95.65\% signal, 90.14\% FULL) and $D_{ZZ}-D_{HH}\ge400$ GeV$^2$ (98.21\%, 94.76\%) separately; combinations require joint event data. The Hbb-oriented scenario should first resolve the overlap/model issue. A coupling-preserving scenario retains mass and angular categories rather than discarding threshold events. Actual $\kappa_3$-dependent efficiencies cannot be inferred from this SM collection.
+\section{Software and physics issue register}
+The full CSV register records 13 issues, with status, severity, evidence, file/function and action. The main confirmed software coverage gap is that \texttt{engine.py:collect} uses keys of the first chunk and \texttt{validate\_results} checks stored keys rather than constructing the expected inventory. A missing entire key could evade validation, although the current recovered inventory independently contains all 9800. Recommended regression: remove a complete expected template or group from a controlled fixture and require rejection. The plotting captions and explicit family-filter behavior need documentation and minor corrections, not regeneration. No confirmed active common-mass or selection arithmetic bug was found in the tested source/aggregate evidence. The larger problems are physics assumptions and incomplete provenance, not proven programming errors in the central reconstruction.
+
+\section{Final verdict and next steps}
+\begin{tabularx}{\linewidth}{lX}
+\toprule Question & Independent verdict\\\midrule
+Generation and model & Source cards consistent with target process; actual native matrix elements, gauge/width and receipts pending.\\
+Rates and normalization & Internally consistent; native vs external conventions unmatched.\\
+Common masses and cuts & Source and analytic test pass; histogram bounds pass. Actual unbinned LHE/cache comparison pending.\\
+Angles & Definitions, numerical source tests and projections consistent; eventwise verification pending.\\
+Histograms and plots & All recovered arrays and figure CSVs pass; full export truncated, visual review sampled.\\
+A05 & Numerically confirmed excess and overlap risk; causal mechanism unresolved, diagnostic only.\\
+Background & No matched non-HH template or justified physical S/B established.\\
+Additional cuts & Exploratory bin-aligned scan available; no final optimization.\\
+Publication and sensitivity & Not yet approved; obtain complete provenance and matched native signal, then perform coupling-dependent differential analysis.\\
+\bottomrule
+\end{tabularx}
+
+\textbf{Recommended immediate sequence.} (1) Re-export the collection with SHA-256 and preserve metadata and figure manifest. (2) Compare independent sampled real LHE events with the analysis caches, including unbinned masses, recoil and angular observables; the supplied independent script is locally analytic-tested. (3) Retrieve actual native prepared cards/receipts and compare V01/V02 to A01/A02/A05. (4) Resolve the HH overlap and normalization conventions before any non-HH extraction or final likelihood. (5) Preserve the baseline; use the numerical ranking and mass-sliced angular tables for exploratory comparisons. (6) Only after these gates, investigate coupling-dependent selection efficiency and sensitivity. No additional event generation is required to resolve the current transfer and event-level checks.
+
+\section{Reproducibility}
+The review ZIP contains the independently executed numerical scripts, complete cutflow and uncertainty tables, all observed template checks, separation rankings, candidate scans, conditional angular tables, figure checks, 36 PDF/PNG review figures, integrity record, issue register and CERN follow-up guide. It does not duplicate original input data. The source report is compilable with pdfLaTeX and the supplied figures. Full actual CERN event-level validation and native matrix-element checks are not claimed. The environment emitted a separate spreadsheet-runtime startup warning in subprocess logs; the numerical scripts, tests and figures completed successfully and did not depend on that runtime.
+\begin{thebibliography}{9}
+\bibitem{madspin} MadGraph documentation, MadSpin option \texttt{spinmode}; \url{https://cp3.irmp.ucl.ac.be/projects/madgraph/wiki/MadSpin}.
+\bibitem{mgdecay} MadGraph documentation, decay-chain syntax and approximation; \url{https://cp3.irmp.ucl.ac.be/projects/madgraph/wiki/FAQ-General-6}; \url{https://cp3.irmp.ucl.ac.be/projects/madgraph/wiki/InputEx}.
+\bibitem{source} Supplied FCCmue signal v1.3, CC background v1.5, analysis v1.1 archives and recovered collection. Exact archive hashes and check results: \texttt{integrity\_report.json}.
+\end{thebibliography}
+\end{document}
