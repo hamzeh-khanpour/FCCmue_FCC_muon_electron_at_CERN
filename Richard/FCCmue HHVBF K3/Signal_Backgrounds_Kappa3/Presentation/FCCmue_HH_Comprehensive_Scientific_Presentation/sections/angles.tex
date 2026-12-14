@@ -1,0 +1,95 @@
+\part{X. Angular observables}
+
+% S51 | main
+\begin{frame}[t,label=S51]{From laboratory to the four-bottom rest frame}
+\small
+\begin{block}{Reference direction and boost}
+\[P_{4b}=(E_{4b},\bm P_{4b}),\quad \hat{\bm F}=\frac{\bm P_{4b}}{|\bm P_{4b}|},\quad\bm\beta=\frac{\bm P_{4b}}{E_{4b}},\quad\gamma=(1-\beta^2)^{-1/2}.\]
+\[E_i^*=\gamma(E_i-\bm\beta\cdot\bm p_i),\]
+\[\bm p_i^*=\bm p_i+\left[\frac{\gamma-1}{\beta^2}(\bm\beta\cdot\bm p_i)-\gamma E_i\right]\bm\beta.\]
+\end{block}
+\begin{block}{Rest-frame geometry}
+$\sum_i\bm p_i^*=0$. Keep the laboratory flight direction as reference under the rotation-free boost. Degenerate axes are undefined and must be masked.
+\end{block}
+%\SourceLine{Actual v1.2.1 rotation-free Lorentz-boost convention.}
+\end{frame}
+
+% S52 | main
+\begin{frame}[t,label=S52]{Decay planes, raw and normalized angular observables}
+\small
+\begin{columns}[T,onlytextwidth]\column{.47\textwidth}\centering
+\begin{tikzpicture}[scale=.63,>=Stealth]
+% Two planes share the candidate flight axis (schematic projection).
+\fill[fblue!12](-3,-.25)--(2.6,-.25)--(3.4,1.9)--(-2.2,1.9)--cycle;
+\fill[fnu!12](-3,-.25)--(2.6,-.25)--(2.0,-2.0)--(-3.6,-2.0)--cycle;
+\draw[gray,dashed](-3.2,0)--(3.2,0);
+\draw[->,fblue,thick](0,0)--(2.3,1.7)node[above]{$\bm p_1^*$};\draw[->,fblue,thick](0,0)--(2.6,-.25)node[below right]{$\bm p_2^*$};
+\draw[->,fnu,thick](0,0)--(-2.4,-1.8)node[below]{$\bm p_3^*$};\draw[->,fnu,thick](0,0)--(-2.7,.1)node[above left]{$\bm p_4^*$};
+\draw[->,fblue,very thick](0,0)--(-.3,2.45)node[left]{$\hat{\bm n}_{12}$};\draw[->,fnu,very thick](0,0)--(.7,-2.5)node[right]{$\hat{\bm n}_{34}$};
+\draw[->,AGHred,very thick](0,0)--(1.25,2.6)node[above]{$\hat{\bm F}$};\fill(0,0)circle(2pt);
+\end{tikzpicture}\par{\scriptsize Schematic projection; not a sampled event.}
+\column{.51\textwidth}
+\[\hat{\bm u}_i=\bm p_i^*/|\bm p_i^*|,\]
+\[\bm q_{12}=\hat{\bm u}_1\times\hat{\bm u}_2,\quad \bm q_{34}=\hat{\bm u}_3\times\hat{\bm u}_4,\]
+\[\hat{\bm n}_{ij}=\bm q_{ij}/|\bm q_{ij}|.\]
+\end{columns}
+\[O_\Phi=\bm q_{12}\cdot\bm q_{34},\quad O_\Theta=\bm q_{12}\cdot\hat{\bm F},\quad\cos\Theta=\hat{\bm n}_{12}\cdot\hat{\bm F}.\]
+\[|\cos\chi|=\left|\frac{\bm p_1^*+\bm p_2^*}{|\bm p_1^*+\bm p_2^*|}\cdot\hat{\bm F}\right|.\]
+%\SourceLine{Actual analysis angular conventions; conceptual geometry.}
+\end{frame}
+
+% S53 | main
+\begin{frame}[t,label=S53]{Inclusive raw angular observables}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.63\textheight,keepaspectratio]{figures/panels/angular_raw.pdf}\par}
+\par\textbf{Physics message:} $O_\Phi=|\bm q_{12}||\bm q_{34}|\cos\Phi$ and $O_\Theta=|\bm q_{12}|\cos\Theta$. Raw observables include opening-angle information.
+%\SourceLine{P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.}
+\end{frame}
+
+% S53b | main
+\begin{frame}[t,label=S53b]{Inclusive normalized polar and Higgs flight angles}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.63\textheight,keepaspectratio]{figures/panels/angular_norm.pdf}\par}
+\par\textbf{Physics message:} Normalized angles and Higgs flight direction retain geometric information distinct from raw cross products.
+%\SourceLine{P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.}
+\end{frame}
+
+% S54 | main
+\begin{frame}[t,label=S54]{Mass-dependent azimuthal structure}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.63\textheight,keepaspectratio]{figures/panels/2D_m4b__O_Phi.pdf}\par}
+\par\textbf{Physics message:} The shape evolves with $m_{4b}$. Equal inclusive rates need not imply equal mass--angle templates. Only SM results are shown.
+%\SourceLine{P0 PL00 original 2D bins; unit-area density, common log colour scale.}
+\end{frame}
+
+% S54b | main
+\begin{frame}[t,label=S54b]{Mass-dependent raw polar structure}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.63\textheight,keepaspectratio]{figures/panels/2D_m4b__O_Theta.pdf}\par}
+\par\textbf{Physics message:} Opening-angle information remains in the raw polar observable, motivating a future coupling-dependent comparison.
+%\SourceLine{P0 PL00 original 2D bins; unit-area density.}
+\end{frame}
+
+% S54c | main
+\begin{frame}[t,label=S54c]{Mass-dependent normalized polar structure}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.63\textheight,keepaspectratio]{figures/panels/2D_m4b__cosTheta.pdf}\par}
+\par\textbf{Physics message:} Compare the normalized decay-plane normal relative to the lab flight axis in different invariant-mass regions.
+%\SourceLine{P0 PL00 original 2D bins; unit-area density.}
+\end{frame}
+
+% S54d | main
+\begin{frame}[t,label=S54d]{Mass-dependent Higgs flight direction}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.63\textheight,keepaspectratio]{figures/panels/2D_m4b__abs_coschi.pdf}\par}
+\par\textbf{Physics message:} Production geometry varies with invariant mass. Do not equate SM shape discrimination with self-coupling sensitivity.
+%\SourceLine{P0 PL00 original 2D bins; unit-area density.}
+\end{frame}
+
+% S54e | main
+\begin{frame}[t,label=S54e]{Mass-sliced azimuthal shapes near threshold}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.63\textheight,keepaspectratio]{figures/panels/slice_O_Phi_low.pdf}\par}
+\par\textbf{Physics message:} Normalize inside each specified mass interval. A05 is difficult to separate from HH in Higgs-like regions.
+%\SourceLine{P0 PL00; original 250--300 and 300--400 GeV slices, all errors from stored arrays.}
+\end{frame}

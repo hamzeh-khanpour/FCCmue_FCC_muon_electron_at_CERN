@@ -1,0 +1,37 @@
+diagram_id,original_id,current,cards,vertices_checked,tree_connected,charge_and_UFO_incidence,amplitude_QED_order,amplitude_QCD_order,all_incoming_external_fields,scope,frame_ids,source_file
+CC_s,CC_s,CC,CC_HH,6,True,PASS,6,0,b b mu ve ~b ~b ~e ~vm,"Four-graph restricted unitary-gauge inventory supported by historical model audit; graph drawn from verified vertices, not a fresh MG run.",S08;B01,diagrams/tikz/CC_s.tex
+CC_s_stable,CC_s,CC,CC_HH,4,True,PASS,4,0,H H mu ve ~e ~vm,"Four-graph restricted unitary-gauge inventory supported by historical model audit; graph drawn from verified vertices, not a fresh MG run.",S10,diagrams/tikz/CC_s_stable.tex
+CC_q,CC_q,CC,CC_HH,5,True,PASS,6,0,b b mu ve ~b ~b ~e ~vm,"Four-graph restricted unitary-gauge inventory supported by historical model audit; graph drawn from verified vertices, not a fresh MG run.",B01,diagrams/tikz/CC_q.tex
+CC_q_stable,CC_q,CC,CC_HH,3,True,PASS,4,0,H H mu ve ~e ~vm,"Four-graph restricted unitary-gauge inventory supported by historical model audit; graph drawn from verified vertices, not a fresh MG run.",S11,diagrams/tikz/CC_q_stable.tex
+CC_t,CC_t,CC,CC_HH,6,True,PASS,6,0,b b mu ve ~b ~b ~e ~vm,"Four-graph restricted unitary-gauge inventory supported by historical model audit; graph drawn from verified vertices, not a fresh MG run.",B02,diagrams/tikz/CC_t.tex
+CC_t_stable,CC_t,CC,CC_HH,4,True,PASS,4,0,H H mu ve ~e ~vm,"Four-graph restricted unitary-gauge inventory supported by historical model audit; graph drawn from verified vertices, not a fresh MG run.",S12,diagrams/tikz/CC_t_stable.tex
+CC_u,CC_u,CC,CC_HH,6,True,PASS,6,0,b b mu ve ~b ~b ~e ~vm,"Four-graph restricted unitary-gauge inventory supported by historical model audit; graph drawn from verified vertices, not a fresh MG run.",B02,diagrams/tikz/CC_u.tex
+CC_u_stable,CC_u,CC,CC_HH,4,True,PASS,4,0,H H mu ve ~e ~vm,"Four-graph restricted unitary-gauge inventory supported by historical model audit; graph drawn from verified vertices, not a fresh MG run.",S12b,diagrams/tikz/CC_u_stable.tex
+NC_s,NC_s,NC,NV01/NV02,6,True,PASS,6,0,b b e mu ~b ~b ~e ~mu,Four corresponding restricted ZZ-fusion topologies; not an exhaustive native sm-full NC HH inventory.,S33,diagrams/tikz/NC_s.tex
+NC_s_stable,NC_s,NC,NV01/NV02,4,True,PASS,4,0,H H e mu ~e ~mu,Four corresponding restricted ZZ-fusion topologies; not an exhaustive native sm-full NC HH inventory.,,diagrams/tikz/NC_s_stable.tex
+NC_q,NC_q,NC,NV01/NV02,5,True,PASS,6,0,b b e mu ~b ~b ~e ~mu,Four corresponding restricted ZZ-fusion topologies; not an exhaustive native sm-full NC HH inventory.,B05,diagrams/tikz/NC_q.tex
+NC_q_stable,NC_q,NC,NV01/NV02,3,True,PASS,4,0,H H e mu ~e ~mu,Four corresponding restricted ZZ-fusion topologies; not an exhaustive native sm-full NC HH inventory.,,diagrams/tikz/NC_q_stable.tex
+NC_t,NC_t,NC,NV01/NV02,6,True,PASS,6,0,b b e mu ~b ~b ~e ~mu,Four corresponding restricted ZZ-fusion topologies; not an exhaustive native sm-full NC HH inventory.,B05,diagrams/tikz/NC_t.tex
+NC_t_stable,NC_t,NC,NV01/NV02,4,True,PASS,4,0,H H e mu ~e ~mu,Four corresponding restricted ZZ-fusion topologies; not an exhaustive native sm-full NC HH inventory.,,diagrams/tikz/NC_t_stable.tex
+NC_u,NC_u,NC,NV01/NV02,6,True,PASS,6,0,b b e mu ~b ~b ~e ~mu,Four corresponding restricted ZZ-fusion topologies; not an exhaustive native sm-full NC HH inventory.,B06,diagrams/tikz/NC_u.tex
+NC_u_stable,NC_u,NC,NV01/NV02,4,True,PASS,4,0,H H e mu ~e ~mu,Four corresponding restricted ZZ-fusion topologies; not an exhaustive native sm-full NC HH inventory.,,diagrams/tikz/NC_u_stable.tex
+CC_EW,CC_EW,CC,A01;A02,6,True,PASS,6,0,b b mu ve ~b ~b ~e ~vm,Representative allowed tree topology; not exhaustive or exclusive,S25,diagrams/tikz/CC_EW.tex
+CC_EW-Z,CC_EW-Z,CC,A01;A02,6,True,PASS,6,0,b b mu ve ~b ~b ~e ~vm,Representative allowed tree topology; not exhaustive or exclusive,B03,diagrams/tikz/CC_EW-Z.tex
+CC_QCD,CC_QCD,CC,A01;A03,6,True,PASS,4,2,b b mu ve ~b ~b ~e ~vm,Representative allowed tree topology; not exhaustive or exclusive,S26,diagrams/tikz/CC_QCD.tex
+NC_gammagamma,NC_γγ,NC,N01;N02,6,True,PASS,6,0,b b e mu ~b ~b ~e ~mu,Representative allowed tree topology; not exhaustive or exclusive,S31,diagrams/tikz/NC_gammagamma.tex
+NC_gammaZ,NC_γZ,NC,N01;N02,6,True,PASS,6,0,b b e mu ~b ~b ~e ~mu,Representative allowed tree topology; not exhaustive or exclusive,B07,diagrams/tikz/NC_gammaZ.tex
+NC_Zgamma,NC_Zγ,NC,N01;N02,6,True,PASS,6,0,b b e mu ~b ~b ~e ~mu,Representative allowed tree topology; not exhaustive or exclusive,B07,diagrams/tikz/NC_Zgamma.tex
+NC_ZZ_continuum,NC_ZZ continuum,NC,N01;N02,6,True,PASS,6,0,b b e mu ~b ~b ~e ~mu,Representative allowed tree topology; not exhaustive or exclusive,B08,diagrams/tikz/NC_ZZ_continuum.tex
+NC_QCD,NC_QCD,NC,N01;N03,6,True,PASS,4,2,b b e mu ~b ~b ~e ~mu,Representative allowed tree topology; not exhaustive or exclusive,S32,diagrams/tikz/NC_QCD.tex
+CC_reducible,CC_reducible,CC,native flavour discovery,6,True,PASS,4,2,b c mu ve ~b ~c ~e ~vm,Representative allowed tree topology; not exhaustive or exclusive,S22,diagrams/tikz/CC_reducible.tex
+Mixed_Wgamma,Mixed_Wγ,Mixed,native flavour discovery,6,True,PASS,4,2,b d mu ve ~b ~e ~mu ~u,Representative allowed tree topology; not exhaustive or exclusive,S23,diagrams/tikz/Mixed_Wgamma.tex
+CC_Hbb,CC_Hbb,CC,A05,5,True,PASS,6,0,b b mu ve ~b ~b ~e ~vm,Representative allowed tree topology; not exhaustive or exclusive,S27,diagrams/tikz/CC_Hbb.tex
+NC_Hbb,NC_Hbb,NC,N05,5,True,PASS,6,0,b b e mu ~b ~b ~e ~mu,Representative allowed tree topology; not exhaustive or exclusive,S33b,diagrams/tikz/NC_Hbb.tex
+CC_HZ,CC_HZ,CC,A06,6,True,PASS,6,0,b b mu ve ~b ~b ~e ~vm,Representative allowed tree topology; not exhaustive or exclusive,S28,diagrams/tikz/CC_HZ.tex
+CC_ZZ,CC_ZZ,CC,A07,5,True,PASS,6,0,b b mu ve ~b ~b ~e ~vm,Representative allowed tree topology; not exhaustive or exclusive,S28b,diagrams/tikz/CC_ZZ.tex
+CC_Zbb,CC_Zbb,CC,A08,5,True,PASS,6,0,b b mu ve ~b ~b ~e ~vm,Representative allowed tree topology; not exhaustive or exclusive,S29,diagrams/tikz/CC_Zbb.tex
+NC_HZ,NC_HZ,NC,N06,6,True,PASS,6,0,b b e mu ~b ~b ~e ~mu,Representative allowed tree topology; not exhaustive or exclusive,S34,diagrams/tikz/NC_HZ.tex
+NC_ZZ,NC_ZZ,NC,N07,6,True,PASS,6,0,b b e mu ~b ~b ~e ~mu,Representative allowed tree topology; not exhaustive or exclusive,S34b,diagrams/tikz/NC_ZZ.tex
+NC_Zbb,NC_Zbb,NC,N08,6,True,PASS,6,0,b b e mu ~b ~b ~e ~mu,Representative allowed tree topology; not exhaustive or exclusive,B09,diagrams/tikz/NC_Zbb.tex
+CC_Hbb_radiation,CC_Hbb_radiation,CC,A05,6,True,PASS,6,0,b b mu ve ~b ~b ~e ~vm,Representative tree-level Yukawa radiation; not exhaustive.,B04,diagrams/tikz/CC_Hbb_radiation.tex
+NC_Hbb_radiation,NC_Hbb_radiation,NC,N05,6,True,PASS,6,0,b b e mu ~b ~b ~e ~mu,Representative tree-level Yukawa radiation; not exhaustive.,B10,diagrams/tikz/NC_Hbb_radiation.tex

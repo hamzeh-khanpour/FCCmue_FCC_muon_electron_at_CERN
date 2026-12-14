@@ -1,0 +1,155 @@
+\part{IX. Inclusive distributions}
+
+% S39 | main
+\begin{frame}[t,label=S39]{Low-mass continuum: minimum opposite-charge pair mass}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.63\textheight,keepaspectratio]{figures/gallery/min_mbb.pdf}\par}
+\par\textbf{Physics message:} $m_{b\bar b}^{\min}=\min_{i,j}\sqrt{(p_{b_i}+p_{\bar b_j})^2}$. A01 is strongly enhanced at low mass; all four opposite-charge combinations enter.
+%\SourceLine{P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.}
+\end{frame}
+
+% S40 | main
+\begin{frame}[t,label=S40]{Collinear continuum: minimum pair separation}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.63\textheight,keepaspectratio]{figures/gallery/min_dr.pdf}\par}
+\par\textbf{Physics message:} $\Delta R_{\min}=\min_{i<j}\sqrt{(\Delta\eta)^2+(\Delta\phi)^2}$. All six pairs enter, not only the two Higgs candidates.
+%\SourceLine{P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.}
+\end{frame}
+
+% S40b | main
+\begin{frame}[t,label=S40b]{Angular separation in the laboratory}
+\small
+\begin{columns}[T,onlytextwidth]\column{.48\textwidth}\centering
+\begin{tikzpicture}[scale=1.5,>=Stealth]
+\draw[->](-.25,0)--(2,0)node[right]{$\eta$};\draw[->](0,-.15)--(0,1.8)node[above]{$\phi$};
+\fill[fblue](.5,.5)circle(.035)node[below left]{$b_i$};\fill[fhiggs](1.1,1.15)circle(.035)node[above right]{$b_j$};
+\draw[dashed,gray](.5,.5)circle(.4);\draw[dashed](.5,.5)--(1.1,.5)node[midway,below]{$\Delta\eta$}--(1.1,1.15)node[midway,right]{$\Delta\phi$};\draw[very thick,AGHred](.5,.5)--(1.1,1.15)node[midway,above left]{$\Delta R$};\node[font=\scriptsize]at(.5,.04){$R=0.4$};
+\end{tikzpicture}\column{.48\textwidth}
+\[\Delta R_{ij}=\sqrt{(\Delta\eta)^2+(\Delta\phi)^2}.\]
+Take the shortest periodic azimuthal difference. Minimize over all six distinct pairs. The $R=0.4$ circle illustrates the later resolution requirement, not jet clustering.
+\end{columns}
+%\SourceLine{Analytic geometry; schematic positions, not a sampled event.}
+\end{frame}
+
+% S41 | main
+\begin{frame}[t,label=S41]{Ordered bottom momenta: leading and second parton}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.63\textheight,keepaspectratio]{figures/panels/bottom_pt12.pdf}\par}
+\par\textbf{Physics message:} Bottoms are ordered by transverse momentum, not laboratory energy. The leading partons do not necessarily expose the soft continuum as clearly as the fourth parton.
+%\SourceLine{P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.}
+\end{frame}
+
+% S41b | main
+\begin{frame}[t,label=S41b]{Ordered bottom momenta: third and softest parton}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.63\textheight,keepaspectratio]{figures/panels/bottom_pt34.pdf}\par}
+\par\textbf{Physics message:} The softest-bottom spectrum motivates the common all-bottom $p_T$ threshold. A01 is concentrated at smaller $p_{T,b_4}$.
+%\SourceLine{P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.}
+\end{frame}
+
+% S42 | main
+\begin{frame}[t,label=S42]{Asymmetric laboratory acceptance}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.63\textheight,keepaspectratio]{figures/panels/acceptance.pdf}\par}
+\par\textbf{Physics message:} The beam asymmetry shifts the laboratory pseudorapidity distribution. The broad $|\eta_b|<5$ cut alone retains almost all samples.
+%\SourceLine{P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.}
+\end{frame}
+
+% S43 | main
+\begin{frame}[t,label=S43]{Correlated continuum observables: mass and separation}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.63\textheight,keepaspectratio]{figures/panels/2D_min_mbb__min_dr.pdf}\par}
+\par\textbf{Physics message:} Absolute density per physical bin area. Low masses and close pairs are correlated. Independent rejection efficiencies must not be multiplied.
+%\SourceLine{P0 PL00 original 2D bins, common log colour scale. White: zero observed weight.}
+\end{frame}
+
+% S44 | main
+\begin{frame}[t,label=S44]{Reconstructing the two Higgs candidates}
+\small
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm, dot/.style={circle,draw=fblue,thick,minimum size=6mm,inner sep=0pt,font=\small}]
+\node[dot](a)at(0,1.5){$b_1$};\node[dot](b)at(0,0){$b_2$};\node[dot](c)at(2.7,1.5){$\bar b_1$};\node[dot](d)at(2.7,0){$\bar b_2$};\draw[fhiggs,very thick](a)--(c);\draw[fnu,very thick](b)--(d);\node at(1.35,2.1){Pairing A};
+\begin{scope}[xshift=5.6cm]\node[dot](a)at(0,1.5){$b_1$};\node[dot](b)at(0,0){$b_2$};\node[dot](c)at(2.7,1.5){$\bar b_1$};\node[dot](d)at(2.7,0){$\bar b_2$};\draw[fhiggs,very thick](a)--(d);\draw[fnu,very thick](b)--(c);\node at(1.35,2.1){Pairing B};\end{scope}
+\end{tikzpicture}\end{center}
+\[D_{HH}(\mathcal P)=(m_a-m_H)^2+(m_b-m_H)^2,\qquad D_{HH}=\min_{\mathcal P=A,B}D_{HH}(\mathcal P).\]
+Choose the minimum before applying mass cuts. Order the two reconstructed candidates by laboratory energy, with deterministic tie handling. The algorithm uses bottom charge at parton level.
+%\SourceLine{Actual v1.2.1 reconstruction convention; illustrative pairing geometry.}
+\end{frame}
+
+% S45 | main
+\begin{frame}[t,label=S45]{Reconstructed Higgs and Z mass structures}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.63\textheight,keepaspectratio]{figures/panels/resonance_mass.pdf}\par}
+\par\textbf{Physics message:} The centered bin includes 125 GeV without splitting the on-shell signal. Z-rich samples peak near 91.2 GeV. The narrow signal peak is not detector resolution.
+%\SourceLine{P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.}
+\end{frame}
+
+% S46 | main
+\begin{frame}[t,label=S46]{The resonance mass plane: HH versus A01}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.63\textheight,keepaspectratio]{figures/panels/2D_m1__m2.pdf}\par}
+\par\textbf{Physics message:} The two-dimensional distribution reveals HH, Z-rich and continuum populations. Dashed box indicates the future 110--130 GeV mass windows.
+%\SourceLine{P0 PL00 original 2D bins; unit-area density; shared logarithmic scale.}
+\end{frame}
+
+% S46b | main
+\begin{frame}[t,label=S46b]{The resonance mass plane: HZ versus ZZ}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.63\textheight,keepaspectratio]{figures/panels/2D_mass_Z.pdf}\par}
+\par\textbf{Physics message:} HZ populates off-diagonal mass combinations, while ZZ populates the double-Z region. Reconstruction can also produce wrong-pair combinations.
+%\SourceLine{P0 PL00 original 2D bins; unit-area density; shared logarithmic scale.}
+\end{frame}
+
+% S47 | main
+\begin{frame}[t,label=S47]{Four-bottom invariant mass and the HH threshold}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.63\textheight,keepaspectratio]{figures/gallery/m4b.pdf}\par}
+\par\textbf{Physics message:} $m_{4b}=\sqrt{(\sum_i p_i)^2}\geq250$ GeV for the on-shell dedicated signal. The other reference populations extend below that threshold.
+%\SourceLine{P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.}
+\end{frame}
+
+% S48 | main
+\begin{frame}[t,label=S48]{Higgs-candidate production kinematics}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.63\textheight,keepaspectratio]{figures/panels/Hkin_pt.pdf}\par}
+\par\textbf{Physics message:} The two Higgs candidates are ordered by laboratory energy, so their $p_T$ distributions are not the leading and subleading $p_T$ spectra.
+%\SourceLine{P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.}
+\end{frame}
+
+% S48b | main
+\begin{frame}[t,label=S48b]{Global event activity and asymmetric rapidity}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.63\textheight,keepaspectratio]{figures/panels/global.pdf}\par}
+\par\textbf{Physics message:} $H_T=\sum_i p_{T,i}$ measures scalar activity; $y_{4b}$ characterizes the longitudinal production boost.
+%\SourceLine{P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.}
+\end{frame}
+
+% S49 | main
+\begin{frame}[t,label=S49]{Missing momentum and recoil consistency}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.63\textheight,keepaspectratio]{figures/panels/recoil.pdf}\par}
+\par\textbf{Physics message:} At exclusive LO, $p_T^{\rm miss}=p_{T,4b}$ and $m_{\rm recoil}=m_{\nu\nu}$. Stored histogram closures are exact; a raw-event audit remains separate.
+%\SourceLine{P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.}
+\end{frame}
+
+% S50 | main
+\begin{frame}[t,label=S50]{Competing resonance hypotheses}
+\small
+\begin{block}{Use both opposite-charge pairings}
+\[D_{HH}=\min_{\mathcal P}[(m_a-m_H)^2+(m_b-m_H)^2],\]
+\[D_{ZZ}=\min_{\mathcal P}[(m_a-m_Z)^2+(m_b-m_Z)^2],\]
+\[D_{HZ}=\min_{\mathcal P,\,H/Z\,\mathrm{assignment}}[(m_a-m_H)^2+(m_b-m_Z)^2].\]
+\end{block}
+\begin{alertblock}{Joint resonance preference (study)}
+\[D_{HZ}-D_{HH}>0,\qquad D_{ZZ}-D_{HH}>0.\]
+The scores are separate minima. The two conditions must be applied jointly to events, not multiplied as marginal efficiencies.
+\end{alertblock}
+%\SourceLine{v1.2.1 reconstruction and HHCUT implementation.}
+\end{frame}
+
+% S50b | main
+\begin{frame}[t,label=S50b]{Inclusive competing-resonance score plane}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.63\textheight,keepaspectratio]{figures/panels/2D_DHZ_minus_DHH__DZZ_minus_DHH.pdf}\par}
+\par\textbf{Physics message:} The positive--positive quadrant favors HH. The signal is concentrated there; the A01 distribution also contains HH-like contributions.
+%\SourceLine{P0 PL00; original score bins; focused range, full in-range normalization; white: zero weight.}
+\end{frame}

@@ -1,0 +1,59 @@
+\part{II. Collider and signal}
+
+% S06 | main
+\begin{frame}[t,label=S06]{FCC--$\mu e$ E1: asymmetric beam configuration}
+\small
+\begin{center}\begin{tikzpicture}[>=Stealth,x=1cm,y=1cm]
+\draw[->,fblue,line width=2.2pt] (-4.2,0)--(-.25,0);
+\draw[->,fhiggs,line width=4pt] (4.2,0)--(.25,0);
+\fill[fgold] (0,0) circle(.11);\node[above=6mm] at (-2.4,0) {$e^-\quad125\,\mathrm{GeV}$};
+\node[above=6mm] at (2.4,0) {$\mu^+\quad2000\,\mathrm{GeV}$};
+\node[below=4mm] at(0,0){Interaction point};\draw[->](-3.8,-1.2)--(-2.2,-1.2) node[right]{$+z$};
+\end{tikzpicture}\end{center}
+\[s=(p_e+p_\mu)^2\simeq4E_eE_\mu,\qquad\boxed{\sqrt{s}=1000\ \mathrm{GeV}}.\]
+\begin{block}{Analysis benchmark}
+Both beams unpolarized (P0). The electron defines $+z$. The current numerical comparison uses seven million parton-level events.
+\end{block}
+
+%\SourceLine{Signal v1.3 physics.json, E1 cards.}
+\end{frame}
+
+% S07 | main
+\begin{frame}[t,label=S07]{Laboratory--centre-of-mass boost and acceptance}
+\small
+\[y_{\rm CM}=\frac12\ln\frac{E_e}{E_\mu}=-\ln4=-1.3863.\]
+\begin{center}\begin{tikzpicture}[>=Stealth,x=.9cm,y=1cm]
+\node[anchor=east] at(-4,1){Lab};\draw[->,fblue,thick](-3.7,1)--(-.18,1);\draw[->,fhiggs,line width=3pt](3.7,1)--(.18,1);\fill(0,1)circle(.07);\node[above]at(-2,1){125 GeV};\node[above]at(2,1){2 TeV};
+\node[anchor=east]at(-4,-.5){CM};\draw[->,fblue,line width=2pt](-3.7,-.5)--(-.18,-.5);\draw[->,fhiggs,line width=2pt](3.7,-.5)--(.18,-.5);\fill(0,-.5)circle(.07);\node[above]at(-2,-.5){500 GeV};\node[above]at(2,-.5){500 GeV};
+\draw[->,AGHred,thick](1.1,-1.3)--(-1.1,-1.3)node[midway,below]{CM moves towards negative $z$ in lab};
+\end{tikzpicture}\end{center}
+The negative longitudinal boost motivates inspection of $y$ and $\eta$ distributions. They differ for massive bottoms; symmetric detector acceptance is not assumed to be optimal.
+%\SourceLine{Ultrarelativistic beam approximation; electron-positive-z convention.}
+\end{frame}
+
+% S08 | main
+\begin{frame}[t,label=S08]{Charged-current Higgs-pair signal and signature}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.51\textheight,keepaspectratio]{diagrams/pdf/CC_s.pdf}\par}
+\par $e^-\mu^+\to\nu_e\bar\nu_\mu HH\to\nu_e\bar\nu_\mu b\bar b b\bar b.$
+At exclusive LO, $\mathbf p_{T,4b}=-\mathbf p_{T,\nu\nu}$. Current objects are four bottom partons; the future experimental signature is four tagged jets plus missing momentum.\par\medskip {\scriptsize\textcolor{fblue}{fermions}\quad\textcolor{fgold}{W/Z}\quad\textcolor{fhiggs}{H}\quad\textcolor{fphoton}{photon}\quad\textcolor{fgluon}{gluon}. Arrows show fermion flow.}
+%\SourceLine{Signal process card; representative trilinear topology.}
+\end{frame}
+
+% S09 | main
+\begin{frame}[t,label=S09]{Monte Carlo campaign and numerical scope}
+\small
+{\centering \small\setlength{\tabcolsep}{3.0pt}\renewcommand{\arraystretch}{1.2}\begin{tabular}{ll}\toprule
+Setting & Current value\\\midrule
+Generator & MadGraph5\_aMC@NLO 3.7.3\\
+Model & HHVBF UFO, FCCmue restriction\\
+Gauge / masses & Unitary; $m_H=125$, $m_b=4.7$ GeV\\
+Signal decay & MadSpin, spinmode none\\
+Couplings & $C_V=C_{2V}=C_3=1$ (SM)\\
+External signal BR & $\mathrm{BR}(H\to b\bar b)=0.582$\\
+P0 samples & 7 groups $\times$ 10 chunks $\times$ 100k\\
+Principal distributions & LO, PL00, no additional kinematic cuts\\
+\bottomrule\end{tabular}\par}
+\textbf{Scope:} no showering, clustering, smearing, tagging or detector acceptance model.
+%\SourceLine{Signal v1.3 configuration; recovered v1.2.1 metadata.}
+\end{frame}

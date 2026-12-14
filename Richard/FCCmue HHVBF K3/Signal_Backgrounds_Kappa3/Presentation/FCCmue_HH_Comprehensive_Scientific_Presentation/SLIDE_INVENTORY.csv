@@ -1,0 +1,145 @@
+id,part,category,title,source,figure_files,speaker_note,logical_frame
+TITLE,FCC--$\mu e$,front,Higgs-Pair Production and Higgs Self-Coupling,AGH original theme,,,1
+AGENDA,FCC--$\mu e$,front,"Scientific discussion: P0, E1, 1 TeV","HTML scientific preview, S01--S60; final PDF is a curated vector conversion.",,,2
+NAV,FCC--$\mu e$,front,Presentation navigation,Click a section to jump directly to it; the original HTML is also supplied in the package.,,,3
+S01,I. Motivation,main,Why measure the Higgs self-coupling?,"Theory; Cao et al., PRD 109 (2024) 073005; Han et al., PRD 103 (2021) 013002.",,,4
+S02,I. Motivation,main,From the doublet potential to physical Higgs interactions,"SM tree-level potential; $m_H=125$ GeV, $v\simeq246$ GeV.",,,5
+S03,I. Motivation,main,The coupling-modifier framework,Analytic illustration; HHVBF anomalous-coupling model.,figures/studies/potential.pdf,,6
+S04,I. Motivation,main,ATLAS and CMS: matched Run-2 constraints,"ATLAS + CMS, PRL 137, 131803 (2026), Table I; 13 TeV, 126--140 fb$^{-1}$.",figures/studies/lhc_limits.pdf,,7
+S04b,I. Motivation,main,Numerical experimental limits and interpretation,"PRL 137, 131803 (25 Sep 2026), Table I; CMS-PAS-HIG-25-008 (6 Aug 2026).",,,8
+S05,I. Motivation,main,Why a future muon--electron collider?,"K. Piotrzkowski, arXiv:2610.40451; Cao et al. 2312.07272; Han et al. 2008.12204.",,,9
+S06,II. Collider and signal,main,FCC--$\mu e$ E1: asymmetric beam configuration,"Signal v1.3 physics.json, E1 cards.",,,10
+S07,II. Collider and signal,main,Laboratory--centre-of-mass boost and acceptance,Ultrarelativistic beam approximation; electron-positive-z convention.,,,11
+S08,II. Collider and signal,main,Charged-current Higgs-pair signal and signature,Signal process card; representative trilinear topology.,diagrams/pdf/CC_s.pdf,,12
+S09,II. Collider and signal,main,Monte Carlo campaign and numerical scope,Signal v1.3 configuration; recovered v1.2.1 metadata.,,,13
+S10,III. Signal theory,main,Signal diagram 1: the trilinear contribution,Restricted-model signal: HHVBF UFO vertices; historical four-topology audit.,diagrams/pdf/CC_s_stable.pdf,,14
+S11,III. Signal theory,main,Signal diagram 2: the WWHH contact interaction,Restricted-model signal; HHVBF UFO.,diagrams/pdf/CC_q_stable.pdf,,15
+S12,III. Signal theory,main,Signal diagram 3: t-channel W exchange,Restricted-model signal; HHVBF UFO.,diagrams/pdf/CC_t_stable.pdf,,16
+S12b,III. Signal theory,main,Signal diagram 4: u-channel W exchange,Restricted-model signal; HHVBF UFO.,diagrams/pdf/CC_u_stable.pdf,,17
+S13,III. Signal theory,main,HHVBF effective Lagrangian,"HHVBF UFO (parameters.py, couplings.py, vertices.py); MODEL_AUDIT.md.",,,18
+S14,III. Signal theory,main,Feynman rules and actual model parameters,Actual supplied UFO; GC\_89 $=-6i C_3\lambda v$.,,,19
+S15,III. Signal theory,main,Coherent amplitude and destructive interference,LO fixed-coupling amplitude decomposition; historical numerical fit.,,,20
+S16,IV. Coupling scan,main,Historical 23-point cross-section scan,Historical P0 E1 scan_points.csv; weighted fit; green shading is the matched LHC interval.,figures/studies/scan_full.pdf,,21
+S17,IV. Coupling scan,main,Near-SM destructive-interference minimum,Historical integration fit: $\chi^2/\mathrm{dof}=13.38/20$; integration errors only.,figures/studies/scan_zoom.pdf,,22
+S18,IV. Coupling scan,main,"Two distinct couplings, one fitted inclusive rate","Historical P0 scan. Current million-event SM anchor is shown later, separately.",figures/studies/scan_4b.pdf,,23
+S19,IV. Coupling scan,main,Differential strategy beyond the total rate,Cao et al.; Han et al.; current signal campaign inventory.,,,24
+S20,V. Background families,main,Four Standard Model background families,"Four supplied background-generation packages; process categories, not additive background rates.",,,25
+S21,V. Background families,main,Irreducible versus observationally similar final states,Native process cards; LO external-state reasoning.,,,26
+S22,V. Background families,main,Reducible flavour: representative gluon splitting,Representative tree graph; no numerical reducible rate established.,diagrams/pdf/CC_reducible.pdf,,27
+S23,V. Background families,main,Mixed current: representative W--photon mechanism,Representative allowed graph; native mixed-current production pending.,diagrams/pdf/Mixed_Wgamma.pdf,,28
+S24,VI. CC backgrounds,main,A01: full coherent CC four-bottom prediction,A01--A04 native sm-full process cards; v1.1 sample policy.,,,29
+S25,VI. CC backgrounds,main,A02 electroweak continuum: virtual photon splitting,Representative tree-level A01/A02 topology.,diagrams/pdf/CC_EW.pdf,,30
+S26,VI. CC backgrounds,main,QCD-induced continuum and interference,Representative A01/A03 topology; standalone A03/A04 not in current collection.,diagrams/pdf/CC_QCD.pdf,,31
+S27,VI. CC backgrounds,main,A05: possible HH-like content in Higgs-associated production,A05 process card; representative graph. Exact resonance composition unresolved.,diagrams/pdf/CC_Hbb.pdf,,32
+S28,VI. CC backgrounds,main,A06: HZ resonance production,A06 process card; representative allowed graph.,diagrams/pdf/CC_HZ.pdf,,33
+S28b,VI. CC backgrounds,main,A07: double-Z resonance production,A07 process card; representative allowed graph.,diagrams/pdf/CC_ZZ.pdf,,34
+S29,VI. CC backgrounds,main,A08: Z-associated bottom-pair production,A08 process card; representative allowed graph.,diagrams/pdf/CC_Zbb.pdf,,35
+S30,VII. NC backgrounds,main,N01: inclusive neutral-current four-bottom production,"NC background package v1.0, exact cards in appendix and tables/process_cards.json.",,,36
+S31,VII. NC backgrounds,main,Photon-mediated NC continua,Representative N01/N02 topology; no new numerical rate.,diagrams/pdf/NC_gammagamma.pdf,,37
+S32,VII. NC backgrounds,main,NC QCD continuum,Representative N01/N03 topology; rates pending.,diagrams/pdf/NC_QCD.pdf,,38
+S33,VII. NC backgrounds,main,Neutral-current Higgs-pair production,Restricted ZZ-fusion topology; NC validation anchors NV01/NV02 pending.,diagrams/pdf/NC_s.pdf,,39
+S33b,VII. NC backgrounds,main,NC Higgs-associated bottom-pair production,"N05 process card; representative graph, rates pending.",diagrams/pdf/NC_Hbb.pdf,,40
+S34,VII. NC backgrounds,main,NC HZ: neutral exchange and lepton radiation,Representative N06 topology.,diagrams/pdf/NC_HZ.pdf,,41
+S34b,VII. NC backgrounds,main,NC ZZ: two neutral-boson emissions,Representative N07 topology.,diagrams/pdf/NC_ZZ.pdf,,42
+S35,VII. NC backgrounds,main,Forward charged leptons and momentum transfer,Massless scattering illustration; no generated NC event or detector prediction.,,,43
+S36,VIII. Cross sections,main,Stable HH to four bottoms: physical normalization,"Recovered cross_sections.csv, signal v1.3 normalization protocol.",,,44
+S37,VIII. Cross sections,main,Validated inclusive P0 cross sections,Recovered v1.2.1 cross_sections.csv; seven million P0 events.,,,45
+S37b,VIII. Cross sections,main,Inclusive rate hierarchy,"Recovered cross_sections.csv, P0; integration errors shown.",figures/studies/rates.pdf,,46
+S38,VIII. Cross sections,main,NC cross sections: status and comparison with CC,Current recovered CC collection and NC package inventory.,,,47
+S39,IX. Inclusive distributions,main,Low-mass continuum: minimum opposite-charge pair mass,"P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.",figures/gallery/min_mbb.pdf,,48
+S40,IX. Inclusive distributions,main,Collinear continuum: minimum pair separation,"P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.",figures/gallery/min_dr.pdf,,49
+S40b,IX. Inclusive distributions,main,Angular separation in the laboratory,"Analytic geometry; schematic positions, not a sampled event.",,,50
+S41,IX. Inclusive distributions,main,Ordered bottom momenta: leading and second parton,"P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.",figures/panels/bottom_pt12.pdf,,51
+S41b,IX. Inclusive distributions,main,Ordered bottom momenta: third and softest parton,"P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.",figures/panels/bottom_pt34.pdf,,52
+S42,IX. Inclusive distributions,main,Asymmetric laboratory acceptance,"P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.",figures/panels/acceptance.pdf,,53
+S43,IX. Inclusive distributions,main,Correlated continuum observables: mass and separation,"P0 PL00 original 2D bins, common log colour scale. White: zero observed weight.",figures/panels/2D_min_mbb__min_dr.pdf,,54
+S44,IX. Inclusive distributions,main,Reconstructing the two Higgs candidates,Actual v1.2.1 reconstruction convention; illustrative pairing geometry.,,,55
+S45,IX. Inclusive distributions,main,Reconstructed Higgs and Z mass structures,"P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.",figures/panels/resonance_mass.pdf,,56
+S46,IX. Inclusive distributions,main,The resonance mass plane: HH versus A01,P0 PL00 original 2D bins; unit-area density; shared logarithmic scale.,figures/panels/2D_m1__m2.pdf,,57
+S46b,IX. Inclusive distributions,main,The resonance mass plane: HZ versus ZZ,P0 PL00 original 2D bins; unit-area density; shared logarithmic scale.,figures/panels/2D_mass_Z.pdf,,58
+S47,IX. Inclusive distributions,main,Four-bottom invariant mass and the HH threshold,"P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.",figures/gallery/m4b.pdf,,59
+S48,IX. Inclusive distributions,main,Higgs-candidate production kinematics,"P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.",figures/panels/Hkin_pt.pdf,,60
+S48b,IX. Inclusive distributions,main,Global event activity and asymmetric rapidity,"P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.",figures/panels/global.pdf,,61
+S49,IX. Inclusive distributions,main,Missing momentum and recoil consistency,"P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.",figures/panels/recoil.pdf,,62
+S50,IX. Inclusive distributions,main,Competing resonance hypotheses,v1.2.1 reconstruction and HHCUT implementation.,,,63
+S50b,IX. Inclusive distributions,main,Inclusive competing-resonance score plane,"P0 PL00; original score bins; focused range, full in-range normalization; white: zero weight.",figures/panels/2D_DHZ_minus_DHH__DZZ_minus_DHH.pdf,,64
+S51,X. Angular observables,main,From laboratory to the four-bottom rest frame,Actual v1.2.1 rotation-free Lorentz-boost convention.,,,65
+S52,X. Angular observables,main,"Decay planes, raw and normalized angular observables",Actual analysis angular conventions; conceptual geometry.,,,66
+S53,X. Angular observables,main,Inclusive raw angular observables,"P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.",figures/panels/angular_raw.pdf,,67
+S53b,X. Angular observables,main,Inclusive normalized polar and Higgs flight angles,"P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.",figures/panels/angular_norm.pdf,,68
+S54,X. Angular observables,main,Mass-dependent azimuthal structure,"P0 PL00 original 2D bins; unit-area density, common log colour scale.",figures/panels/2D_m4b__O_Phi.pdf,,69
+S54b,X. Angular observables,main,Mass-dependent raw polar structure,P0 PL00 original 2D bins; unit-area density.,figures/panels/2D_m4b__O_Theta.pdf,,70
+S54c,X. Angular observables,main,Mass-dependent normalized polar structure,P0 PL00 original 2D bins; unit-area density.,figures/panels/2D_m4b__cosTheta.pdf,,71
+S54d,X. Angular observables,main,Mass-dependent Higgs flight direction,P0 PL00 original 2D bins; unit-area density.,figures/panels/2D_m4b__abs_coschi.pdf,,72
+S54e,X. Angular observables,main,Mass-sliced azimuthal shapes near threshold,"P0 PL00; original 250--300 and 300--400 GeV slices, all errors from stored arrays.",figures/panels/slice_O_Phi_low.pdf,,73
+S55,XI. Selections and cutflows,main,Selection definitions: nominal chain versus study cuts,Actual stored common and study selection definitions.,,,74
+S56,XI. Selections and cutflows,main,All-sample minimum-mass threshold scan,P0 candidate_cut_scan.csv; independent masks relative to PL00.,figures/studies/scan_min_mass.pdf,,75
+S56b,XI. Selections and cutflows,main,All-sample soft-bottom threshold scan,"P0 candidate scan, parent PL00; MC parent-efficiency errors.",figures/studies/scan_softpt.pdf,,76
+S56c,XI. Selections and cutflows,main,All-sample resolved-parton threshold scan,"P0 candidate scan, parent PL00.",figures/studies/scan_min_dr.pdf,,77
+S56d,XI. Selections and cutflows,main,Double-Higgs mass windows: Z-resonance suppression,"P0 cutflow, parent PL02; no realistic detector-mass efficiency implied.",figures/studies/mass_rejection.pdf,,78
+S56e,XI. Selections and cutflows,main,Joint HHCUT: additional resonance rejection,P0 joint event-level mask relative to PL03.,figures/studies/hhcut_rejection.pdf,,79
+S56f,XI. Selections and cutflows,main,Selection correlations: minimum mass after PL03,"P0 candidate scan, parent PL03.",figures/studies/scan_min_mass_PL03.pdf,,80
+S57,XI. Selections and cutflows,main,Complete P0 cutflow: selected cross sections [fb],Recovered P0 cutflow.csv; all stages verified.,,,81
+S57b,XI. Selections and cutflows,main,Complete selection evolution: absolute cross sections,P0 cutflow; independent MC and integration errors combined in quadrature.,figures/studies/cutflow_rate.pdf,,82
+S57c,XI. Selections and cutflows,main,Complete selection evolution: cumulative retention,P0 cutflow; covariance-aware cumulative efficiency errors.,figures/studies/cutflow_eff.pdf,,83
+S58,XII. Conclusions,main,The unresolved A05 overlap,P0 PL00 mass plane; selected rates quoted from PL03 separately; review v2.0.,figures/panels/2D_mass_overlap.pdf,,84
+S59,XII. Conclusions,main,Numerical reproducibility and statistical limitations,Current input_verification.json; prior independent review v2.0.,,,85
+S60,XII. Conclusions,main,Scientific roadmap and collaboration questions,Project scientific roadmap; current results are LO parton level.,,,86
+B01,Backup. Diagrams,backup,CC HH decay topologies: Trilinear / Contact,HHVBF signal and decay definitions; vector diagrams.,diagrams/pdf/CC_s.pdf;diagrams/pdf/CC_q.pdf,,87
+B02,Backup. Diagrams,backup,CC HH decay topologies: t-channel / u-channel,HHVBF signal and decay definitions; vector diagrams.,diagrams/pdf/CC_t.pdf;diagrams/pdf/CC_u.pdf,,88
+B03,Backup. Diagrams,backup,EW continuum: virtual Z splitting,Representative A01/A02 tree graph.,diagrams/pdf/CC_EW-Z.pdf,,89
+B04,Backup. Diagrams,backup,Higgs-associated production: bottom-line radiation,Representative A05 hard production plus H decay; not exclusive.,diagrams/pdf/CC_Hbb_radiation.pdf,,90
+B05,Backup. Diagrams,backup,NC HH: contact and exchange contributions,Restricted NC fusion illustration; not a fresh native diagram inventory.,diagrams/pdf/NC_q.pdf;diagrams/pdf/NC_t.pdf,,91
+B06,Backup. Diagrams,backup,NC HH: u-channel Z exchange,Representative restricted NC topology.,diagrams/pdf/NC_u.pdf,,92
+B07,Backup. Diagrams,backup,NC continuum: mixed photon and Z mediators,Representative N01/N02 examples.,diagrams/pdf/NC_gammaZ.pdf;diagrams/pdf/NC_Zgamma.pdf,,93
+B08,Backup. Diagrams,backup,NC continuum: ZZ-mediated fermion exchange,Representative N01/N02 topology.,diagrams/pdf/NC_ZZ_continuum.pdf,,94
+B09,Backup. Diagrams,backup,NC Z-associated and Higgs-associated radiation,Representative N08 topology.,diagrams/pdf/NC_Zbb.pdf,,95
+B10,Backup. Diagrams,backup,NC Higgs radiation from a bottom line,Representative N05 topology.,diagrams/pdf/NC_Hbb_radiation.pdf,,96
+B11,Backup. Configuration,backup,CC native hard-process cards,Actual generation package cards; displayed line breaks only.,,,97
+B12,Backup. Configuration,backup,NC native hard-process cards,Actual generation package cards; displayed line breaks only.,,,98
+B13,Backup. Distributions,backup,Minimum all-six-pair mass and all-six-pair separation,"P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.",figures/panels/continuum_all.pdf,,99
+B14,Backup. Distributions,backup,Maximum opposite-charge mass and all opposite-charge masses,"P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.",figures/panels/pair_mass.pdf,,100
+B15,Backup. Distributions,backup,Fine Higgs mass bins and the 125 GeV boundary,"P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.",figures/panels/mass_original.pdf,,101
+B16,Backup. Distributions,backup,Additional mass-reconstruction observables,"P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.",figures/panels/mass_extra.pdf,,102
+B17,Backup. Distributions,backup,Mass asymmetry and pairing ambiguity,"P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.",figures/panels/pairing_extra.pdf,,103
+B18,Backup. Distributions,backup,Higgs-candidate rapidities,"P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.",figures/panels/Hkin_y.pdf,,104
+B19,Backup. Distributions,backup,Candidate separation and momentum asymmetry,"P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.",figures/panels/Hkin_other.pdf,,105
+B20,Backup. Distributions,backup,Candidate transverse topology,"P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.",figures/panels/HHsep.pdf,,106
+B21,Backup. Distributions,backup,Leading and second bottom energies,"P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.",figures/panels/energy12.pdf,,107
+B22,Backup. Distributions,backup,Third and fourth bottom energies,"P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.",figures/panels/energy34.pdf,,108
+B23,Backup. Distributions,backup,Individual bottom acceptance,"P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.",figures/panels/eta34.pdf,,109
+B24,Backup. Distributions,backup,Global recoil energy and neutrino rapidity,"P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.",figures/panels/recoil_extra.pdf,,110
+B25,Backup. Distributions,backup,Resonance-score distributions,"P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.",figures/panels/scores.pdf,,111
+B26,Backup. Distributions,backup,Competing-resonance score differences,"P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.",figures/panels/score_diffs.pdf,,112
+B27,Backup. Distributions,backup,Scalar decay: two helicity angles,"P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.",figures/panels/helicity.pdf,,113
+B28,Backup. Distributions,backup,Additional signed and normalized angles,"P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.",figures/panels/angular_extra.pdf,,114
+B28a,Backup. Distributions,backup,Centered first reconstructed mass: shape and absolute density,"P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.",figures/gallery/m1_centered.pdf,,115
+B28b,Backup. Distributions,backup,Centered second reconstructed mass: shape and absolute density,"P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.",figures/gallery/m2_centered.pdf,,116
+B28c,Backup. Distributions,backup,ZZ distance and closest Z-mass hypothesis,"P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.",figures/panels/DZZ_Z.pdf,,117
+B28d,Backup. Distributions,backup,Additional signed angular observables,"P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.",figures/panels/signed_angles.pdf,,118
+B28e,Backup. Distributions,backup,Second signed helicity angle and absolute azimuthal observable,"P0, PL00; full-resolution recovered histogram arrays. Bands: MC and integration errors.",figures/panels/signed_angles2.pdf,,119
+B29,Backup. Distributions,backup,Correlation: softest-bottom pT versus minimum mass,P0 PL00 original physical 2D bins; unit-area density.,figures/panels/2D_pt_b4__min_mbb.pdf,,120
+B30,Backup. Distributions,backup,Correlation: softest-bottom pT versus minimum separation,P0 PL00; unit-area density.,figures/panels/2D_pt_b4__min_dr.pdf,,121
+B31,Backup. Distributions,backup,Additional angular definitions and helicity axes,Analysis physics.py / extensions.py conventions.,,,122
+B32,Backup. Distributions,backup,Inclusive SM mass-slice statistics,P0 PL00 actual stored mass-slice counts.,figures/studies/mass_slice_counts.pdf,,123
+B33,Backup. Distributions,backup,Mass-sliced polar shapes near threshold,P0 PL00; normalization within named slice.,figures/panels/slice_O_Theta_low.pdf,,124
+B34,Backup. Distributions,backup,Mass-sliced Higgs flight angles,P0 PL00; normalization within named 400--500 and 500--650 GeV slices.,figures/panels/slice_abs_coschi_high.pdf,,125
+B35,Backup. Selections,backup,Acceptance threshold scan,"P0 candidate_cut_scan.csv, parent PL00.",figures/studies/scan_eta.pdf,,126
+B36,Backup. Selections,backup,Lower four-bottom invariant-mass thresholds,"P0 candidate_cut_scan.csv, parent PL00.",figures/studies/scan_m4b.pdf,,127
+B37,Backup. Selections,backup,Missing transverse momentum thresholds,"P0 candidate_cut_scan.csv, parent PL00.",figures/studies/scan_ptmiss.pdf,,128
+B38,Backup. Selections,backup,Recoil-mass thresholds,"P0 candidate_cut_scan.csv, parent PL00.",figures/studies/scan_recoil.pdf,,129
+B39,Backup. Selections,backup,Alternative double-mass windows,"P0 candidate_cut_scan.csv, parent PL02.",figures/studies/mass_windows.pdf,,130
+B40,Backup. Selections,backup,Joint resonance-distance thresholds,"P0 candidate_cut_scan.csv, parent PL03.",figures/studies/scan_HHCUT.pdf,,131
+B41,Backup. Selections,backup,Candidate angular thresholds,"P0 candidate_cut_scan.csv, parent PL00.",figures/studies/scan_angle.pdf,,132
+B42,Backup. Selections,backup,P0 event-count cutflow (Monte Carlo),P0 cutflow.csv; parent masks verified.,,,133
+B43,Backup. Selections,backup,P0 cumulative efficiencies [percent],P0 cutflow.csv; weighted efficiencies.,,,134
+B44,Backup. Selections,backup,P0 relative step efficiencies [percent],P0 cutflow.csv and parent-relative errors.,,,135
+B45,Backup. Selections,backup,P0 cross-section MC statistical errors [fb],P0 cutflow.csv. Full-precision numerical sidecars included.,,,136
+B46,Backup. Selections,backup,P0 cross-section integration errors [fb],P0 cutflow.csv. Full-precision numerical sidecars included.,,,137
+B47,Backup. Selections,backup,Alternative baseline branches and HHCUT,P0 cutflow.csv; named alternative branches.,,,138
+B48,Backup. Fit and references,backup,Historical P0 integration points (1/2),Original E1 historical signal scan_points.csv.,,,139
+B49,Backup. Fit and references,backup,Historical P0 integration points (2/2),Original E1 historical signal scan_points.csv.,,,140
+B50,Backup. Fit and references,backup,Historical weighted-fit covariance,Weighted fit recomputed from all 23 integration points; exact covariance in payload.,,,141
+REF1,References,references,Scientific references: experiments and collider concept,Original publications; matched Run-2 table independently checked from publisher-version text.,,,142
+REF2,References,references,Scientific references: theory and project provenance,All numerical figures trace to the packaged P0 payload; detailed provenance registers included.,,,143
+THANKS,References,closing,Thank you,Original supplied Thank_You_2.jpg,Thank_You_2.jpg,,144

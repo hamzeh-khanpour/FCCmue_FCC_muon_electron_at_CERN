@@ -1,0 +1,114 @@
+{
+  "release": "FCCmue_HH_Comprehensive_Scientific_Presentation_P0_E1_AGH_v1.0",
+  "scope": "E1, P0, 1 TeV, LO parton level; all principal distributions at PL00; candidate and selected results explicitly labeled",
+  "logical_frames": 144,
+  "rendered_pdf_pages": 144,
+  "frame_categories": {
+    "front": 3,
+    "main": 83,
+    "backup": 55,
+    "references": 2,
+    "closing": 1
+  },
+  "original_storyboard_ids_covered": 60,
+  "slide_coverage": {
+    "one_dimensional": 59,
+    "two_dimensional": 9,
+    "gallery_one_dimensional": 82,
+    "gallery_two_dimensional": 30
+  },
+  "plot_pdf_files_in_slides": 69,
+  "plot_pdf_files_packaged": 196,
+  "plot_png_files_packaged": 196,
+  "diagram_variants_in_slides": 32,
+  "diagram_variants_packaged": 36,
+  "distinct_diagram_topologies": 28,
+  "original_26_diagram_views_present": true,
+  "internal_vertices_checked": 192,
+  "native_tabular_tables": 21,
+  "input_provenance": {
+    "inputs_sha256": {
+      "FCCmue_P0_Interactive_Scientific_Preview.zip": "cf07fea4ba60b369f0af0211b88cbd23c0cbc30961b17949885a4399212d1feb",
+      "FCCmue_Presentation_MEGA_PROMPT_v1.0.zip": "bf5ee0296a5db2da3f27c472a9848fac527faba45de916bf9819729a0a00fab2",
+      "sm_71003c13ee9a4ab8851d0b52d340adcd.tar.gz": "8b56d52eef14703cd6d4c4dc5e822f283f999a290be0865ceb7011671db1da82",
+      "FCCmue_HH_PartonLevel_Baseline_Analysis_v1.2.1.zip": "ac93c328aea7f91fdc6efe85b448b9da12e78f429fe82e9a66cdb5fd9ecd5fdf",
+      "FCCmue_CC_HH_SM_Comprehensive_Physics_Review_v2.0.zip": "170505356cbcd51d4b91c3cd948510bc5ef65f63db20e709060a7ef56ebf6931"
+    },
+    "nested_background_sha256": {
+      "FCCmue_CC_4b_Irreducible_CC_Backgrounds_E1_P0_P80_1M_MG373_v1.5.zip": "bed543e6c218b6f53d1ee6b846fefae015b67b0248c9e6e70e2ca921e7f6aea4",
+      "FCCmue_NC_4b_Backgrounds_E1_P0_P80_1M_MG373_v1.0.zip": "399b20a108860cf69a2d21b4f2af3b4954e9c615bf9e53a341490e0089521e21",
+      "FCCmue_CC_NC_Reducible_HeavyFlavour_E1_P0_P80_MG373_v1.0.zip": "f88be7917e2bac5a096c5c89069ac9a24f1ef683572cd71c7f8e3bbe22ce2f06",
+      "FCCmue_MixedCurrent_Backgrounds_E1_P0_P80_MG373_v1.0.zip": "2a0ec02a62f8a962702cc75e7e53d968f37daafc2dcc02be189beb23bc1d7013"
+    },
+    "archive_files": 4186,
+    "export_checks": 4185,
+    "collection_checks": 21,
+    "figure_manifest_checks": 4158,
+    "p0_events": 7000000,
+    "p0_chunks": 70,
+    "inclusive_templates": 784,
+    "mass_slice_templates": 441,
+    "total_histograms_compared": 1225,
+    "max_absolute_preview_array_difference": 0.0,
+    "max_inclusive_integral_difference_fb": 6.03073146976385e-13,
+    "occupied_bin_instances": 107292,
+    "sparse_occupied_bins_neff_lt25": 17918,
+    "historical_fit_recomputed": true,
+    "p0_candidate_rows": 2660,
+    "p0_baseline_rows": 56,
+    "background_cards_checked": 20,
+    "theme_assets_byte_identical": true,
+    "notes": "Numerical source comparison, not fresh generator-level validation. Raw events, effective native background cards and NC production results unavailable."
+  },
+  "compilation": {
+    "clean_directory_latexmk_exit": 0,
+    "converged": true,
+    "passes": 2,
+    "overfull_box_warnings": 0,
+    "fatal_errors": 0,
+    "nonfatal_warnings": "Three hyperref math-token warnings in front-part PDF bookmark string; no visible slide impact.",
+    "exact_compilation_dependency_files_compared": 125,
+    "exact_source_byte_match_with_clean_build": true
+  },
+  "visual_QA": {
+    "all_pages_rendered": 144,
+    "all_pages_reviewed_in_contact_sheets": true,
+    "selected_pages_reviewed_at_larger_scale": true,
+    "all_pages_individually_certified_at_full_resolution": false,
+    "render_check": {
+      "pages_rendered": 144,
+      "page_size_pt": [
+        453.5429992675781,
+        283.4649963378906
+      ],
+      "missing_source_line": [],
+      "out_of_page_text_spans": [],
+      "source_lines_near_footer": [],
+      "navigation_links": 16
+    },
+    "all_plot_and_diagram_pdfs_parse": true,
+    "all_plot_pngs_parse": true
+  },
+  "design_decisions": [
+    "Expanded to 83 main frames and 55 optional backup frames rather than compressing the requested material into the initial approximate count.",
+    "Original AGH theme assets retained byte-for-byte; title-page fonts adjusted to fit, closing image centered.",
+    "Static PDF uses vector panels and navigation instead of HTML controls; original HTML included separately.",
+    "Added two representative bottom-Yukawa radiation diagrams; all 26 original views retained.",
+    "Focused resonance-score display with full in-range normalization; no numerical bins changed."
+  ],
+  "limitations": [
+    "NC, reducible and mixed-current production rates not established in supplied collection.",
+    "A05 overlap and native signal/background model matching unresolved; no additive physical background or significance.",
+    "No fresh exhaustive background diagram generation or raw-event audit.",
+    "Sparse bins require care; historical κ3 fit is not a new differential sensitivity.",
+    "Clean compilation was done in a fresh source copy; final archive extraction is separately byte-verified against that compiled source."
+  ],
+  "validation_classification": {
+    "numerical_input_and_provenance": "PASS",
+    "diagram_vertex_incidence_and_charge": "PASS WITH LIMITATIONS",
+    "complete_requested_storyboard": "PASS",
+    "clean_compilation": "PASS",
+    "visual_review_all_pages_contact_sheets": "PASS WITH LIMITATIONS",
+    "native_model_matching": "NOT TESTABLE"
+  }
+}

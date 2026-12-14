@@ -1,0 +1,104 @@
+\part{XI. Selections and cutflows}
+
+% S55 | main
+\begin{frame}[t,label=S55]{Selection definitions: nominal chain versus study cuts}
+\small
+{\centering \small\setlength{\tabcolsep}{3.0pt}\renewcommand{\arraystretch}{1.2}\begin{tabular}{ll}\toprule
+Selection & Additional requirement\\\midrule
+PL00 & Exactly two $b$, two $\bar b$; no added kinematic cuts\\
+PL01 & All $|\eta_b|<5$\\
+PL01\_PT & All $p_{T,b}>20$ GeV\\
+PL02 & All six $\Delta R_{ij}>0.4$\\
+PL03 & Both $110<m_i<130$ GeV\\
+HHCUT study & $D_{HZ}>D_{HH}$ and $D_{ZZ}>D_{HH}$\\
+\bottomrule\end{tabular}\par}
+\begin{block}{Separate branches}
+PL\_REF = PL01 plus both mass windows (no additional $p_T$ or $\Delta R$ cuts). HHCUT is studied after PL02 and after PL03; not part of nominal PL03.
+\end{block}
+
+%\SourceLine{Actual stored common and study selection definitions.}
+\end{frame}
+
+% S56 | main
+\begin{frame}[t,label=S56]{All-sample minimum-mass threshold scan}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.63\textheight,keepaspectratio]{figures/studies/scan_min_mass.pdf}\par}
+\par\textbf{Physics message:} For $m_{b\bar b}^{\min}>20$ GeV, HH retains 98.14\% and A01 retains 52.09\%. Genuine massive resonance samples respond differently.
+%\SourceLine{P0 candidate\_cut\_scan.csv; independent masks relative to PL00.}
+\end{frame}
+
+% S56b | main
+\begin{frame}[t,label=S56b]{All-sample soft-bottom threshold scan}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.63\textheight,keepaspectratio]{figures/studies/scan_softpt.pdf}\par}
+\par\textbf{Physics message:} At 20 GeV, HH retains 79.31\% while A01 retains 32.50\%. The gain must be judged with the other correlated cuts.
+%\SourceLine{P0 candidate scan, parent PL00; MC parent-efficiency errors.}
+\end{frame}
+
+% S56c | main
+\begin{frame}[t,label=S56c]{All-sample resolved-parton threshold scan}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.63\textheight,keepaspectratio]{figures/studies/scan_min_dr.pdf}\par}
+\par\textbf{Physics message:} The independent $\Delta R_{\min}>0.4$ requirement retains 96.17\% of HH and 74.28\% of A01.
+%\SourceLine{P0 candidate scan, parent PL00.}
+\end{frame}
+
+% S56d | main
+\begin{frame}[t,label=S56d]{Double-Higgs mass windows: Z-resonance suppression}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.63\textheight,keepaspectratio]{figures/studies/mass_rejection.pdf}\par}
+\par\textbf{Physics message:} Relative to PL02, the mass windows reject 97.82\% of HZ, 98.78\% of ZZ and 98.49\% of $Zb\bar b$. All observed idealized signal events are retained.
+%\SourceLine{P0 cutflow, parent PL02; no realistic detector-mass efficiency implied.}
+\end{frame}
+
+% S56e | main
+\begin{frame}[t,label=S56e]{Joint HHCUT: additional resonance rejection}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.63\textheight,keepaspectratio]{figures/studies/hhcut_rejection.pdf}\par}
+\par\textbf{Physics message:} After PL03, HHCUT rejects 50.62\% of HZ, 82.73\% of ZZ and 68.31\% of $Zb\bar b$, but only 1.69\% of A05.
+%\SourceLine{P0 joint event-level mask relative to PL03.}
+\end{frame}
+
+% S56f | main
+\begin{frame}[t,label=S56f]{Selection correlations: minimum mass after PL03}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.63\textheight,keepaspectratio]{figures/studies/scan_min_mass_PL03.pdf}\par}
+\par\textbf{Physics message:} For the 30 GeV additional threshold, HH retains 97.868\% and A01 retains 97.973\%. Strong inclusive discrimination need not survive the other cuts.
+%\SourceLine{P0 candidate scan, parent PL03.}
+\end{frame}
+
+% S57 | main
+\begin{frame}[t,label=S57]{Complete P0 cutflow: selected cross sections [fb]}
+\small
+{\centering \footnotesize\setlength{\tabcolsep}{2.6pt}\renewcommand{\arraystretch}{1.2}\begin{tabular}{lrrrrrr}\toprule
+Sample & PL00 & PL01 & +PT & PL02 & PL03 & +HHCUT\\\midrule
+SM HH & 0.025162 & 0.024931 & 0.019956 & 0.019234 & 0.019234 & 0.019234\\
+A01 FULL & 0.779541 & 0.774100 & 0.253386 & 0.206961 & 0.028539 & 0.026787\\
+A02 EW & 0.371981 & 0.369766 & 0.212319 & 0.197235 & 0.028682 & 0.026907\\
+A05 $Hb\bar b$ & 0.186022 & 0.184646 & 0.137098 & 0.130477 & 0.052391 & 0.051504\\
+A06 HZ & 0.116651 & 0.115992 & 0.083387 & 0.078847 & 0.001718 & 0.000848\\
+A07 ZZ & 0.140747 & 0.140188 & 0.088483 & 0.082915 & 0.001015 & 0.000175\\
+A08 $Zb\bar b$ & 0.468509 & 0.466178 & 0.271574 & 0.252390 & 0.003819 & 0.001210\\
+\bottomrule\end{tabular}\par}
+\begin{block}{Physics message}
+After PL03, SM HH is $0.01923367$ fb (76.44\% retained). A01 is $0.02853927$ fb (96.34\% rejected). HHCUT reduces A01 to $0.02678686$ fb.
+\end{block}
+{\footnotesize +HHCUT is a separate study. Appendix: counts, errors and relative efficiencies. The overlapping reference samples are not a signal-free background.}
+%\SourceLine{Recovered P0 cutflow.csv; all stages verified.}
+\end{frame}
+
+% S57b | main
+\begin{frame}[t,label=S57b]{Complete selection evolution: absolute cross sections}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.63\textheight,keepaspectratio]{figures/studies/cutflow_rate.pdf}\par}
+\par\textbf{Physics message:} The complete baseline suppresses much of the low-mass inclusive population. The mass-window stage is especially important for Z-rich samples. Shaded final step is optional HHCUT.
+%\SourceLine{P0 cutflow; independent MC and integration errors combined in quadrature.}
+\end{frame}
+
+% S57c | main
+\begin{frame}[t,label=S57c]{Complete selection evolution: cumulative retention}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.63\textheight,keepaspectratio]{figures/studies/cutflow_eff.pdf}\par}
+\par\textbf{Physics message:} Signal retention and reference suppression are computed relative to each sample-specific inclusive rate. No physical S/B is inferred.
+%\SourceLine{P0 cutflow; covariance-aware cumulative efficiency errors.}
+\end{frame}

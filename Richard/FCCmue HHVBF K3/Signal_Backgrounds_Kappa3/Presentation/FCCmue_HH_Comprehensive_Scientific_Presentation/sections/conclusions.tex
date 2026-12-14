@@ -1,0 +1,49 @@
+\part{XII. Conclusions}
+
+% S58 | main
+\begin{frame}[t,label=S58]{The unresolved A05 overlap}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.46\textheight,keepaspectratio]{figures/panels/2D_mass_overlap.pdf}\par}
+\[\frac{\sigma_{\rm A05}^{\rm PL03}}{\sigma_{\rm A01}^{\rm PL03}}=\frac{0.052391}{0.028539}\simeq1.836.\]
+The selected A05 rate exceeds FULL. The HH-like population motivates a native width, BR, resonance and decay-chain audit; the exact origin is not established.
+%\SourceLine{P0 PL00 mass plane; selected rates quoted from PL03 separately; review v2.0.}
+\end{frame}
+
+% S59 | main
+\begin{frame}[t,label=S59]{Numerical reproducibility and statistical limitations}
+\small
+{\centering \small\setlength{\tabcolsep}{3.0pt}\renewcommand{\arraystretch}{1.2}\begin{tabular}{lr}\toprule
+Current independent presentation checks & Result\\\midrule
+P0 unique input chunks / events & 70 / 7,000,000\\
+Inclusive + mass-sliced arrays compared & 784 + 441\\
+Maximum preview array discrepancy & 0.0\\
+Maximum inclusive integral discrepancy & $6.03\times10^{-13}$ fb\\
+Occupied P0 inclusive bin instances & 107,292\\
+Occupied bins with $N_{\rm eff}<25$ & 17,918 (16.70\%)\\
+Earlier two-polarization legacy regression & 73,290 arrays, difference 0\\
+\bottomrule\end{tabular}\par}
+\textbf{Limitations:} sparse bins are not precise predictions. This audit confirms numerical closure, not native signal/background matching or full raw-event convergence.
+%\SourceLine{Current input\_verification.json; prior independent review v2.0.}
+\end{frame}
+
+% S60 | main
+\begin{frame}[t,label=S60]{Scientific roadmap and collaboration questions}
+\small
+\begin{block}{Established}
+Complete P0 SM numerical comparison, inclusive differential distributions, baseline reconstruction, continuum and Z-resonance rejection studies.
+\end{block}
+\begin{block}{Immediate priorities}
+\begin{itemize}
+\item Resolve A05 resonance overlap and native normalization.
+\item Validate NC generation and forward charged-lepton rejection.
+\item Extend reducible and mixed-current flavour discovery.
+\item Analyze the additional $\kappa_3$ signal benchmarks.
+\end{itemize}
+
+\end{block}
+\begin{alertblock}{Physics objective}
+Construct matched differential coupling templates and test the equal-inclusive-rate ambiguity before a final optimized selection or detector-level sensitivity.
+\end{alertblock}
+
+%\SourceLine{Project scientific roadmap; current results are LO parton level.}
+\end{frame}

@@ -1,0 +1,8 @@
+group,sigma_fb,error_fb,events,chunks,sample,pol,kappa,normalization,rate_source
+A01_P000_k1,0.77954067,0.000248444881785,1000000,10,A01,0,1,native direct 4b,"native receipts, event-count weighted"
+A02_P000_k1,0.37198127,0.000116358718558,1000000,10,A02,0,1,native direct 4b,"native receipts, event-count weighted"
+A05_P000_k1,0.18602228,5.753785955e-05,1000000,10,A05,0,1,native direct 4b,"native receipts, event-count weighted"
+A06_P000_k1,0.11665145,3.6289961774e-05,1000000,10,A06,0,1,native direct 4b,"native receipts, event-count weighted"
+A07_P000_k1,0.14074722,4.2501813563e-05,1000000,10,A07,0,1,native direct 4b,"native receipts, event-count weighted"
+A08_P000_k1,0.46850854,0.000144119667819,1000000,10,A08,0,1,native direct 4b,"native receipts, event-count weighted"
+SIG_P000_k1,0.025161787772704,7.478503368e-06,1000000,10,SIG,0,1,external NWA BR=0.582 squared,"stable receipts, inverse variance; collection CSV verified"

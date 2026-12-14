@@ -1,0 +1,84 @@
+\part{VII. NC backgrounds}
+
+% S30 | main
+\begin{frame}[t,label=S30]{N01: inclusive neutral-current four-bottom production}
+\small
+\[\boxed{e^-\mu^+\to e^-\mu^+b\bar b b\bar b.}\]
+{\centering \footnotesize\setlength{\tabcolsep}{3.0pt}\renewcommand{\arraystretch}{1.2}\begin{tabular}{lll}\toprule
+ID & Hard-process class & Status\\\midrule
+N01 & Coherent inclusive 4b & Pending\\
+N02 & EW 4b & Pending\\
+N03 & QCD 4b & Pending\\
+N04 & EW--QCD interference & Pending\\
+N05--N08 & H/Z resonance-rich samples & Pending\\
+NV01/NV02 & Stable/decayed HH anchors & Pending\\
+\bottomrule\end{tabular}\par}
+The native NC package is prepared, but no validated new production cross sections or efficiencies are present in the recovered collection.
+%\SourceLine{NC background package v1.0, exact cards in appendix and tables/process\_cards.json.}
+\end{frame}
+
+% S31 | main
+\begin{frame}[t,label=S31]{Photon-mediated NC continua}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.51\textheight,keepaspectratio]{diagrams/pdf/NC_gammagamma.pdf}\par}
+\par The $\gamma\gamma$ fermion-exchange kernel and virtual-photon splitting illustrate forward and low-mass enhancements.
+The NC EW amplitude also permits $\gamma Z$, $Z\gamma$ and $ZZ$ graphs (appendix). N02 is not a photon-only rate.\par\medskip {\scriptsize\textcolor{fblue}{fermions}\quad\textcolor{fgold}{W/Z}\quad\textcolor{fhiggs}{H}\quad\textcolor{fphoton}{photon}\quad\textcolor{fgluon}{gluon}. Arrows show fermion flow.}
+%\SourceLine{Representative N01/N02 topology; no new numerical rate.}
+\end{frame}
+
+% S32 | main
+\begin{frame}[t,label=S32]{NC QCD continuum}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.51\textheight,keepaspectratio]{diagrams/pdf/NC_QCD.pdf}\par}
+\par Neutral-boson exchange followed by gluon splitting to the second bottom pair.
+N01 is coherent EW+QCD, whereas N03 is the QCD-order contribution. N04 requires consistent interference bookkeeping.\par\medskip {\scriptsize\textcolor{fblue}{fermions}\quad\textcolor{fgold}{W/Z}\quad\textcolor{fhiggs}{H}\quad\textcolor{fphoton}{photon}\quad\textcolor{fgluon}{gluon}. Arrows show fermion flow.}
+%\SourceLine{Representative N01/N03 topology; rates pending.}
+\end{frame}
+
+% S33 | main
+\begin{frame}[t,label=S33]{Neutral-current Higgs-pair production}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.51\textheight,keepaspectratio]{diagrams/pdf/NC_s.pdf}\par}
+\par $ZZ\to H^*\to HH$ is the trilinear topology in the restricted ZZ-fusion sector.
+The corresponding contact and t/u exchange diagrams appear in the appendix. These four graphs are not claimed to be an exhaustive native sm-full NC inventory.\par\medskip {\scriptsize\textcolor{fblue}{fermions}\quad\textcolor{fgold}{W/Z}\quad\textcolor{fhiggs}{H}\quad\textcolor{fphoton}{photon}\quad\textcolor{fgluon}{gluon}. Arrows show fermion flow.}
+%\SourceLine{Restricted ZZ-fusion topology; NC validation anchors NV01/NV02 pending.}
+\end{frame}
+
+% S33b | main
+\begin{frame}[t,label=S33b]{NC Higgs-associated bottom-pair production}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.51\textheight,keepaspectratio]{diagrams/pdf/NC_Hbb.pdf}\par}
+\par An allowed $ZZ\to HH^*$ topology in $e^-\mu^+Hb\bar b$.
+The accompanying pair can be Higgs-like; this illustrates the same overlap issue that must be resolved for A05.\par\medskip {\scriptsize\textcolor{fblue}{fermions}\quad\textcolor{fgold}{W/Z}\quad\textcolor{fhiggs}{H}\quad\textcolor{fphoton}{photon}\quad\textcolor{fgluon}{gluon}. Arrows show fermion flow.}
+%\SourceLine{N05 process card; representative graph, rates pending.}
+\end{frame}
+
+% S34 | main
+\begin{frame}[t,label=S34]{NC HZ: neutral exchange and lepton radiation}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.51\textheight,keepaspectratio]{diagrams/pdf/NC_HZ.pdf}\par}
+\par Allowed neutral-current lepton radiation together with ZZ fusion producing a Higgs.
+One cannot replace W by Z indiscriminately: no tree-level neutral triple-gauge vertex is assumed.\par\medskip {\scriptsize\textcolor{fblue}{fermions}\quad\textcolor{fgold}{W/Z}\quad\textcolor{fhiggs}{H}\quad\textcolor{fphoton}{photon}\quad\textcolor{fgluon}{gluon}. Arrows show fermion flow.}
+%\SourceLine{Representative N06 topology.}
+\end{frame}
+
+% S34b | main
+\begin{frame}[t,label=S34b]{NC ZZ: two neutral-boson emissions}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.51\textheight,keepaspectratio]{diagrams/pdf/NC_ZZ.pdf}\par}
+\par Neutral exchange between the lepton lines, with two radiated Z bosons decaying to bottoms.
+NC Z-associated production is illustrated separately in the appendix.\par\medskip {\scriptsize\textcolor{fblue}{fermions}\quad\textcolor{fgold}{W/Z}\quad\textcolor{fhiggs}{H}\quad\textcolor{fphoton}{photon}\quad\textcolor{fgluon}{gluon}. Arrows show fermion flow.}
+%\SourceLine{Representative N07 topology.}
+\end{frame}
+
+% S35 | main
+\begin{frame}[t,label=S35]{Forward charged leptons and momentum transfer}
+\small
+\begin{center}\begin{tikzpicture}[>=Stealth,x=1cm,y=1cm]
+\draw[dashed,gray](-4,0)--(4,0);\draw[fermion](-4,0)--(-1,0);\draw[fermion](-1,0)--(3.6,.8);\draw[photon](-1,0)--(.3,-1.25);
+\draw[gray] (.2,0) arc(0:10:1.2);\node[above]at(-3,0){$e^-(E_e)$};\node[above]at(2.4,.65){$e^-(E'_e)$};\node[right]at(.35,-1.2){$\gamma^*/Z^*$};\node at(1,.17){$\theta_e$};\fill(-1,0)circle(1.4pt);
+\end{tikzpicture}\end{center}
+\[Q_e^2=-(p_e-p'_e)^2\simeq2E_eE'_e(1-\cos\theta_e),\quad Q_\mu^2=-(p_\mu-p'_\mu)^2.\]
+At low $Q^2$, photon-pole behaviour, finite lepton masses and generation regularization require scrutiny. A charged lepton outside acceptance may produce apparent missing momentum. No NC veto efficiency is available yet.
+%\SourceLine{Massless scattering illustration; no generated NC event or detector prediction.}
+\end{frame}

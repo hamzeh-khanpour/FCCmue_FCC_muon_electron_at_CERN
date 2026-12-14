@@ -1,0 +1,22 @@
+{
+  "A05": "import model sm-full\ngenerate e- mu+ > ve vm~ h b b~ QCD=0 QED<=5, (h > b b~)\noutput process -f\n",
+  "A03": "import model sm-full\ngenerate e- mu+ > ve vm~ b b~ b b~ QCD==2 QED==4\noutput process -f\n",
+  "V02": "import model sm-full\ngenerate e- mu+ > ve vm~ h h QCD=0 QED==4, (h > b b~)\noutput process -f\n",
+  "A01": "import model sm-full\ngenerate e- mu+ > ve vm~ b b~ b b~ QCD<=2 QED<=6\noutput process -f\n",
+  "V01": "import model sm-full\ngenerate e- mu+ > ve vm~ h h QCD=0 QED==4\noutput process -f\n",
+  "A06": "import model sm-full\ngenerate e- mu+ > ve vm~ h z QCD=0 QED<=4, (h > b b~), (z > b b~)\noutput process -f\n",
+  "A08": "import model sm-full\ngenerate e- mu+ > ve vm~ z b b~ QCD=0 QED<=5, (z > b b~)\noutput process -f\n",
+  "A04": "import model sm-full\ngenerate e- mu+ > ve vm~ b b~ b b~ QCD<=2 QED<=6 QCD^2==2 QED^2==10\noutput process -f\n",
+  "A07": "import model sm-full\ngenerate e- mu+ > ve vm~ z z QCD=0 QED<=4, (z > b b~)\noutput process -f\n",
+  "A02": "import model sm-full\ngenerate e- mu+ > ve vm~ b b~ b b~ QCD==0 QED==6\noutput process -f\n",
+  "N01": "import model sm-full\ngenerate e- mu+ > e- mu+ b b~ b b~ QCD<=2 QED<=6\noutput process -f\n",
+  "N02": "import model sm-full\ngenerate e- mu+ > e- mu+ b b~ b b~ QCD==0 QED==6\noutput process -f\n",
+  "N03": "import model sm-full\ngenerate e- mu+ > e- mu+ b b~ b b~ QCD==2 QED==4\noutput process -f\n",
+  "N04": "import model sm-full\ngenerate e- mu+ > e- mu+ b b~ b b~ QCD<=2 QED<=6 QCD^2==2 QED^2==10\noutput process -f\n",
+  "N05": "import model sm-full\ngenerate e- mu+ > e- mu+ h b b~ QCD=0 QED<=5, (h > b b~)\noutput process -f\n",
+  "N06": "import model sm-full\ngenerate e- mu+ > e- mu+ h z QCD=0 QED<=4, (h > b b~), (z > b b~)\noutput process -f\n",
+  "N07": "import model sm-full\ngenerate e- mu+ > e- mu+ z z QCD=0 QED<=4, (z > b b~)\noutput process -f\n",
+  "N08": "import model sm-full\ngenerate e- mu+ > e- mu+ z b b~ QCD=0 QED<=5, (z > b b~)\noutput process -f\n",
+  "NV01": "import model sm-full\ngenerate e- mu+ > e- mu+ h h QCD=0 QED==4\noutput process -f\n",
+  "NV02": "import model sm-full\ngenerate e- mu+ > e- mu+ h h QCD=0 QED==4, (h > b b~)\noutput process -f\n"
+}

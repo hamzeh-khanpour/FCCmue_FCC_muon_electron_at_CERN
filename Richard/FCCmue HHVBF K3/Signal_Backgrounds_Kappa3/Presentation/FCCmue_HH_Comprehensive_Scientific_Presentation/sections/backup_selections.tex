@@ -1,0 +1,159 @@
+\part{Backup. Selections}
+
+% B35 | backup
+\begin{frame}[t,label=B35]{Acceptance threshold scan}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.63\textheight,keepaspectratio]{figures/studies/scan_eta.pdf}\par}
+\par\textbf{Physics message:} The current broad acceptance is not itself a strong rejection tool.
+%\SourceLine{P0 candidate\_cut\_scan.csv, parent PL00.}
+\end{frame}
+
+% B36 | backup
+\begin{frame}[t,label=B36]{Lower four-bottom invariant-mass thresholds}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.63\textheight,keepaspectratio]{figures/studies/scan_m4b.pdf}\par}
+\par\textbf{Physics message:} Preserve the low-HH-mass region until coupling dependence is established.
+%\SourceLine{P0 candidate\_cut\_scan.csv, parent PL00.}
+\end{frame}
+
+% B37 | backup
+\begin{frame}[t,label=B37]{Missing transverse momentum thresholds}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.63\textheight,keepaspectratio]{figures/studies/scan_ptmiss.pdf}\par}
+\par\textbf{Physics message:} At 20 GeV the relative signal retention is worse than for A01; not automatically beneficial.
+%\SourceLine{P0 candidate\_cut\_scan.csv, parent PL00.}
+\end{frame}
+
+% B38 | backup
+\begin{frame}[t,label=B38]{Recoil-mass thresholds}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.63\textheight,keepaspectratio]{figures/studies/scan_recoil.pdf}\par}
+\par\textbf{Physics message:} A physically motivated variable need not improve the SM versus FULL comparison.
+%\SourceLine{P0 candidate\_cut\_scan.csv, parent PL00.}
+\end{frame}
+
+% B39 | backup
+\begin{frame}[t,label=B39]{Alternative double-mass windows}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.63\textheight,keepaspectratio]{figures/studies/mass_windows.pdf}\par}
+\par\textbf{Physics message:} On-shell signal behaviour is idealized; tighter windows require realistic resolution studies.
+%\SourceLine{P0 candidate\_cut\_scan.csv, parent PL02.}
+\end{frame}
+
+% B40 | backup
+\begin{frame}[t,label=B40]{Joint resonance-distance thresholds}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.63\textheight,keepaspectratio]{figures/studies/scan_HHCUT.pdf}\par}
+\par\textbf{Physics message:} More aggressive joint resonance preferences reduce reference populations and can also reduce signal.
+%\SourceLine{P0 candidate\_cut\_scan.csv, parent PL03.}
+\end{frame}
+
+% B41 | backup
+\begin{frame}[t,label=B41]{Candidate angular thresholds}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.63\textheight,keepaspectratio]{figures/studies/scan_angle.pdf}\par}
+\par\textbf{Physics message:} The response to angular thresholds should be reassessed for the non-SM coupling templates.
+%\SourceLine{P0 candidate\_cut\_scan.csv, parent PL00.}
+\end{frame}
+
+% B42 | backup
+\begin{frame}[t,label=B42]{P0 event-count cutflow (Monte Carlo)}
+\small
+{\centering \footnotesize\setlength{\tabcolsep}{2.6pt}\renewcommand{\arraystretch}{1.2}\begin{tabular}{lrrrrrr}\toprule
+Sample & PL00 & PL01 & +PT & PL02 & PL03 & +HHCUT\\\midrule
+SM HH & 1,000,000 & 990,833 & 793,101 & 764,400 & 764,400 & 764,400\\
+A01 FULL & 1,000,000 & 993,020 & 325,044 & 265,490 & 36,610 & 34,362\\
+A02 EW & 1,000,000 & 994,046 & 570,778 & 530,228 & 77,106 & 72,335\\
+A05 $Hb\bar b$ & 1,000,000 & 992,600 & 737,000 & 701,403 & 281,638 & 276,871\\
+A06 HZ & 1,000,000 & 994,350 & 714,841 & 675,919 & 14,724 & 7,271\\
+A07 ZZ & 1,000,000 & 996,028 & 628,667 & 589,108 & 7,215 & 1,246\\
+A08 $Zb\bar b$ & 1,000,000 & 995,026 & 579,656 & 538,710 & 8,151 & 2,583\\
+\bottomrule\end{tabular}\par}
+\textbf{Note:} these are simulated event counts, not expected experimental yields. Event weights are used to form physical cross sections.
+%\SourceLine{P0 cutflow.csv; parent masks verified.}
+\end{frame}
+
+% B43 | backup
+\begin{frame}[t,label=B43]{P0 cumulative efficiencies [percent]}
+\small
+{\centering \footnotesize\setlength{\tabcolsep}{2.6pt}\renewcommand{\arraystretch}{1.2}\begin{tabular}{lrrrrrr}\toprule
+Sample & PL00 & PL01 & +PT & PL02 & PL03 & +HHCUT\\\midrule
+SM HH & 100.000 & 99.083 & 79.310 & 76.440 & 76.440 & 76.440\\
+A01 FULL & 100.000 & 99.302 & 32.504 & 26.549 & 3.661 & 3.436\\
+A02 EW & 100.000 & 99.405 & 57.078 & 53.023 & 7.711 & 7.234\\
+A05 $Hb\bar b$ & 100.000 & 99.260 & 73.700 & 70.140 & 28.164 & 27.687\\
+A06 HZ & 100.000 & 99.435 & 71.484 & 67.592 & 1.472 & 0.727\\
+A07 ZZ & 100.000 & 99.603 & 62.867 & 58.911 & 0.721 & 0.125\\
+A08 $Zb\bar b$ & 100.000 & 99.503 & 57.966 & 53.871 & 0.815 & 0.258\\
+\bottomrule\end{tabular}\par}
+Cumulative efficiencies are normalized to the corresponding PL00 cross section. The final HHCUT column is an additional study.
+%\SourceLine{P0 cutflow.csv; weighted efficiencies.}
+\end{frame}
+
+% B44 | backup
+\begin{frame}[t,label=B44]{P0 relative step efficiencies [percent]}
+\small
+{\centering \footnotesize\setlength{\tabcolsep}{2.6pt}\renewcommand{\arraystretch}{1.2}\begin{tabular}{lrrrrrr}\toprule
+Sample & PL00 & PL01 & +PT & PL02 & PL03 & +HHCUT\\\midrule
+SM HH & 100.0 & 99.083 & 80.044 & 96.381 & 100.000 & 100.000\\
+A01 FULL & 100.0 & 99.302 & 32.733 & 81.678 & 13.790 & 93.860\\
+A02 EW & 100.0 & 99.405 & 57.420 & 92.896 & 14.542 & 93.812\\
+A05 $Hb\bar b$ & 100.0 & 99.260 & 74.249 & 95.170 & 40.154 & 98.307\\
+A06 HZ & 100.0 & 99.435 & 71.890 & 94.555 & 2.178 & 49.382\\
+A07 ZZ & 100.0 & 99.603 & 63.117 & 93.707 & 1.225 & 17.270\\
+A08 $Zb\bar b$ & 100.0 & 99.503 & 58.255 & 92.936 & 1.513 & 31.689\\
+\bottomrule\end{tabular}\par}
+Each step uses its actual preceding parent. The ratios are not independent; covariance-aware uncertainty columns are in the packaged cutflow table.
+%\SourceLine{P0 cutflow.csv and parent-relative errors.}
+\end{frame}
+
+% B45 | backup
+\begin{frame}[t,label=B45]{P0 cross-section MC statistical errors [fb]}
+\small
+{\centering \footnotesize\setlength{\tabcolsep}{2.6pt}\renewcommand{\arraystretch}{1.2}\begin{tabular}{lrrrrrr}\toprule
+Sample & PL00 & PL01 & +PT & PL02 & PL03 & +HHCUT\\\midrule
+SM HH & 0.00e+00 & 2.40e-06 & 1.02e-05 & 1.07e-05 & 1.07e-05 & 1.07e-05\\
+A01 FULL & 0.00e+00 & 6.49e-05 & 3.65e-04 & 3.44e-04 & 1.46e-04 & 1.42e-04\\
+A02 EW & 0.00e+00 & 2.86e-05 & 1.84e-04 & 1.86e-04 & 9.92e-05 & 9.64e-05\\
+A05 $Hb\bar b$ & 0.00e+00 & 1.59e-05 & 8.19e-05 & 8.51e-05 & 8.37e-05 & 8.32e-05\\
+A06 HZ & 0.00e+00 & 8.74e-06 & 5.27e-05 & 5.46e-05 & 1.41e-05 & 9.91e-06\\
+A07 ZZ & 0.00e+00 & 8.85e-06 & 6.80e-05 & 6.92e-05 & 1.19e-05 & 4.97e-06\\
+A08 $Zb\bar b$ & 0.00e+00 & 3.30e-05 & 2.31e-04 & 2.34e-04 & 4.21e-05 & 2.38e-05\\
+\bottomrule\end{tabular}\par}
+Finite-sample MC component of the cross-section uncertainty; values are not detector or theory-systematic errors.
+%\SourceLine{P0 cutflow.csv. Full-precision numerical sidecars included.}
+\end{frame}
+
+% B46 | backup
+\begin{frame}[t,label=B46]{P0 cross-section integration errors [fb]}
+\small
+{\centering \footnotesize\setlength{\tabcolsep}{2.6pt}\renewcommand{\arraystretch}{1.2}\begin{tabular}{lrrrrrr}\toprule
+Sample & PL00 & PL01 & +PT & PL02 & PL03 & +HHCUT\\\midrule
+SM HH & 7.48e-06 & 7.41e-06 & 5.93e-06 & 5.72e-06 & 5.72e-06 & 5.72e-06\\
+A01 FULL & 2.48e-04 & 2.47e-04 & 8.07e-05 & 6.59e-05 & 9.09e-06 & 8.53e-06\\
+A02 EW & 1.16e-04 & 1.16e-04 & 6.64e-05 & 6.17e-05 & 8.97e-06 & 8.42e-06\\
+A05 $Hb\bar b$ & 5.75e-05 & 5.71e-05 & 4.24e-05 & 4.04e-05 & 1.62e-05 & 1.59e-05\\
+A06 HZ & 3.63e-05 & 3.61e-05 & 2.59e-05 & 2.45e-05 & 5.35e-07 & 2.64e-07\\
+A07 ZZ & 4.25e-05 & 4.23e-05 & 2.67e-05 & 2.50e-05 & 3.06e-07 & 5.32e-08\\
+A08 $Zb\bar b$ & 1.44e-04 & 1.43e-04 & 8.35e-05 & 7.76e-05 & 1.18e-06 & 3.73e-07\\
+\bottomrule\end{tabular}\par}
+Integration component; preserve the distinction from finite-sample selection errors and correlated ratios.
+%\SourceLine{P0 cutflow.csv. Full-precision numerical sidecars included.}
+\end{frame}
+
+% B47 | backup
+\begin{frame}[t,label=B47]{Alternative baseline branches and HHCUT}
+\small
+{\centering \footnotesize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.2}\begin{tabular}{lrrr}\toprule
+Sample & PL\_REF [fb] & PL02+HHCUT [fb] & PL03+HHCUT [fb]\\\midrule
+SM HH & 0.024931 & 0.019234 & 0.019234\\
+A01 FULL & 0.037127 & 0.029162 & 0.026787\\
+A02 EW & 0.037142 & 0.029000 & 0.026907\\
+A05 $Hb\bar b$ & 0.067883 & 0.052937 & 0.051504\\
+A06 HZ & 0.002242 & 0.001048 & 0.000848\\
+A07 ZZ & 0.001288 & 0.000277 & 0.000175\\
+A08 $Zb\bar b$ & 0.004879 & 0.002083 & 0.001210\\
+\bottomrule\end{tabular}\par}
+PL\_REF uses acceptance and mass windows, not the full resolved baseline. The HHCUT variants have different parents.
+%\SourceLine{P0 cutflow.csv; named alternative branches.}
+\end{frame}

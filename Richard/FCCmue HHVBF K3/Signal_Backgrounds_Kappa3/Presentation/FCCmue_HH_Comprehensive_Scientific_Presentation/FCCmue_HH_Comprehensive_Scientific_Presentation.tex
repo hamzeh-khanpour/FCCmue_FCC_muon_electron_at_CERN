@@ -1,0 +1,86 @@
+
+\documentclass[aspectratio=1610,english]{beamer}
+\usepackage[english]{babel}
+
+\usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsfonts,bm,mathtools}
+\usepackage{booktabs,array,graphicx,adjustbox}
+\usepackage{ragged2e,etoolbox,xpatch,tikz,pgfplots}
+
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,calc,patterns,angles,quotes}
+\let\justify\justifying
+\makeatletter\beamer@onlytextwidthtrue\makeatother
+\definecolor{links}{HTML}{2A1B81}
+\definecolor{AGHgreen}{HTML}{0B7A53}
+\definecolor{AGHred}{HTML}{A71930}
+\definecolor{courseblue}{RGB}{39,35,125}
+\usetheme[parttitle=rightfooter]{AGH}
+\AtBeginSection{}
+\AtBeginSubsection{}
+\AtBeginPart{}
+\setbeameroption{hide notes}
+\setbeamertemplate{navigation symbols}{}
+\input{diagrams/tikz/styles.tex}
+
+\author[Hamzeh Khanpour]{Hamzeh Khanpour}
+\institute[AGH]{Faculty of Physics and Applied Computer Science\\AGH University of Krakow}
+\title[FCC-$\mu e$: Higgs pairs]{Higgs-Pair Production and Higgs Self-Coupling at a Future Muon-Electron Collider}
+\subtitle{Signal Dynamics, Standard Model Backgrounds and Differential Parton-Level Phenomenology}
+
+\setbeamerfont{title}{size=\large}
+\setbeamerfont{subtitle}{size=\footnotesize}
+\setbeamerfont{author}{size=\normalsize}
+\setbeamerfont{institute}{size=\footnotesize}
+\setbeamerfont{date}{size=\footnotesize}
+\date{P0 $\vert$ E1 $\vert$ $\sqrt{s}=1$ TeV}
+\hypersetup{colorlinks,urlcolor=links,linkcolor=,pdfauthor={Hamzeh Khanpour},pdftitle={FCC-mue Higgs-pair phenomenology}}
+\newcommand{\SourceLine}[1]{\par\vspace{2pt}{\fontsize{7}{8.5}\selectfont\color{AGHgreen}\textbf{Source:} #1\par}}
+\setlength{\abovedisplayskip}{4pt}\setlength{\belowdisplayskip}{4pt}
+\setlength{\parskip}{2pt}
+
+
+\begin{document}
+	
+\input{sections/front.tex}
+
+\input{sections/introduction.tex}
+
+\input{sections/signal.tex}
+
+\input{sections/theory.tex}
+
+\input{sections/kappa_scan.tex}
+
+\input{sections/backgrounds_overview.tex}
+
+\input{sections/backgrounds_cc.tex}
+
+\input{sections/backgrounds_nc.tex}
+
+\input{sections/cross_sections.tex}
+
+\input{sections/distributions.tex}
+
+\input{sections/angles.tex}
+
+\input{sections/selections.tex}
+
+\input{sections/conclusions.tex}
+
+\input{sections/backup_diagrams.tex}
+
+\input{sections/backup_cards.tex}
+
+\input{sections/backup_distributions.tex}
+
+\input{sections/backup_selections.tex}
+
+\input{sections/backup_fit.tex}
+
+\input{sections/references.tex}
+
+\end{document}
+
+
+

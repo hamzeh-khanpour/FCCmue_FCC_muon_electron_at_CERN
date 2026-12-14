@@ -1,0 +1,50 @@
+\part{V. Background families}
+
+% S20 | main
+\begin{frame}[t,label=S20]{Four Standard Model background families}
+\small
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,box/.style={draw,rounded corners,align=center,text width=4.6cm,minimum height=1.65cm,font=\small}]
+\node[draw=AGHgreen,fill=AGHgreen!9,rounded corners,align=center] (top) at(0,1.8){Target: $4b$ plus missing momentum};
+\node[box,draw=fblue] (a) at(-2.65,.2){\textbf{CC genuine 4b}\\$\nu_e\bar\nu_\mu b\bar b b\bar b$\\Numerical comparison complete};
+\node[box,draw=fhiggs] (b) at(2.65,.2){\textbf{NC genuine 4b}\\$e^-\mu^+b\bar b b\bar b$\\Rates pending};
+\node[box,draw=AGHred] (c) at(-2.65,-1.8){\textbf{Reducible flavour}\\$b\bar b c\bar c$, $b\bar b jj$\\Future tagging model};
+\node[box,draw=fgold] (d) at(2.65,-1.8){\textbf{Mixed current}\\$\nu_e\mu^+d\bar u b\bar b$ (example)\\Discovery required};
+\draw[->](top)--(a);\draw[->](top)--(b);\draw[->](top.west) -| (-5.45,-1.8)--(c.west);\draw[->](top.east) -| (5.45,-1.8)--(d.east);
+\end{tikzpicture}\end{center}
+Only the genuine CC four-bottom comparison has the complete validated numerical results used here.
+%\SourceLine{Four supplied background-generation packages; process categories, not additive background rates.}
+\end{frame}
+
+% S21 | main
+\begin{frame}[t,label=S21]{Irreducible versus observationally similar final states}
+\small
+\begin{block}{CC}
+The dedicated HH signal and A01 share the complete external state. Resonant, nonresonant and interference terms must be treated consistently.
+\end{block}
+\begin{block}{NC}
+Four genuine bottoms, but the outgoing electron and antimuon are charged. Their loss in very forward regions can create apparent missing momentum.
+\end{block}
+\begin{block}{Reducible and mixed currents}
+Different partonic content or charged-lepton final states enter a future experimental selection through acceptance and identification. No detector efficiencies have been applied.
+\end{block}
+
+%\SourceLine{Native process cards; LO external-state reasoning.}
+\end{frame}
+
+% S22 | main
+\begin{frame}[t,label=S22]{Reducible flavour: representative gluon splitting}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.51\textheight,keepaspectratio]{diagrams/pdf/CC_reducible.pdf}\par}
+\par $e^-\mu^+\to\nu_e\bar\nu_\mu b\bar b c\bar c$ through a quark-exchange and gluon-splitting topology.
+Four tags would require charm misidentification or another reconstruction mechanism. Native flavour discovery is pending.\par\medskip {\scriptsize\textcolor{fblue}{fermions}\quad\textcolor{fgold}{W/Z}\quad\textcolor{fhiggs}{H}\quad\textcolor{fphoton}{photon}\quad\textcolor{fgluon}{gluon}. Arrows show fermion flow.}
+%\SourceLine{Representative tree graph; no numerical reducible rate established.}
+\end{frame}
+
+% S23 | main
+\begin{frame}[t,label=S23]{Mixed current: representative W--photon mechanism}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.51\textheight,keepaspectratio]{diagrams/pdf/Mixed_Wgamma.pdf}\par}
+\par $e^-\mu^+\to\nu_e\mu^+d\bar u b\bar b.$
+The hadronic system carries charge $-1$. A neutral genuine $4b$ system alone would violate charge conservation for this external state.\par\medskip {\scriptsize\textcolor{fblue}{fermions}\quad\textcolor{fgold}{W/Z}\quad\textcolor{fhiggs}{H}\quad\textcolor{fphoton}{photon}\quad\textcolor{fgluon}{gluon}. Arrows show fermion flow.}
+%\SourceLine{Representative allowed graph; native mixed-current production pending.}
+\end{frame}

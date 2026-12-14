@@ -1,0 +1,1673 @@
+
+\documentclass[aspectratio=1610,english]{beamer}
+\usepackage[english]{babel}
+\usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}\usepackage{lmodern}
+
+
+
+
+
+\usepackage{amsmath,amssymb,amsfonts,bm,mathtools}
+\usepackage{booktabs,array,graphicx,adjustbox}
+\usepackage{ragged2e,etoolbox,xpatch,tikz,pgfplots}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,calc,patterns,angles,quotes}
+\let\justify\justifying
+\makeatletter
+\xpatchcmd{\itemize}{\raggedright}{\justify}{}{}
+\patchcmd{\beamer@enum@}{\raggedright}{\justify}{}{}
+\beamer@onlytextwidthtrue\makeatother
+\definecolor{links}{HTML}{2A1B81}\definecolor{AGHgreen}{HTML}{0B7A53}
+\definecolor{AGHred}{HTML}{A71930}\definecolor{courseblue}{RGB}{39,35,125}
+\usetheme[parttitle=rightfooter]{AGH}
+\AtBeginSection{}\AtBeginSubsection{}\AtBeginPart{}
+\setbeameroption{hide notes}
+
+
+%===========================================================
+% Packages for Center of Mass tutorial figures
+%===========================================================
+\usepackage{amsmath,amssymb}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,patterns}
+
+% Colors for the Center of Mass diagrams
+\definecolor{CMblue}{RGB}{30,90,170}
+\definecolor{CMred}{RGB}{200,35,45}
+\definecolor{CMgreen}{RGB}{20,125,85}
+
+
+
+\author[Hamzeh Khanpour]{\texorpdfstring{Hamzeh Khanpour\\[0.2em] {\scriptsize\href{mailto:hamzeh.khanpour@agh.edu.pl}{hamzeh.khanpour@agh.edu.pl}}}{Hamzeh Khanpour}}
+\institute[AGH]{Faculty of Physics and Applied Computer Science\\AGH University of Krakow}
+\title[Physics I: Tutorial Ch. 9]{Physics I Tutorial}
+\subtitle{Chapter 9: Center of Mass and Linear Momentum}
+\date{}
+\hypersetup{pdfpagemode=FullScreen,colorlinks,linkcolor=,urlcolor=links,pdfauthor={Hamzeh Khanpour},pdftitle={Physics I Tutorial: Chapter 9}}
+\newcommand{\unit}[1]{\,\mathrm{#1}}
+\newcommand{\SourceLine}[1]{\par{\fontsize{7}{8.5}\selectfont\color{AGHgreen}\textbf{Source:} #1\par}}
+\setlength{\abovedisplayskip}{4pt}\setlength{\belowdisplayskip}{4pt}
+\begin{document}
+\part{Physics I Tutorial - Chapter 9}
+\begin{frame}\justify\titlepage\end{frame}
+\begin{frame}[t]{Lecturer information and contact details}
+\justify
+\begin{block}{Lecturer}\small
+\textbf{Hamzeh Khanpour}\\[0.2em]
+High Energy Particle Physicist, AGH University of Krakow \quad || \quad CERN-TH
+\end{block}
+\begin{block}{How to contact me}\small
+\textbf{E-mail:}\ \href{mailto:hamzeh.khanpour@fis.agh.edu.pl}{hamzeh.khanpour@fis.agh.edu.pl};\quad
+\href{mailto:hamzeh.khanpour@agh.edu.pl}{hamzeh.khanpour@agh.edu.pl}\\
+\textbf{CERN e-mail:} \href{mailto:hamzeh.khanpour@cern.ch}{hamzeh.khanpour@cern.ch}
+\end{block}
+\begin{block}{Where to find me}\small
+\textbf{Office \& Room:} D10 \& 218\\You are welcome to contact me or stop by for discussion.
+\end{block}
+\begin{alertblock}{Website and course materials}\footnotesize
+\href{https://view.fis.agh.edu.pl/staff/hamzeh.khanpour/}{https://view.fis.agh.edu.pl/staff/hamzeh.khanpour/}\\
+\href{https://home.agh.edu.pl/~hamzeh.khanpour/}{\texttt{https://home.agh.edu.pl/\textasciitilde hamzeh.khanpour/}}\\
+\href{https://hamzeh-khanpour.web.cern.ch/}{https://hamzeh-khanpour.web.cern.ch/}
+\end{alertblock}
+\end{frame}
+
+
+
+
+\begin{frame}[t]{Review 1/5 - Center of mass and system dynamics}
+\small
+\begin{columns}[T,onlytextwidth]
+\column{.67\textwidth}
+\begin{block}{Discrete and continuous mass distributions}
+\[M=\sum_i m_i,\quad \vec R_{\rm CM}=\frac{\sum_i m_i\vec r_i}{M}.\]\[\vec R_{\rm CM}=\frac{1}{M}\int\vec r\,dm\quad\text{(continuous)}.\]
+$dm=\lambda(s)ds,\ \sigma dA,\ \rho dV$ for line, surface and volume. Composite parts: use mass-weighted centroids; subtract removed mass and its first moment.
+\end{block}
+\begin{block}{Fixed material system, constant mass}
+\[\vec P=M\vec V_{\rm CM},\qquad \boxed{\vec F_{\rm ext}=M\vec A_{\rm CM}}.\]
+Internal force pairs cancel in the total force balance. Choose the system boundary before summing forces.
+\end{block}
+\column{.30\textwidth}\centering
+\begin{tikzpicture}[scale=.55,>=Latex]
+\draw[->](-.4,0)--(4.5,0) node[right]{$x$};\fill[blue!50] (0,0) circle(.18) node[above=.2cm]{$m$};\fill[blue!70] (4,0) circle(.31) node[above=.3cm]{$3m$};\fill[red] (3,0) circle(.1);\draw[red,dashed](3,0)--(3,1) node[above]{$R_{\rm CM}$};\draw[<->](0,-.55)--(4,-.55) node[midway,below]{$L$};\end{tikzpicture}
+\par\medskip $R_{\rm CM}=3L/4$. The CM can be in empty space; uniform density is required for geometric centroid equivalence.
+\end{columns}
+\end{frame}
+
+
+\begin{frame}[t]{Review 2/5 - Momentum, impulse and conservation}
+\small
+\begin{columns}[T,onlytextwidth]
+\column{.62\textwidth}
+\begin{block}{A particle of fixed mass}
+\[\vec p=m\vec v,\quad \vec F_{\rm net}=\frac{d\vec p}{dt},\quad \vec J_F=\int_{t_i}^{t_f}\vec F\,dt.\]
+\[\Delta\vec p=\vec J_{\rm net},\qquad \vec F_{\rm avg}=\frac{\vec J_F}{\Delta t}.\]
+\end{block}
+\begin{block}{System momentum}
+\[\Delta\vec P=\vec J_{\rm ext};\quad \vec J_{\rm ext}=0\ \Longrightarrow\ \vec P_f=\vec P_i.\]
+Conservation can apply component by component. Contact impulse differs from net impulse if other forces act.
+\end{block}
+\column{.35\textwidth}\centering
+\begin{tikzpicture}[scale=.72,>=Latex]
+\fill[blue!20](0,0)--(1,1.8)--(2.5,0)--cycle;\fill[red!20](2.5,0)--(3.2,-.8)--(4,0)--cycle;\draw[->](-.2,0)--(4.4,0) node[right]{$t$};\draw[->](0,-1.1)--(0,2.1) node[above]{$F_x$};\draw[blue,thick](0,0)--(1,1.8)--(2.5,0)--(3.2,-.8)--(4,0);\node at (1.1,.5){$+$};\node at (3.2,-.3){$-$};\end{tikzpicture}
+\par Signed area: $J_x=\int F_xdt$. Equal impulses need not imply equal peak forces; $\int|F_x|dt\ne |J_x|$ if the sign changes.
+\end{columns}
+\end{frame}
+
+
+\begin{frame}[t]{Review 3/5 - One-dimensional collisions and restitution}
+\footnotesize
+\begin{block}{Signed velocities and negligible external impulse}
+\[m_1u_1+m_2u_2=m_1v_1+m_2v_2,\qquad V_{\rm stick}=\frac{m_1u_1+m_2u_2}{m_1+m_2}.\]
+For elasticity, also $K_i=K_f$; for bodies approaching in order 1,2, $e=(v_2-v_1)/(u_1-u_2)$.
+\[v_1=\frac{(m_1-m_2)u_1+2m_2u_2}{m_1+m_2},\quad v_2=\frac{2m_1u_1+(m_2-m_1)u_2}{m_1+m_2}\quad(e=1).\]
+\end{block}
+\begin{columns}[T,onlytextwidth]
+\column{.63\textwidth}
+\begin{block}{Kinetic energy change}
+\[\mu=\frac{m_1m_2}{m_1+m_2},\qquad K_i-K_f=\tfrac12\mu(1-e^2)(u_1-u_2)^2.\]
+$e=0$ gives common immediate velocity; permanent sticking is a separate model. Momentum conservation alone does not establish elasticity.
+\end{block}
+\column{.34\textwidth}\centering
+\begin{tikzpicture}[scale=.67,>=Latex]
+\node at (0,1.2){Before};\draw[fill=blue!25](.7,.9) rectangle (1.4,1.5);\node at(1.05,1.2){1};\draw[->,thick](1.4,1.2)--(2.4,1.2);\draw[fill=green!25](2.8,.9) rectangle (3.5,1.5);\node at(3.15,1.2){2};\node at(0,0){After};\draw[fill=blue!25](1.3,-.3) rectangle (2,.3);\draw[fill=green!25](2,-.3) rectangle (2.7,.3);\draw[->,thick](2.7,0)--(3.7,0) node[right]{$V$};\end{tikzpicture}
+\end{columns}
+\end{frame}
+
+
+\begin{frame}[t]{Review 4/5 - Two-dimensional impacts and sequential events}
+\small
+\begin{columns}[T,onlytextwidth]
+\column{.65\textwidth}
+\begin{block}{Vector balance}
+\[\sum p_{ix}=\sum p_{fx},\qquad \sum p_{iy}=\sum p_{fy}.\]
+If elastic, also $\sum K_i=\sum K_f$. Determine angles with $\operatorname{atan2}(p_y,p_x)$. Equal mass, stationary target, isolated elastic collision: $\vec u=\vec v_1+\vec v_2$ and $u^2=v_1^2+v_2^2$, hence $\vec v_1\cdot\vec v_2=0$ (nonzero outgoing velocities).
+\end{block}
+\begin{alertblock}{Separate stages}
+Ballistic pendulum: during embedding $mu=(M+m)V$; during swing $V^2=2gh$. Fragmentation can increase kinetic energy; account for external impulse over longer flights.
+\end{alertblock}
+\column{.32\textwidth}\centering
+\begin{tikzpicture}[scale=.78,>=Latex]
+\draw[->](-.25,0)--(4,0) node[right]{$x$};\draw[->](0,-1.6)--(0,1.6) node[above]{$y$};\draw[->,very thick,blue](0,0)--(3.5,0) node[below right]{$\vec P_i$};\draw[->,very thick,teal](0,0)--(2,1.2) node[above]{$\vec p_1$};\draw[->,very thick,red](0,0)--(1.5,-1.2) node[below]{$\vec p_2$};\draw[dashed](2,1.2)--(3.5,0)--(1.5,-1.2);\end{tikzpicture}
+\par Momentum polygon, not a spatial trajectory. Count unknowns and independent equations.
+\end{columns}
+\end{frame}
+
+
+\begin{frame}[t]{Review 5/5 - CM frame and variable-mass dynamics}
+\small
+\begin{block}{Galilean CM frame (fixed material system)}
+\[\vec v_i'=\vec v_i-\vec V_{\rm CM},\quad \sum m_i\vec v_i'=0,\quad K=\tfrac12 MV_{\rm CM}^2+\sum_i\tfrac12m_i|\vec v_i'|^2.\]
+\end{block}
+\begin{columns}[T,onlytextwidth]
+\column{.65\textwidth}
+\begin{block}{Ideal one-dimensional rocket}
+Exhaust speed $u_e>0$ rearward relative to rocket; $\dot m<0$.
+\[m\dot v=F_{\rm ext}-u_e\dot m,\quad T=-u_e\dot m.\]
+\[\Delta v=u_e\ln(m_i/m_f)\quad(F_{\rm ext}=0).\]
+For an upward burn with constant gravity and no drag, subtract $g\Delta t$. Constant $u_e$, positive mass and Newtonian speeds assumed.
+\end{block}
+\column{.32\textwidth}\centering
+\begin{tikzpicture}[scale=.7,>=Latex]
+\draw[fill=blue!15](.9,0)--(3.1,0) to[out=0,in=-60](3.8,.45) to[out=60,in=0](3.1,.9)--(.9,.9)--cycle;\node at(2.2,.45){$m(t)$};\draw[->,very thick,red](.85,.45)--(-.5,.45) node[below]{$u_e$};\draw[->,very thick,teal](2,1.25)--(3.8,1.25) node[above]{$v$};\end{tikzpicture}
+\par Momentum flux, not $d(mv)/dt=F_{\rm ext}$ for the rocket subsystem.
+\end{columns}
+\end{frame}
+
+
+\begin{frame}[t]{P01 - Halliday Problem 2}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.58\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ Figure 9.13 shows three particles with $m_1=3.0\unit{kg}$, $m_2=4.0\unit{kg}$ and $m_3=8.0\unit{kg}$. The axis scales are $x_s=2.0\unit{m}$ and $y_s=2.0\unit{m}$. Find (a) the $x$ and (b) the $y$ coordinates of their center of mass. (c) Does the center of mass move toward or away from particle 3, or stay fixed, if $m_3$ gradually increases?
+ \end{block}
+ \column{0.39\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_13.jpg}
+ \par\scriptsize Fig.~9.13
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 2; wording adapted for clarity.}
+ \end{frame}
+ 
+ 
+ \begin{frame}[t]{P01 - Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+The grid gives $\vec r_1=(0,0)$, $\vec r_2=(2,1)\unit{m}$, $\vec r_3=(1,2)\unit{m}$. With $M=15\unit{kg}$, use $\vec R=\sum m_i\vec r_i/M$.
+\[x_{\rm CM}=\frac{3(0)+4(2)+8(1)}{15}=\boxed{1.07\unit{m}},\qquad y_{\rm CM}=\frac{3(0)+4(1)+8(2)}{15}=\boxed{1.33\unit{m}}.\]
+(c) $\partial\vec R/\partial m_3=(\vec r_3-\vec R)/M$; the shift is toward particle 3. Both coordinates lie within the mass distribution's bounds.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 2; worked solution.}
+\end{frame}
+
+
+\begin{frame}[t]{P02 - Halliday Problem 3}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.58\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ A rectangular slab (Fig. 9.14) has dimensions $d_1=11.0\unit{cm}$, $d_2=2.80\unit{cm}$ and $d_3=13.0\unit{cm}$. Equal-volume halves are aluminum ($\rho_{\rm Al}=2.70\unit{g/cm^3}$) and iron ($\rho_{\rm Fe}=7.85\unit{g/cm^3}$). Find (a) $x$, (b) $y$ and (c) $z$ of the slab's center of mass using the axes shown.
+ \end{block}
+ \column{0.39\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_14.jpg}
+ \par\scriptsize Fig.~9.14
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 3; wording adapted for clarity.}
+ \end{frame}
+ 
+ 
+ \begin{frame}[t]{P02 - Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+The halves have common volume $V=d_1d_2d_3$. The $x$ and $z$ centroids are identical; the slab extends toward negative $x$, so $x=-d_3/2=\boxed{-6.50\unit{cm}}$ and $z=d_2/2=\boxed{1.40\unit{cm}}$. Along $y$, iron is centered at $d_1/2$ and aluminum at $3d_1/2$.
+\[y=\frac{\rho_{\rm Fe}(d_1/2)+\rho_{\rm Al}(3d_1/2)}{\rho_{\rm Fe}+\rho_{\rm Al}}=\frac{7.85(5.50)+2.70(16.50)}{10.55}=\boxed{8.32\unit{cm}}.\]
+The heavier iron shifts the centroid toward its half from the geometric midpoint $y=11.0\unit{cm}$.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 3; worked solution.}
+\end{frame}
+
+
+\begin{frame}[t]{P03 - Halliday Problem 4}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.58\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ In Fig. 9.15, three uniform thin rods of length $L=22\unit{cm}$ form an inverted U. Each vertical rod has mass $14\unit{g}$ and the horizontal rod has mass $42\unit{g}$. What are (a) $x_{\rm CM}$ and (b) $y_{\rm CM}$?
+ \end{block}
+ \column{0.39\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_15.jpg}
+ \par\scriptsize Fig.~9.15
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 4; wording adapted for clarity.}
+ \end{frame}
+ 
+ 
+ \begin{frame}[t]{P03 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+The centers are $(0,-L/2)$, $(L,-L/2)$ and $(L/2,0)$ for the left, right and top rods respectively. The total mass is $70\unit{g}$.
+\[x_{\rm CM}=L/2=\boxed{11\unit{cm}},\quad y_{\rm CM}=\frac{14(-11)+14(-11)+42(0)}{70}=\boxed{-4.4\unit{cm}}.\]
+Reflection symmetry about $x=L/2$ fixes $x$. The heavy horizontal rod shifts $y$ upward relative to the equal-mass case.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 4; worked solution.}
+\end{frame}
+
+
+\begin{frame}[t]{P04 --- Halliday Problem 5}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.58\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ For the uniform plate in Fig. 9.16, $L=5.0\unit{cm}$. Find (a) $x_{\rm CM}$ and (b) $y_{\rm CM}$.
+ \end{block}
+ \column{0.39\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_16.jpg}
+ \par\scriptsize Fig.~9.16
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 5; wording adapted for clarity.}
+ \end{frame}
+ 
+ 
+ \begin{frame}[t]{P04 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+Divide into non-overlapping rectangles. In units $L^2$ for area and $L$ for position, left: $A=14$, $(x,y)=(-1,-1/2)$; top-right: $A=4$, $(2,5/2)$; bottom-right: $A=4$, $(1,-3)$. Uniform areal density cancels.
+\[x_{\rm CM}=L\frac{-14+8+4}{22}=\boxed{-0.45\unit{cm}},\qquad y_{\rm CM}=L\frac{-7+10-12}{22}=\boxed{-2.0\unit{cm}}.\]
+Check: the weighted centroid need not lie inside material; it lies within the convex hull.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 5; worked solution.}
+\end{frame}
+
+
+
+
+\begin{frame}[t]{P05 --- Halliday Problem 6}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.58\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ The open-top cubical box of Fig. 9.17 consists of thin uniform metal plate; its edge length is $L=40\unit{cm}$. Find the (a) $x$, (b) $y$ and (c) $z$ coordinates of its center of mass.
+ \end{block}
+ \column{0.39\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_17.jpg}
+ \par\scriptsize Fig.~9.17
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 6; wording adapted for clarity.}
+ \end{frame}
+ 
+ 
+ 
+ \begin{frame}[t]{P05 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+Five faces of equal mass: the bottom has centroid at $z=0$, the four walls at $z=L/2$. Symmetry gives $x=y=L/2$ relative to the shown bottom corner origin.
+\[x=y=\boxed{20\unit{cm}},\qquad z=\frac{4(L/2)+0}{5}=\frac{2L}{5}=\boxed{16\unit{cm}}.\]
+The missing upper face lowers the center of mass below the geometric center of a complete cube.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 6; worked solution.}
+\end{frame}
+
+
+
+
+
+\begin{frame}[t]{P06 --- Halliday Problem 7}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.58\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ In the ammonia molecule $\mathrm{NH_3}$ (Fig. 9.18), three hydrogen atoms form an equilateral triangle; each is $d=9.40\times10^{-11}\unit{m}$ from the triangle's center. Nitrogen is at the apex of the pyramid and is $L=10.14\times10^{-11}\unit{m}$ from each H atom. The N/H atomic mass ratio is 13.9. Find (a) $x$ and (b) $y$ of the molecular center of mass.
+ \end{block}
+ \column{0.39\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_18.jpg}
+ \par\scriptsize Fig.~9.18
+ \end{figure}
+ \end{columns}
+ 
+ 
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 7; wording adapted for clarity.}
+ \end{frame}
+ \begin{frame}[t]{P06 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+The three H positions sum to zero in the base plane. Nitrogen lies on the $y$ axis above the triangle center. From a right triangle, $y_N=\sqrt{L^2-d^2}$.
+\[x_{\rm CM}=\boxed{0},\qquad y_{\rm CM}=\frac{13.9\sqrt{L^2-d^2}}{13.9+3}=\boxed{3.13\times10^{-11}\unit{m}}.\]
+The CM lies between the hydrogen plane and the nitrogen atom, nearer nitrogen.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 7; worked solution.}
+\end{frame}
+
+
+\begin{frame}[t]{P07 --- Halliday Problem 8}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.58\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ A uniform soda can, mass $0.140\unit{kg}$ and height $12.0\unit{cm}$, contains $0.354\unit{kg}$ of soda (Fig. 9.19). Holes at the top and bottom drain the soda with negligible metal loss. Find the height $h$ of the CM (a) initially and (b) when empty. (c) How does $h$ change as the soda drains? (d) Find the liquid height $x$ when the CM is lowest.
+ \end{block}
+ \column{0.39\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_19.jpg}
+ \par\scriptsize Fig.~9.19
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 8; wording adapted for clarity.}
+ \end{frame}
+ 
+ 
+ \begin{frame}[t]{P07 --- Worked solution 1 of 2}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+Let $H=12.0\unit{cm}$, $m_c=0.140\unit{kg}$, $m_s=0.354\unit{kg}$, and $a=m_s/H$. Liquid mass is $ax$, with centroid $x/2$; can centroid is $H/2$.
+\[h(x)=\frac{m_cH+ax^2}{2(m_c+ax)}.\]
+(a) At $x=H$, $h=\boxed{6.00\unit{cm}}$. (b) At $x=0$, again $h=\boxed{6.00\unit{cm}}$. (c) The CM first descends and then rises as the liquid drains.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 8; worked solution.}
+\end{frame}
+
+
+\begin{frame}[t]{P07 --- Worked solution 2 of 2}
+\begin{block}{Derivation, results and checks}
+\fontsize{10}{12}\selectfont
+Differentiate using the quotient rule:
+\[h'(x)=\frac{a(ax^2+2m_cx-m_cH)}{2(m_c+ax)^2}.\]
+The unique positive stationary root is
+\[x=\frac{\sqrt{m_c^2+a m_cH}-m_c}{a}=\boxed{4.17\unit{cm}}.\]
+The derivative changes from negative to positive as $x$ increases; the stationary point is a minimum. Equivalently, at the minimum $h=x$.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 8; worked solution.}
+\end{frame}
+
+
+\begin{frame}[t]{P08 --- Halliday Problem 13}
+\begin{block}{Problem statement}
+\fontsize{10.2}{12.3}\selectfont\raggedright
+A shell is launched with speed $20\unit{m/s}$ at $60^\circ$ above the horizontal. At the top of its trajectory it explodes into two equal-mass fragments (Fig. 9.20). One fragment is immediately at rest and falls vertically. How far from the gun does the other fragment land? Assume level terrain and negligible drag.
+\end{block}
+\begin{figure}\centering
+\includegraphics[width=.84\textwidth,height=.29\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_20.jpg}
+\par\scriptsize Fig.~9.20
+\end{figure}
+\vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 13; wording adapted for clarity.}
+\end{frame}
+
+
+\begin{frame}[t]{P08 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+The horizontal CM velocity is $v_x=20\cos60^\circ=10\unit{m/s}$. Time to the top is $t_a=20\sin60^\circ/g=1.767\unit{s}$. The shell has moved $x_a=v_xt_a=17.67\unit{m}$.
+During the short explosion, horizontal momentum gives $(2m)v_x=m(0)+mv_{2x}$, so $v_{2x}=20\unit{m/s}$. Both fragments have zero vertical speed immediately after the explosion; the time to ground equals $t_a$.
+\[x_2=x_a+v_{2x}t_a=3v_xt_a=\boxed{53\unit{m}}.\]
+The CM lands at the ordinary projectile range, halfway between the two equal masses.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 13; worked solution.}
+\end{frame}
+
+
+\begin{frame}[t]{P09 --- Halliday Problem 14}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.58\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ Two particles leave the origin simultaneously (Fig. 9.21). Particle 1, $m_1=5.00\unit{g}$, travels at $10.0\unit{m/s}$ along the frictionless horizontal $x$ axis. Particle 2, $m_2=3.00\unit{g}$, is launched at $20.0\unit{m/s}$ at an upward angle so it remains directly above particle 1. Find (a) the maximum CM height $H_{\max}$, (b) CM velocity and (c) CM acceleration at that height in unit-vector notation.
+ \end{block}
+ \column{0.39\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_21.jpg}
+ \par\scriptsize Fig.~9.21
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 14; wording adapted for clarity.}
+ \end{frame}
+ 
+ 
+ \begin{frame}[t]{P09 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+Since $v_{2x}=10$, $v_{2y}(0)=\sqrt{20^2-10^2}=17.32\unit{m/s}$. The top of particle 2 occurs when $v_{2y}=0$ at $y_2=300/(2g)=15.31\unit{m}$. Particle 1 stays at $y=0$.
+\[H_{\max}=\frac{3}{8}y_2=\boxed{5.74\unit{m}}.\]
+At that instant both velocities are $10.0\hat{\imath}\unit{m/s}$, so (b) $\boxed{\vec V_{\rm CM}=10.0\hat{\imath}\unit{m/s}}$.
+(c) Only particle 2 has vertical acceleration: $\vec A_{\rm CM}=-(3/8)g\hat{\jmath}=\boxed{-3.68\hat{\jmath}\unit{m/s^2}}$.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 14; worked solution.}
+\end{frame}
+
+
+\begin{frame}[t]{P10 --- Halliday Problem 15}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.64\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ A cart ($m_1=0.600\unit{kg}$) at $(-0.500,0)\unit{m}$ on an air track is attached to a hanging block ($m_2=0.400\unit{kg}$) at $(0,-0.100)\unit{m}$ by a negligible-mass cord and pulley (Fig. 9.22). Released from rest, they move until the cart reaches the pulley; friction at track and axle is negligible. Find (a) CM acceleration in unit-vector form, (b) CM velocity versus $t$, (c) sketch the CM path, and (d) indicate curvature direction if curved, or its angle to $x$ if straight.
+ \end{block}
+ \column{0.33\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_22.jpg}
+ \par\scriptsize Fig.~9.22
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 15; wording adapted for clarity.}
+ \end{frame}
+ 
+ 
+ \begin{frame}[t]{P10 --- Worked solution 1 of 2}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+Choose $+x$ right, $+y$ up. Cord constraint: $a_1=a$ in $+x$, $a_2=-a$ in $y$. Force equations $T=m_1a$ and $m_2g-T=m_2a$ give $a=m_2g/(m_1+m_2)=3.92\unit{m/s^2}$.
+\[\vec A_{\rm CM}=\frac{m_1a\hat\imath-m_2a\hat\jmath}{m_1+m_2}=\boxed{(2.35\hat\imath-1.57\hat\jmath)\unit{m/s^2}}.\]
+(b) From rest, $\vec V_{\rm CM}=\vec A_{\rm CM}t$.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 15; worked solution.}
+\end{frame}
+
+
+\begin{frame}[t]{P10 --- Worked solution 2 of 2}
+\begin{block}{Derivation, results and checks}
+\fontsize{10}{12}\selectfont
+Initial CM is $(-0.300,-0.040)\unit{m}$. Its displacement is $(1.176,-0.784)t^2$ in meters. Eliminating time gives a straight line $y+0.040=-(2/3)(x+0.300)$, angle $\boxed{-33.7^\circ}$ to $+x$.
+\begin{center}\begin{tikzpicture}[scale=1.1]\draw[->](-1.6,0)--(1.1,0) node[right]{$x$};\draw[->](0,-1.3)--(0,.4) node[above]{$y$};\draw[very thick,blue,->](-1.2,-.16)--(0,-.96);\fill (-1.2,-.16) circle(1.8pt) node[below left]{$\vec R_0$};\node[blue] at (-.6,-1.1){CM path};\end{tikzpicture}\end{center}
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 15; worked solution.}
+\end{frame}
+
+
+\begin{frame}[t]{P11 --- Halliday Problem 17}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.58\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ A $4.5\unit{kg}$ dog stands on an $18\unit{kg}$ flatboat at distance $D=6.1\unit{m}$ from shore (Fig. 9.23a). It walks $2.4\unit{m}$ relative to the boat toward shore and stops. Neglect friction between water and boat. How far from shore is the dog then? (See Fig. 9.23b.)
+ \end{block}
+ \column{0.39\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_23.jpg}
+ \par\scriptsize Fig.~9.23
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 17; wording adapted for clarity.}
+ \end{frame}
+ 
+ 
+ \begin{frame}[t]{P11 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+Choose positive toward shore. Let $s$ be dog displacement relative to ground and $b$ boat displacement. The relative motion is $s-b=2.4$. No horizontal external force and initial rest imply $4.5s+18b=0$.
+\[b=-\frac{4.5}{18}s,\qquad s=\frac{2.4}{1.25}=1.92\unit{m}.\]
+Distance to shore is $6.1-1.92=\boxed{4.18\unit{m}\approx4.2\unit{m}}$. The boat moves $0.48\unit{m}$ away from shore.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 17; worked solution.}
+\end{frame}
+
+
+\begin{frame}[t]{P12 --- Halliday Problem 20}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.58\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ A ball is struck from ground level at $t=0$ and flies over level ground. Its momentum magnitude $p(t)$ is plotted in Fig. 9.24, with $p_0=6.0\unit{kg\,m/s}$ and $p_1=4.0\unit{kg\,m/s}$. Find the launch angle without reading the time of the minimum from the graph.
+ \end{block}
+ \column{0.39\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_24.jpg}
+ \par\scriptsize Fig.~9.24
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 20; wording adapted for clarity.}
+ \end{frame}
+ \begin{frame}[t]{P12 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+Neglect drag. The horizontal momentum $p_x$ is constant; the vertical component vanishes at the apex, where $p=p_1=|p_x|$. Initially $p_0$ is the norm.
+\[\cos\theta=\frac{p_1}{p_0}=\frac46,\qquad \theta=\cos^{-1}(2/3)=\boxed{48.2^\circ}.\]
+The graph is a momentum-magnitude plot, not a component plot; the nonzero minimum is horizontal momentum.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 20; worked solution.}
+\end{frame}
+\begin{frame}[t]{P13 --- Halliday Problem 22}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.58\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ Figure 9.25 shows the overhead path of a $0.165\unit{kg}$ cue ball rebounding from a pool-table rail. Initially $v=2.00\unit{m/s}$ and $\theta_1=30.0^\circ$. The rebound reverses the $y$ velocity component but leaves the $x$ component unchanged. Find (a) $\theta_2$ and (b) $\Delta\vec p$ in unit-vector notation. Rolling is irrelevant.
+ \end{block}
+ \column{0.39\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_25.jpg}
+ \par\scriptsize Fig.~9.25
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 22; wording adapted for clarity.}
+ \end{frame}
+ \begin{frame}[t]{P13 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+The angles are measured from the normal ($y$). Incoming $v_x=v\sin\theta_1$, $v_y=v\cos\theta_1$; outgoing $v_x$ unchanged, $v_y'=-v_y$. Thus (a) $\boxed{\theta_2=30.0^\circ}$.
+\[\Delta\vec p=m(0\hat\imath-2v\cos\theta_1\hat\jmath)=\boxed{-0.572\hat\jmath\unit{kg\,m/s}}.\]
+The rail's impulse is normal to the rail, consistent with the stipulated unchanged tangential component.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 22; worked solution.}
+\end{frame}
+\begin{frame}[t]{P14 --- Halliday Problem 23}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.58\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ Henri LaMothe (Fig. 9.26) performed belly-flops from a height of $12\unit{m}$ into only $30\unit{cm}$ of water, even into his seventies. Assuming he stops just at the bottom of the water, estimate his mass and the magnitude of the impulse exerted on him by the water.
+ \end{block}
+ \column{0.39\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_26.jpg}
+ \par\scriptsize Fig.~9.26
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 23; wording adapted for clarity.}
+ \end{frame}
+ \begin{frame}[t]{P14 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+Estimate $m=75\unit{kg}$, neglect drag in air. The downward entry speed is $v=\sqrt{2g(12)}=15.34\unit{m/s}$. Upward net stopping impulse is $mv=1150\unit{N\,s}$. Neglect gravity during the short stopping interval for a first estimate: $\boxed{J_{\rm water}\simeq1.2\times10^3\unit{N\,s}}$.
+If deceleration is uniform over $0.30\unit{m}$, $\Delta t=2d/v=0.0391\unit{s}$. Gravity contributes $-mg\Delta t\simeq-29\unit{N\,s}$, so contact impulse is about $1180\unit{N\,s}$. The exact water impulse requires a force history or stopping time; this is an estimate, not a safe-diving criterion.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 23; worked solution.}
+\end{frame}
+\begin{frame}[t]{P15 --- Halliday Problem 30}
+\begin{block}{Problem statement}
+\fontsize{10.2}{12.3}\selectfont\raggedright
+A stream of $0.250\unit{kg}$ snowballs traveling at $4.00\unit{m/s}$ strikes a wall normally and sticks. Figure 9.27 plots the force magnitude for two impacts. Repetition interval $\Delta t_r=50.0\unit{ms}$, pulse duration $\Delta t_d=10\unit{ms}$ and triangular peak $F_{\max}=200\unit{N}$. Find (a) impulse magnitude and (b) average wall force during one impact, and (c) the average wall force over many impacts.
+\end{block}
+\begin{figure}\centering
+\includegraphics[width=.84\textwidth,height=.29\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_27.jpg}
+\par\scriptsize Fig.~9.27
+\end{figure}
+\vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 30; wording adapted for clarity.}
+\end{frame}
+\begin{frame}[t]{P15 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+The impulse is the triangular area: $J=\frac12 F_{\max}\Delta t_d=\frac12(200)(0.010)=\boxed{1.00\unit{N\,s}}$. This equals $mv=0.250(4.00)$, checking the pulse model.
+\[\overline F_{\rm impact}=J/\Delta t_d=\boxed{100\unit{N}},\qquad \overline F_{\rm long}=J/\Delta t_r=\boxed{20.0\unit{N}}.\]
+The second average includes the zero-force intervals between impacts.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 30; worked solution.}
+\end{frame}
+\begin{frame}[t]{P16 --- Halliday Problem 32}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.58\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ A $5.0\unit{kg}$ toy car starts from rest on the $x$ axis at $t=0$. Figure 9.28 gives its force component $F_x(t)$, with scale $F_{xs}=5.0\unit{N}$. Find in unit-vector notation (a) momentum at $4.0\unit{s}$, (b) momentum at $7.0\unit{s}$ and (c) velocity at $9.0\unit{s}$.
+ \end{block}
+ \column{0.39\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_28.jpg}
+ \par\scriptsize Fig.~9.28
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 32; wording adapted for clarity.}
+ \end{frame}
+ \begin{frame}[t]{P16 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+Read vertices $(t,F_x)=(0,0),(2,10),(4,10),(6,0),(7,-5),(8,-5),(9,0)$ in seconds and newtons. Integrate signed areas, $p_x(t)=\int_0^tF_x\,dt$.
+\[p_x(4)=\tfrac12(2)(10)+(2)(10)=\boxed{30\unit{kg\,m/s}}.\]
+\[p_x(7)=30+\tfrac12(2)(10)-\tfrac12(1)(5)=\boxed{37.5\unit{kg\,m/s}}.\]
+For (a,b), multiply each by $\hat\imath$. For (c), $p_x(9)=37.5-5-2.5=30$, giving $\boxed{\vec v(9)=6.0\hat\imath\unit{m/s}}$.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 32; worked solution.}
+\end{frame}
+\begin{frame}[t]{P17 --- Halliday Problem 33}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.58\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ A $0.300\unit{kg}$ baseball collides with a bat (Fig. 9.29). Before impact its velocity has magnitude $12.0\unit{m/s}$ and angle $\theta_1=35.0^\circ$ as drawn; afterward it moves directly up at $10.0\unit{m/s}$. Contact lasts $2.00\unit{ms}$. Find the (a) magnitude and (b) direction (relative to $+x$) of the bat's impulse on the ball, and (c) magnitude and (d) direction of the bat's average force on the ball.
+ \end{block}
+ \column{0.39\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_29.jpg}
+ \par\scriptsize Fig.~9.29
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 33; wording adapted for clarity.}
+ \end{frame}
+ \begin{frame}[t]{P17 --- Worked solution 1 of 2}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+From the diagram, $\vec u=-12(\cos35^\circ\hat\imath+\sin35^\circ\hat\jmath)$ and $\vec v=10\hat\jmath$ in m/s.
+\[\Delta\vec p=0.300[12\cos35^\circ\hat\imath+(10+12\sin35^\circ)\hat\jmath]=(2.949,5.065)\unit{N\,s}.\]
+Gravity impulse is $-mg\Delta t\hat\jmath=-0.00588\hat\jmath\unit{N\,s}$. Thus $\vec J_{\rm bat}=(2.949,5.071)\unit{N\,s}$, nearly equal to the net impulse.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 33; worked solution.}
+\end{frame}
+\begin{frame}[t]{P17 --- Worked solution 2 of 2}
+\begin{block}{Derivation, results and checks}
+\fontsize{10}{12}\selectfont
+Use the vector norm and angle from $+x$:
+\[J=\sqrt{2.949^2+5.071^2}=\boxed{5.87\unit{N\,s}},\quad \theta=\operatorname{atan2}(5.071,2.949)=\boxed{59.8^\circ}.\]
+\[F_{\rm avg}=J/(0.00200)=\boxed{2.93\times10^3\unit{N}},\quad \theta_F=\boxed{59.8^\circ}.\]
+Neglecting gravity gives the same reported precision. Both impulse components are positive.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 33; worked solution.}
+\end{frame}
+\begin{frame}[t]{P18 --- Halliday Problem 34}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.64\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ A basilisk lizard runs on water (Fig. 9.30) by slapping its foot down, pushing into an air cavity, then withdrawing before water fills it. Its mass is $90.0\unit{g}$, each foot has mass $3.00\unit{g}$, slap speed $1.50\unit{m/s}$ and step time $0.600\unit{s}$. To avoid sinking, upward impulse over a full step must balance gravity. Find (a) upward slap impulse (assume it is directly upward), (b) downward gravitational impulse per step, and (c) whether slap or push supplies most support.
+ \end{block}
+ \column{0.33\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_30.jpg}
+ \par\scriptsize Fig.~9.30
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 34; wording adapted for clarity.}
+ \end{frame}
+ \begin{frame}[t]{P18 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+Slap impulse magnitude is estimated from the foot's stopped downward momentum: $J_s=(0.00300)(1.50)=\boxed{0.00450\unit{N\,s}}$ upward. Gravity acts over the entire step:
+\[J_g=-(0.0900)(9.80)(0.600)=-\boxed{0.529\unit{N\,s}}.\]
+The slap supplies only $J_s/|J_g|=0.00850=0.850\%$. The push must supply almost all the support, about $0.525\unit{N\,s}$ upward in this simplified model.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 34; worked solution.}
+\end{frame}
+\begin{frame}[t]{P19 --- Halliday Problem 35}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.58\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ A $58\unit{g}$ Superball hits a wall normally at $34\unit{m/s}$ and rebounds directly with approximately the same speed. Figure 9.31 shows the approximate contact-force magnitude versus time. Find $F_{\max}$.
+ \end{block}
+ \column{0.39\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_31.jpg}
+ \par\scriptsize Fig.~9.31
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 35; wording adapted for clarity.}
+ \end{frame}
+ \begin{frame}[t]{P19 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+Choose positive along rebound direction. $\Delta p=2mv=2(0.058)(34)=3.944\unit{N\,s}$. The trapezoid has rising and falling ramps of $2\unit{ms}$ and plateau $2\unit{ms}$.
+\[J=F_{\max}(1+2+1)\times10^{-3}=0.004F_{\max}.\]
+Hence $F_{\max}=3.944/0.004=\boxed{9.86\times10^2\unit{N}}$ (about $990\unit{N}$). The average over 6 ms is smaller than the peak.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 35; worked solution.}
+\end{frame}
+\begin{frame}[t]{P20 --- Halliday Problem 38}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.58\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ In Fig. 9.32, viewed from above, a $300\unit{g}$ ball moving at $6.0\unit{m/s}$ strikes a wall at $\theta=30^\circ$ to the wall and rebounds with the same speed and angle. Contact lasts $10\unit{ms}$. Find in unit-vector notation (a) the wall's impulse on the ball and (b) the ball's average force on the wall.
+ \end{block}
+ \column{0.39\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_32.jpg}
+ \par\scriptsize Fig.~9.32
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 38; wording adapted for clarity.}
+ \end{frame}
+ \begin{frame}[t]{P20 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+The tangential $x$ velocity is unchanged. Normal velocity changes from $-v\sin\theta$ to $+v\sin\theta$.
+\[\vec J_{\rm wall\to ball}=2mv\sin\theta\,\hat\jmath=\boxed{1.8\hat\jmath\unit{N\,s}}.\]
+By Newton's third law, $\vec F_{\rm ball\to wall}=-\vec J/\Delta t=\boxed{-180\hat\jmath\unit{N}}$.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 38; worked solution.}
+\end{frame}
+\begin{frame}[t]{P21 --- Halliday Problem 41}
+\begin{block}{Problem statement}
+\fontsize{10.2}{12.3}\selectfont\raggedright
+A two-ended rocket on a frictionless floor starts stationary, central block C ($M=6.00\unit{kg}$) at $x=0$, side blocks L and R each $m=2.00\unit{kg}$ (Fig. 9.33). At $t=0$ L is expelled left at $3.00\unit{m/s}$ relative to the remaining rocket. At $t=0.80\unit{s}$ R is expelled right at $3.00\unit{m/s}$ relative to C's new velocity. At $t=2.80\unit{s}$, find (a) C's velocity and (b) its center position.
+\end{block}
+\begin{figure}\centering
+\includegraphics[width=.84\textwidth,height=.29\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_33.jpg}
+\par\scriptsize Fig.~9.33
+\end{figure}
+\vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 41; wording adapted for clarity.}
+\end{frame}
+\begin{frame}[t]{P21 --- Worked solution 1 of 2}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+First ejection: let $V_1$ be C+R velocity. $0=2(V_1-3)+8V_1$, so $V_1=0.600\unit{m/s}$. Second ejection: prior momentum of C+R is $8(0.600)$, after is $6V_2+2(V_2+3)$. Thus $V_2=-0.150\unit{m/s}$.
+(a) $\boxed{v_C=-0.150\unit{m/s}}$ (leftward).
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 41; worked solution.}
+\end{frame}
+\begin{frame}[t]{P21 --- Worked solution 2 of 2}
+\begin{block}{Derivation, results and checks}
+\fontsize{10}{12}\selectfont
+Position is continuous across the instantaneous ejections. C moves right for $0.80\unit{s}$ then left for $2.00\unit{s}$.
+\[x_C=0+(0.600)(0.80)+(-0.150)(2.00)=\boxed{0.180\unit{m}}.\]
+The complete collection's momentum stays zero: $p_L=-4.8$, $p_R=5.7$, $p_C=-0.9\unit{kg\,m/s}$.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 41; worked solution.}
+\end{frame}
+\begin{frame}[t]{P22 --- Halliday Problem 43}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.58\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ Ancient standing long jumpers used handheld halteres (Fig. 9.34). A modern $78\unit{kg}$ jumper carries two $5.50\unit{kg}$ weights, then throws them horizontally backward at the apex so their horizontal velocity relative to the ground becomes zero. His launch velocity is $(9.5\hat\imath+4.0\hat\jmath)\unit{m/s}$ with or without the weights. He lands at launch level. How much does their use increase his range?
+ \end{block}
+ \column{0.39\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_34.jpg}
+ \par\scriptsize Fig.~9.34
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 43; wording adapted for clarity.}
+ \end{frame}
+ \begin{frame}[t]{P22 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+Ascent time $t_a=4.0/g=0.4082\unit{s}$; the weights have no vertical velocity at release, so descent time remains $t_a$. Horizontal momentum at ejection gives $(78+11)9.5=78v_f$, hence $v_f=10.84\unit{m/s}$.
+\[\Delta R=(v_f-9.5)t_a=\frac{11}{78}(9.5)\frac{4.0}{9.80}=\boxed{0.55\unit{m}}.\]
+Only the second half of flight is affected by the horizontal impulse.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 43; worked solution.}
+\end{frame}
+\begin{frame}[t]{P23 --- Halliday Problem 44}
+\begin{block}{Problem statement}
+\fontsize{10.2}{12.3}\selectfont\raggedright
+A stationary block explodes into pieces L and R (Fig. 9.35). They first slide across a frictionless floor, then enter rough regions and stop. L has mass $2.0\unit{kg}$, $\mu_L=0.40$, stopping distance $d_L=0.15\unit{m}$; R has $\mu_R=0.50$, $d_R=0.25\unit{m}$. Find the original block mass.
+\end{block}
+\begin{figure}\centering
+\includegraphics[width=.84\textwidth,height=.29\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_35.jpg}
+\par\scriptsize Fig.~9.35
+\end{figure}
+\vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 44; wording adapted for clarity.}
+\end{frame}
+\begin{frame}[t]{P23 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+For each piece, $\frac12mv^2=\mu mgd$ in the rough region. Thus $v_L=\sqrt{2\mu_Lgd_L}=1.084\unit{m/s}$ left, $v_R=\sqrt{2\mu_Rgd_R}=1.565\unit{m/s}$ right.
+Momentum conservation during the short explosion: $m_L v_L=m_R v_R$ in magnitudes. So
+\[m_R=2.0\sqrt{\frac{0.40(0.15)}{0.50(0.25)}}=1.386\unit{kg},\quad M=\boxed{3.39\unit{kg}\approx3.4\unit{kg}}.\]
+Friction later changes the pieces' momenta, not the initial explosion balance.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 44; worked solution.}
+\end{frame}
+\begin{frame}[t]{P24 --- Halliday Problem 51}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.58\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ A $3.50\unit{g}$ bullet travels horizontally through initially stationary block 1 ($1.20\unit{kg}$), then embeds in block 2 ($1.80\unit{kg}$) on a frictionless table (Fig. 9.36). Final block speeds are $v_1=0.630\unit{m/s}$ and $v_2=1.40\unit{m/s}$. Neglect material removed from block 1. Find bullet speed (a) leaving and (b) entering block 1.
+ \end{block}
+ \column{0.39\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_36.jpg}
+ \par\scriptsize Fig.~9.36
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 51; wording adapted for clarity.}
+ \end{frame}
+ \begin{frame}[t]{P24 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+Use separate short collision stages. Let $w$ be the bullet speed between blocks and $u$ its original speed. Embedding in block 2 gives $mw=(M_2+m)v_2$.
+\[w=\frac{(1.80350)(1.40)}{0.00350}=\boxed{721\unit{m/s}}.\]
+For traversal of block 1, $mu=mw+M_1v_1$, so
+\[u=w+\frac{1.20(0.630)}{0.00350}=\boxed{937\unit{m/s}}.\]
+No kinetic-energy conservation was assumed in either dissipative impact.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 51; worked solution.}
+\end{frame}
+\begin{frame}[t]{P25 --- Halliday Problem 52}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.58\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ A $10\unit{g}$ bullet travels vertically upward at $1000\unit{m/s}$ through the CM of a stationary $5.0\unit{kg}$ block (Fig. 9.37), emerging upward at $400\unit{m/s}$. To what maximum height above its initial position does the block rise?
+ \end{block}
+ \column{0.39\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_37.jpg}
+ \par\scriptsize Fig.~9.37
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 52; wording adapted for clarity.}
+ \end{frame}
+ \begin{frame}[t]{P25 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+During brief traversal neglect gravity/support impulse in the vertical momentum balance: $mu=mw+MV$. Thus $V=0.010(1000-400)/5.0=1.20\unit{m/s}$. After the bullet exits, gravity reduces the block speed to zero.
+\[\tfrac12 MV^2=MgH\quad\Rightarrow\quad H=\frac{1.20^2}{2(9.80)}=\boxed{0.0735\unit{m}}.\]
+The two balances refer to distinct time intervals.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 52; worked solution.}
+\end{frame}
+\begin{frame}[t]{P26 --- Halliday Problem 56}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.58\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ Car A ($1100\unit{kg}$) is stopped at a light and is rear-ended by car B ($1400\unit{kg}$), Fig. 9.38. Both skid to rest with locked wheels on a road with $\mu_k=0.13$, over $d_A=8.2\unit{m}$ and $d_B=6.1\unit{m}$. Find (a,b) speeds of A and B just after collision, (c) B's pre-collision speed assuming momentum conservation, (d) why that assumption might be invalid.
+ \end{block}
+ \column{0.39\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_38.jpg}
+ \par\scriptsize Fig.~9.38
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 56; wording adapted for clarity.}
+ \end{frame}
+ \begin{frame}[t]{P26 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+Skidding phase: $v_i=\sqrt{2\mu_kgd_i}$. Thus $v_A=\boxed{4.57\unit{m/s}}$, $v_B=\boxed{3.94\unit{m/s}}$. Using positive along motion, the short collision momentum equation is $m_Bu_B=m_Av_A+m_Bv_B$.
+\[u_B=\frac{1100(4.571)+1400(3.942)}{1400}=\boxed{7.53\unit{m/s}}.\]
+(d) Road friction can impart a non-negligible external impulse during the impact itself; then collision momentum of the two cars is not conserved. The skid model also assumes uniform $\mu_k$.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 56; worked solution.}
+\end{frame}
+\begin{frame}[t]{P27 --- Halliday Problem 57}
+\begin{block}{Problem statement}
+\fontsize{10.2}{12.3}\selectfont\raggedright
+A $60\unit{g}$ ball at $v_i=22\unit{m/s}$ enters the barrel of a stationary $240\unit{g}$ spring gun on a frictionless surface (Fig. 9.39). It sticks at maximum compression. Neglect thermal energy increase from ball--barrel friction. Find (a) gun speed then, and (b) fraction of initial ball kinetic energy stored in the spring.
+\end{block}
+\begin{figure}\centering
+\includegraphics[width=.84\textwidth,height=.29\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_39.jpg}
+\par\scriptsize Fig.~9.39
+\end{figure}
+\vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 57; wording adapted for clarity.}
+\end{frame}
+\begin{frame}[t]{P27 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+At maximum compression both share speed $V$; horizontal momentum: $V=mv_i/(m+M)=0.060(22)/0.300=\boxed{4.4\unit{m/s}}$. Initial kinetic energy $K_i=\frac12 mv_i^2$; translation energy at compression $K_f=\frac12(m+M)V^2$.
+\[\frac{U_s}{K_i}=1-\frac{K_f}{K_i}=1-\frac{m}{m+M}=\boxed{0.80}.\]
+The gun and ball retain 20\% of the initial kinetic energy as CM motion, with 80\% stored elastically under the ideal assumption.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 57; worked solution.}
+\end{frame}
+\begin{frame}[t]{P28 --- Halliday Problem 58}
+\begin{block}{Problem statement}
+\fontsize{10.2}{12.3}\selectfont\raggedright
+Block 2 ($1.0\unit{kg}$) is stationary on a frictionless surface, touching a relaxed spring ($k=200\unit{N/m}$) fixed at the other end to a wall (Fig. 9.40). Block 1 ($2.0\unit{kg}$) strikes it at $4.0\unit{m/s}$ and they stick. Find the compression when the blocks momentarily stop.
+\end{block}
+\begin{figure}\centering
+\includegraphics[width=.84\textwidth,height=.29\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_40.jpg}
+\par\scriptsize Fig.~9.40
+\end{figure}
+\vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 58; wording adapted for clarity.}
+\end{frame}
+\begin{frame}[t]{P28 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+During the short collision the initially relaxed spring has negligible impulse; momentum gives $V=2(4)/(2+1)=8/3\unit{m/s}$. After sticking, mechanical energy is conserved during compression:
+\[\tfrac12(3)V^2=\tfrac12kx^2,\qquad x=V\sqrt{3/k}=\boxed{0.327\unit{m}}.\]
+Initial kinetic energy 16 J; immediately after collision $10.67\unit{J}$. Only the latter is available as spring energy, not the pre-impact energy.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 58; worked solution.}
+\end{frame}
+\begin{frame}[t]{P29 --- Halliday Problem 59}
+\begin{block}{Problem statement}
+\fontsize{10.2}{12.3}\selectfont\raggedright
+On a frictionless surface block 1 ($2.0\unit{kg}$) travels right at $10\unit{m/s}$ and block 2 ($5.0\unit{kg}$) at $3.0\unit{m/s}$ (Fig. 9.41). Block 2 carries a spring with $k=1120\unit{N/m}$. Maximum compression occurs when the blocks have the same velocity. Find the maximum compression.
+\end{block}
+\begin{figure}\centering
+\includegraphics[width=.84\textwidth,height=.29\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_41.jpg}
+\par\scriptsize Fig.~9.41
+\end{figure}
+\vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 59; wording adapted for clarity.}
+\end{frame}
+\begin{frame}[t]{P29 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+CM velocity $V=(2\cdot10+5\cdot3)/7=5.0\unit{m/s}$. Initial $K_i=\tfrac12(2)(10^2)+\tfrac12(5)(3^2)=122.5\unit{J}$. At maximum compression $K_{\rm CM}=\tfrac12(7)(5^2)=87.5\unit{J}$.
+\[\tfrac12kx^2=35.0\unit{J},\qquad x=\sqrt{70/1120}=\boxed{0.250\unit{m}}.\]
+Independent identity: $U_s=\tfrac12\mu(u_1-u_2)^2=\frac12(10/7)7^2=35\unit{J}$.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 59; worked solution.}
+\end{frame}
+\begin{frame}[t]{P30 --- Halliday Problem 60}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.58\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ Block A ($1.6\unit{kg}$) collides with block B ($2.4\unit{kg}$) on a frictionless surface (Fig. 9.42). The indicated velocities are rightward with speeds $v_{Ai}=5.5\unit{m/s}$, $v_{Bi}=2.5\unit{m/s}$, $v_{Bf}=4.9\unit{m/s}$. Find (a) A's final speed, (b) its direction, and (c) whether the collision is elastic.
+ \end{block}
+ \column{0.39\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_42.jpg}
+ \par\scriptsize Fig.~9.42
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 60; wording adapted for clarity.}
+ \end{frame}
+ \begin{frame}[t]{P30 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+Right is positive. Momentum: $1.6(5.5)+2.4(2.5)=1.6v_{Af}+2.4(4.9)$. Hence $v_{Af}=\boxed{1.90\unit{m/s}}$ (rightward).
+\[K_i=\tfrac12[1.6(5.5)^2+2.4(2.5)^2]=31.7\unit{J},\]
+\[K_f=\tfrac12[1.6(1.9)^2+2.4(4.9)^2]=31.7\unit{J}.\]
+(c) It is elastic to the supplied precision. Also $v_{Bf}-v_{Af}=3.0=u_A-u_B$.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 60; worked solution.}
+\end{frame}
+\begin{frame}[t]{P31 --- Halliday Problem 64}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.58\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ A $0.500\unit{kg}$ steel ball on a cord of length $70.0\unit{cm}$ is released from the horizontal (Fig. 9.43). At the bottom it strikes a stationary $2.50\unit{kg}$ steel block on a frictionless surface. The collision is elastic. Find the speeds of (a) ball and (b) block immediately after the collision.
+ \end{block}
+ \column{0.39\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_43.jpg}
+ \par\scriptsize Fig.~9.43
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 64; wording adapted for clarity.}
+ \end{frame}
+ \begin{frame}[t]{P31 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+Pendulum descent: $u=\sqrt{2gL}=3.704\unit{m/s}$. For a head-on elastic collision with initially stationary target, conserve horizontal momentum and kinetic energy. With $m=0.500$ and $M=2.50$,
+\[v_b=\frac{m-M}{m+M}u=-2.47\unit{m/s},\qquad v_B=\frac{2m}{m+M}u=1.23\unit{m/s}.\]
+(a) $\boxed{2.47\unit{m/s}}$ (ball rebounds); (b) $\boxed{1.23\unit{m/s}}$. The cord is vertical at impact, so horizontal external impulse is negligible.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 64; worked solution.}
+\end{frame}
+\begin{frame}[t]{P32 --- Halliday Problem 67}
+\begin{block}{Problem statement}
+\fontsize{10.2}{12.3}\selectfont\raggedright
+Particle 1 ($m_1=0.30\unit{kg}$) moves right at $2.0\unit{m/s}$ on a frictionless floor and collides elastically with stationary particle 2 ($m_2=0.40\unit{kg}$) at $x=0$ (Fig. 9.44). Particle 2 reaches a wall at $x_w=70\unit{cm}$ and rebounds without loss of speed. Where does it next collide with particle 1?
+\end{block}
+\begin{figure}\centering
+\includegraphics[width=.84\textwidth,height=.29\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_44.jpg}
+\par\scriptsize Fig.~9.44
+\end{figure}
+\vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 67; wording adapted for clarity.}
+\end{frame}
+\begin{frame}[t]{P32 --- Worked solution 1 of 2}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+First collision gives $v_1=(m_1-m_2)u/(m_1+m_2)=-2/7\unit{m/s}$, $v_2=2m_1u/(m_1+m_2)=12/7\unit{m/s}$. Particle 2 hits the wall at $t_w=0.70/(12/7)=0.4083\unit{s}$. After reflection its speed is unchanged, direction negative.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 67; worked solution.}
+\end{frame}
+\begin{frame}[t]{P32 --- Worked solution 2 of 2}
+\begin{block}{Derivation, results and checks}
+\fontsize{10}{12}\selectfont
+With $t$ measured since first collision, $x_1=-(2/7)t$, $x_2=2x_w-(12/7)t$ after the wall reflection. Equate:
+\[-\frac27t=1.40-\frac{12}{7}t\quad\Rightarrow\quad t=0.980\unit{s}>t_w.\]
+\[x=-(2/7)(0.980)=\boxed{-0.280\unit{m}}.\]
+The positive elapsed time after rebound confirms the physical event ordering.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 67; worked solution.}
+\end{frame}
+\begin{frame}[t]{P33 --- Halliday Problem 68}
+\begin{block}{Problem statement}
+\fontsize{10.2}{12.3}\selectfont\raggedright
+Block 1 of mass $m_1$ slides from rest down a frictionless ramp from $h=2.50\unit{m}$ and hits stationary block 2, $m_2=2.00m_1$ (Fig. 9.45). Block 2 enters a rough region with $\mu_k=0.500$ and stops after distance $d$ within it. Find $d$ for (a) an elastic and (b) a completely inelastic collision.
+\end{block}
+\begin{figure}\centering
+\includegraphics[width=.84\textwidth,height=.29\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_45.jpg}
+\par\scriptsize Fig.~9.45
+\end{figure}
+\vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 68; wording adapted for clarity.}
+\end{frame}
+\begin{frame}[t]{P33 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+At the bottom $u=\sqrt{2gh}=7.00\unit{m/s}$. Elastic case: $v_2=2m_1u/(m_1+m_2)=2u/3$. Work by friction gives $d=v_2^2/(2\mu_kg)$.
+\[d_{\rm elastic}=\frac{4h}{9\mu_k}=\boxed{2.22\unit{m}}.\]
+Sticking case: $V=m_1u/(m_1+m_2)=u/3$. If both blocks slide on the rough region, the deceleration is $\mu_kg$; therefore $d_{\rm inelastic}=h/(9\mu_k)=\boxed{0.556\unit{m}}$. The idealized model neglects entry transients.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 68; worked solution.}
+\end{frame}
+\begin{frame}[t]{P34 --- Halliday Problem 69}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.58\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ A small ball of mass $m$ is just above a larger ball of mass $M=0.63\unit{kg}$ (Fig. 9.46), and both fall simultaneously from $h=1.8\unit{m}$. Ball radii are negligible relative to $h$. The larger ball rebounds elastically from the floor and then collides elastically with the small ball. (a) Find $m$ for which the larger ball stops. (b) How high does the small ball rise?
+ \end{block}
+ \column{0.39\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_46.jpg}
+ \par\scriptsize Fig.~9.46
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 69; wording adapted for clarity.}
+ \end{frame}
+ \begin{frame}[t]{P34 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+Just before ball--ball impact: $u_M=+u$, $u_m=-u$, $u=\sqrt{2gh}$. Elastic formula for large ball:
+\[v_M=\frac{M-m}{M+m}u+\frac{2m}{M+m}(-u)=\frac{M-3m}{M+m}u.\]
+Setting $v_M=0$ gives $m=M/3=\boxed{0.21\unit{kg}}$. Momentum then gives $mv_m=(M-m)u=2mu$.
+(b) $v_m=2u$, so $H=(2u)^2/(2g)=4h=\boxed{7.2\unit{m}}$ above the floor, neglecting the balls' sizes and separation.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 69; worked solution.}
+\end{frame}
+\begin{frame}[t]{P35 --- Halliday Problem 70}
+\begin{block}{Problem statement}
+\fontsize{10.2}{12.3}\selectfont\raggedright
+Puck 1 ($m_1=0.20\unit{kg}$) slides across a frictionless bench and collides elastically in one dimension with stationary puck 2 (Fig. 9.47). Puck 2 leaves the bench and lands distance $d$ from the base; puck 1 rebounds off the opposite edge and lands distance $2d$ from the base. Find $m_2$.
+\end{block}
+\begin{figure}\centering
+\includegraphics[width=.84\textwidth,height=.29\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_47.jpg}
+\par\scriptsize Fig.~9.47
+\end{figure}
+\vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 70; wording adapted for clarity.}
+\end{frame}
+\begin{frame}[t]{P35 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+Both pucks fall the same height, hence have the same time of flight. With positive toward puck 2's exit, $v_1=-2v_2$. Elastic target-at-rest formulas give $v_1/v_2=(m_1-m_2)/(2m_1)=-2$.
+\[m_1-m_2=-4m_1\quad\Rightarrow\quad m_2=5m_1=\boxed{1.0\unit{kg}}.\]
+Check: $m_2>m_1$ as required for rebound.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 70; worked solution.}
+\end{frame}
+\begin{frame}[t]{P36 --- Halliday Problem 71}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.58\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ In the arrangement of Fig. 9.8.1, an alpha particle ($m_1=4.00\unit{u}$) strikes an oxygen nucleus ($m_2=16.0\unit{u}$) initially at rest. The alpha scatters at $\theta_1=64.0^\circ$ and oxygen recoils at $1.20\times10^5\unit{m/s}$ at $\theta_2=51.0^\circ$. Find (a) final and (b) initial alpha speeds.
+ \end{block}
+ \column{0.39\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_8_1.jpg}
+ \par\scriptsize Fig.~9.8.1
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 71; wording adapted for clarity.}
+ \end{frame}
+ \begin{frame}[t]{P36 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+With the diagram's alpha below $x$ and oxygen above, conserve both components:
+\[m_1v_{1f}\sin64^\circ=m_2v_{2f}\sin51^\circ,\qquad m_1v_{1i}=m_1v_{1f}\cos64^\circ+m_2v_{2f}\cos51^\circ.\]
+\[v_{1f}=4(1.20\times10^5)\frac{\sin51^\circ}{\sin64^\circ}=\boxed{4.15\times10^5\unit{m/s}}.\]
+\[v_{1i}=v_{1f}\cos64^\circ+4(1.20\times10^5)\cos51^\circ=\boxed{4.84\times10^5\unit{m/s}}.\]
+Momentum determines the two unknown speeds; do not impose an extra energy constraint unless specified.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 71; worked solution.}
+\end{frame}
+\begin{frame}[t]{P37 --- Halliday Problem 77}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.58\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ Two long barges move in still water in the same direction at $10\unit{km/h}$ and $20\unit{km/h}$ (Fig. 9.48). While passing, coal is shoveled perfectly sideways from slower to faster at $1000\unit{kg/min}$. Water resistance is independent of barge mass. What additional engine force is required on (a) the faster and (b) the slower barge to keep both speeds constant?
+ \end{block}
+ \column{0.39\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_48.jpg}
+ \par\scriptsize Fig.~9.48
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 77; wording adapted for clarity.}
+ \end{frame}
+ \begin{frame}[t]{P37 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+Mass-flow rate $q=1000/60=16.667\unit{kg/s}$. Coal arrives with longitudinal speed of the slower barge, and is accelerated to the faster barge's speed. For constant faster speed, engine supplies momentum flux
+\[F_{\rm add}=q(v_f-v_s)=16.667(10/3.6)=\boxed{46.3\unit{N}}.\]
+(b) Coal leaves the slower barge with its original longitudinal speed, so no additional longitudinal impulse is needed: $\boxed{0\unit{N}}$. The stipulated unchanged drag matters.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 77; worked solution.}
+\end{frame}
+\begin{frame}[t]{P38 --- Halliday Problem 82}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.58\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ In Fig. 9.49a, floor K supports the weight $W$ of the higher floors, with a design safety factor $s$ (load capacity $sW$). If columns above K fail, upper floors fall together onto K as in panel (b), potentially triggering progressive collapse. Floors have equal mass and separation $d=4.0\unit{m}$; collision lasts $1.5\unit{ms}$. Under this simplified model, what value must $s$ exceed to prevent collapse?
+ \end{block}
+ \column{0.39\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_49.jpg}
+ \par\scriptsize Fig.~9.49
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 82; wording adapted for clarity.}
+ \end{frame}
+ \begin{frame}[t]{P38 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+Treat all falling floors as a mass $M=W/g$. Free-fall speed before contact is $v=\sqrt{2gd}$. To stop them, upward net impulse must be $Mv$; contact force also balances gravity during the stopping interval.
+\[F_{\rm avg}=Mg+Mv/\Delta t,\qquad \frac{F_{\rm avg}}{W}=1+\frac{\sqrt{2gd}}{g\Delta t}.\]
+Substitution gives a simplified average-load factor of about $6.0\times10^2$. Actual structural safety cannot be established from this ideal impulse estimate: peak load, load paths, deformation and dynamic response require professional structural analysis.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 82; worked solution.}
+\end{frame}
+\begin{frame}[t]{P39 --- Halliday Problem 83}
+\begin{block}{Problem statement}
+\fontsize{10.2}{12.3}\selectfont\raggedright
+Blocks L ($1.00\unit{kg}$) and R ($0.500\unit{kg}$) are held with a compressed negligible-mass spring between them on a frictionless floor (Fig. 9.50). On release they slide apart; spring falls away. (a) If L's release speed relative to floor is $1.20\unit{m/s}$, how far does R travel in $0.800\unit{s}$? (b) If L's speed relative to R is instead $1.20\unit{m/s}$, how far does R travel in that time?
+\end{block}
+\begin{figure}\centering
+\includegraphics[width=.84\textwidth,height=.29\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_50.jpg}
+\par\scriptsize Fig.~9.50
+\end{figure}
+\vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 83; wording adapted for clarity.}
+\end{frame}
+\begin{frame}[t]{P39 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+Use $+x$ right. Momentum conservation from rest gives $1.00v_L+0.500v_R=0$, hence $v_R=-2v_L$. (a) $v_L=-1.20$, $v_R=2.40\unit{m/s}$, so $d_R=2.40(0.800)=\boxed{1.92\unit{m}}$.
+(b) Relative speed is $v_R-v_L=1.20$. Then $v_L=-0.400$, $v_R=0.800\unit{m/s}$ and $d_R=\boxed{0.640\unit{m}}$. Distinguish the relative speed from the ground-frame speed.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 83; worked solution.}
+\end{frame}
+\begin{frame}[t]{P40 --- Halliday Problem 84}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.58\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ Two equal-mass particles each move at $4.00\unit{m/s}$ on a frictionless surface, colliding at the intersection shown in Fig. 9.51. The $x$ axis bisects their incoming directions; $\theta=40.0^\circ$. The right half-plane is divided by four dashed lines into regions A--D. Where do they travel if the collision is (a) completely inelastic, (b) elastic, (c) inelastic? Find final speeds for (d) complete inelasticity and (e) elasticity.
+ \end{block}
+ \column{0.39\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_51.jpg}
+ \par\scriptsize Fig.~9.51
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 84; wording adapted for clarity.}
+ \end{frame}
+ \begin{frame}[t]{P40 --- Worked solution 1 of 2}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+Initial total momentum is $2mv\cos\theta\,\hat\imath$. For the textbook's symmetric outgoing geometry, equal final speeds $w$ at angles $\pm\phi$ obey $w\cos\phi=v\cos\theta$.
+(a,d) Sticking gives $\phi=0$, $w=v\cos40^\circ=\boxed{3.06\unit{m/s}}$ along $+x$. (b,e) Elasticity gives $w=v=\boxed{4.00\unit{m/s}}$, $\phi=40^\circ$: lines 2 and 3.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 84; worked solution.}
+\end{frame}
+\begin{frame}[t]{P40 --- Worked solution 2 of 2}
+\begin{block}{Derivation, results and checks}
+\fontsize{10}{12}\selectfont
+For a partially inelastic symmetric collision $v\cos\theta<w<v$, so $0<\phi<\theta$; (c) regions B and C. These directions follow from reflection symmetry (or an appropriate symmetric contact model). Momentum and kinetic energy alone do not generally fix two independent outgoing speeds/angles; without the symmetry restriction, the elastic/inelastic trajectories need not be uniquely determined by the givens.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 84; worked solution.}
+\end{frame}
+\begin{frame}[t]{P41 --- Halliday Problem 85}
+\begin{block}{Problem statement}
+\fontsize{10.2}{12.3}\selectfont\raggedright
+Speed deamplifier (Fig. 9.52): block 1 of mass $m_1$ moves at $4.00\unit{m/s}$ along a frictionless floor and hits stationary block 2 elastically in one dimension; $m_2=2.00m_1$. Block 2 then hits stationary block 3 elastically; $m_3=2.00m_2$. Find (a) block 3 speed, and compare its (b) speed, (c) kinetic energy and (d) momentum with block 1's initial values.
+\end{block}
+\begin{figure}\centering
+\includegraphics[width=.84\textwidth,height=.29\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_52.jpg}
+\par\scriptsize Fig.~9.52
+\end{figure}
+\vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 85; wording adapted for clarity.}
+\end{frame}
+\begin{frame}[t]{P41 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+At each target-at-rest elastic impact with mass ratio $r=2$, target speed is $2u/(1+r)=2u/3$. Thus $v_3=4(2/3)^2=\boxed{1.78\unit{m/s}}$ (smaller). With $m_3=4m_1$,
+\[\frac{K_3}{K_{1i}}=4(4/9)^2=64/81=0.790<1,\qquad \frac{p_3}{p_{1i}}=4(4/9)=16/9=1.78>1.\]
+So (c) energy is smaller, (d) momentum is larger; the earlier blocks rebound and carry negative momentum.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 85; worked solution.}
+\end{frame}
+\begin{frame}[t]{P42 --- Halliday Problem 86}
+\begin{block}{Problem statement}
+\fontsize{10.2}{12.3}\selectfont\raggedright
+Speed amplifier (Fig. 9.53): block 1 of mass $m_1$ travels at $4.00\unit{m/s}$ on a frictionless floor, colliding elastically with stationary block 2, $m_2=0.500m_1$. Block 2 then collides elastically with stationary block 3, $m_3=0.500m_2$. Find (a) block 3 speed; compare its (b) speed, (c) kinetic energy and (d) momentum with block 1's initial values.
+\end{block}
+\begin{figure}\centering
+\includegraphics[width=.84\textwidth,height=.29\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_53.jpg}
+\par\scriptsize Fig.~9.53
+\end{figure}
+\vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 86; wording adapted for clarity.}
+\end{frame}
+\begin{frame}[t]{P42 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+Each collision transfers speed factor $2/(1+0.5)=4/3$ to the target. Then $v_3=4(4/3)^2=\boxed{7.11\unit{m/s}}$, larger than initial. With $m_3=m_1/4$,
+\[\frac{K_3}{K_{1i}}=\tfrac14(16/9)^2=64/81=0.790<1,\quad \frac{p_3}{p_{1i}}=\tfrac14(16/9)=4/9=0.444<1.\]
+Kinetic energy and momentum of block 3 are both smaller, despite its greater speed.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 86; worked solution.}
+\end{frame}
+\begin{frame}[t]{P43 --- Halliday Problem 95}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.58\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ In Fig. 9.8.1, billiard ball 1 moving at $2.2\unit{m/s}$ has a glancing collision with identical ball 2 initially at rest. Afterward ball 2 travels at $1.1\unit{m/s}$ and $\theta_2=60^\circ$. Find (a) speed and (b) direction of ball 1 after the collision. (c) Do the data suggest elasticity or inelasticity?
+ \end{block}
+ \column{0.39\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_8_1.jpg}
+ \par\scriptsize Fig.~9.8.1
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 95; wording adapted for clarity.}
+ \end{frame}
+ \begin{frame}[t]{P43 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+Equal masses cancel from the vector balance: $\vec v_{1f}=2.2\hat\imath-1.1(\cos60^\circ\hat\imath+\sin60^\circ\hat\jmath)$.
+\[\vec v_{1f}=(1.65,-0.953)\unit{m/s},\quad |\vec v_{1f}|=\boxed{1.91\unit{m/s}},\quad \theta_1=\boxed{-30^\circ}.\]
+Energy check per factor $m/2$: $2.2^2=4.84$ and $1.65^2+0.953^2+1.1^2\simeq4.84$. The data are consistent with an elastic collision; the outgoing velocity vectors are perpendicular.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 95; worked solution.}
+\end{frame}
+\begin{frame}[t]{P44 --- Halliday Problem 97}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.58\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ Three identical balls are shown in the overhead Fig. 9.54. Balls 2 and 3 touch and are aligned perpendicular to ball 1's path. Ball 1 moves at $v_0=10\unit{m/s}$ along the shown line toward the pair's contact point. Find (a,b) speed and direction of ball 2, (c,d) speed and direction of ball 3, and (e,f) speed and direction of ball 1 after collision. Hint: with friction absent, contact impulses lie along lines joining ball centers.
+ \end{block}
+ \column{0.39\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_54.jpg}
+ \par\scriptsize Fig.~9.54
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 97; wording adapted for clarity.}
+ \end{frame}
+ \begin{frame}[t]{P44 --- Worked solution 1 of 2}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+At simultaneous contact the three centers form an equilateral triangle. Symmetry gives balls 2 and 3 speeds $w$ at $\pm30^\circ$ from $+x$. Let ball 1 have signed final speed $v$. Horizontal momentum yields $v+2w\cos30^\circ=v_0$, vertical components cancel. For the ideal elastic, simultaneous symmetric impact,
+\[v^2+2w^2=v_0^2.\]
+Insert $v=v_0-\sqrt3 w$: $5w^2-2\sqrt3v_0w=0$. Reject the no-interaction branch $w=0$.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 97; worked solution.}
+\end{frame}
+\begin{frame}[t]{P44 --- Worked solution 2 of 2}
+\begin{block}{Derivation, results and checks}
+\fontsize{10}{12}\selectfont
+The nonzero solution is $w=(2\sqrt3/5)v_0=\boxed{6.93\unit{m/s}}$ for each of balls 2 and 3. Directions: ball 2 at $\boxed{+30^\circ}$, ball 3 at $\boxed{-30^\circ}$. Ball 1: $v=v_0-\sqrt3w=-v_0/5=-2.00\unit{m/s}$, speed $\boxed{2.00\unit{m/s}}$ toward $-x$.
+The statement's contact-point numbering is ambiguous; the shown geometry is used. Elasticity is an additional idealization; absent an impact law, momentum and normal impulses alone are insufficient for unique speeds.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 97; worked solution.}
+\end{frame}
+\begin{frame}[t]{P45 --- Halliday Problem 100}
+\begin{block}{Problem statement}
+\fontsize{10.2}{12.3}\selectfont\raggedright
+A rocket of mass $M$ moves along $+x$ at $v_i=40\unit{m/s}$ (Fig. 9.55). A small explosion separates a rear section of mass $m_1$ from the front section; relative speed is $20\unit{m/s}$. Approximately what are the (a) minimum and (b) maximum possible front-section speeds, and at which limiting values of $m_1$ do they occur?
+\end{block}
+\begin{figure}\centering
+\includegraphics[width=.84\textwidth,height=.29\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_55.jpg}
+\par\scriptsize Fig.~9.55
+\end{figure}
+\vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 100; wording adapted for clarity.}
+\end{frame}
+\begin{frame}[t]{P45 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+Let front speed be $v_f$, rear speed $v_f-20$. Conservation of momentum gives $Mv_i=m_1(v_f-20)+(M-m_1)v_f$, hence $v_f=40+20m_1/M$ in m/s. Since both section masses are positive, $0<m_1<M$.
+(a) Minimum limiting speed $\boxed{40\unit{m/s}}$ as $m_1\to0$. (b) Maximum limiting speed $\boxed{60\unit{m/s}}$ as $m_1\to M$. The limits are approached, not attained by two positive masses.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 100; worked solution.}
+\end{frame}
+\begin{frame}[t]{P46 --- Halliday Problem 104}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.58\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ A ball of mass $m$ and radius $R$ lies inside a spherical shell of the same mass and inner radius $2R$ (Fig. 9.56). The system is initially at rest on a floor. Released, the ball rolls back and forth and eventually rests at the bottom. Find the shell's horizontal displacement $d$.
+ \end{block}
+ \column{0.39\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_56.jpg}
+ \par\scriptsize Fig.~9.56
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 104; wording adapted for clarity.}
+ \end{frame}
+ \begin{frame}[t]{P46 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+For negligible horizontal external impulse (freely translating shell), horizontal CM remains fixed. Take initial shell center at $x=0$; ball center at $x=-R$ because the internal radius is $2R$ and ball radius is $R$. Initially $x_{\rm CM}=-R/2$. Finally ball center is vertically below shell center, so both share its horizontal coordinate $d$.
+\[d=x_{\rm CM}=\boxed{-R/2}.\]
+The shell shifts left by $R/2$. If the floor supplies a non-negligible horizontal external impulse (e.g. constrained rolling of shell), the simple CM result would not follow; the intended model neglects this.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 104; worked solution.}
+\end{frame}
+\begin{frame}[t]{P47 --- Halliday Problem 105}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.58\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ A stationary target glider ($m_2=350\unit{g}$) is $d=53\unit{cm}$ from the left track end. Projectile glider ($m_1=590\unit{g}$) approaches with $v_{1i}=-75\unit{cm/s}$, Fig. 9.57a. They collide elastically; target rebounds elastically from the short spring at the left end, then catches and collides again with the projectile (panel b). (a) Where from the left end does the second collision occur? (b) What if the initial projectile speed is halved?
+ \end{block}
+ \column{0.39\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_57.jpg}
+ \par\scriptsize Fig.~9.57
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 105; wording adapted for clarity.}
+ \end{frame}
+ \begin{frame}[t]{P47 --- Worked solution 1 of 2}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+Set origin at left end; first collision at $x=d$ and $t=0$. Elastic formulas: $v_1=(590-350)(-75)/940=-19.15\unit{cm/s}$, $v_2=2(590)(-75)/940=-94.15\unit{cm/s}$. Target reaches end at $t_w=d/94.15=0.563\unit{s}$, then moves right with $+94.15$.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 105; worked solution.}
+\end{frame}
+\begin{frame}[t]{P47 --- Worked solution 2 of 2}
+\begin{block}{Derivation, results and checks}
+\fontsize{10}{12}\selectfont
+For $t>t_w$, $x_1=d-19.15t$, $x_2=94.15t-d$. Equality gives $t=2d/(94.15+19.15)=0.936\unit{s}>t_w$. Thus $x=53-19.15(0.936)=\boxed{35.1\unit{cm}}$.
+(b) Halving speeds doubles the event times and leaves their locations unchanged: $\boxed{35.1\unit{cm}}$. Neglect time spent compressing the short spring as intended.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 105; worked solution.}
+\end{frame}
+\begin{frame}[t]{P48 --- Halliday Problem 106}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.58\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ Horizontal bubble layers occur in solidified lava and in creamy stouts (Fig. 9.58). Trapped bubbles rise at $v_t$ and free bubbles between layers at $v_f$. Bubbles leave the top of one layer and join the bottom of the next. Assume top height loss and bottom height gain each occur at rate $v_f$. If $v_f=2.0v_t=1.0\unit{cm/s}$, find (a) CM speed of a layer and (b) its direction.
+ \end{block}
+ \column{0.39\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_58.jpg}
+ \par\scriptsize Fig.~9.58
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 106; wording adapted for clarity.}
+ \end{frame}
+ \begin{frame}[t]{P48 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+A material element of the layer moves upward at $v_t=0.50\unit{cm/s}$. But loss at the top and addition at the bottom shift the layer boundaries downward at $v_f$ relative to its material. Thus both boundaries, and the layer midpoint for a uniform layer, move with
+\[v_{\rm layer}=v_t-v_f=0.50-1.00=-0.50\unit{cm/s}.\]
+(a) Speed $\boxed{0.50\unit{cm/s}}$, (b) downward. The layer is an open pattern, not a fixed collection of bubbles.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 106; worked solution.}
+\end{frame}
+\begin{frame}[t]{P49 --- Halliday Problem 108}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.58\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ At a go-kart track (Fig. 9.59), kart A rear-ends stationary kart B at $19.3\unit{km/h}$ along $+x$. Each kart and driver has mass $314\unit{kg}$. Measured coefficient of restitution $e=(v_{2f}-v_{1f})/(v_{1i}-v_{2i})=0.230$ and collision duration $\Delta t=48.0\unit{ms}$. Find (a) each driver's acceleration magnitude in $g$ units, (b) whether it meets a standard prohibiting magnitudes above $10g$, and (c) change in total kinetic energy.
+ \end{block}
+ \column{0.39\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_59.jpg}
+ \par\scriptsize Fig.~9.59
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 108; wording adapted for clarity.}
+ \end{frame}
+ \begin{frame}[t]{P49 --- Worked solution 1 of 2}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+Convert $u=19.3/3.6=5.3611\unit{m/s}$. Equal masses: $v_A+v_B=u$, $v_B-v_A=eu$. Therefore $v_A=(1-e)u/2=2.064\unit{m/s}$, $v_B=(1+e)u/2=3.297\unit{m/s}$.
+Each changes speed by magnitude $3.297\unit{m/s}$. Average acceleration $a=3.297/0.0480=68.7\unit{m/s^2}=\boxed{7.01g}$.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 108; worked solution.}
+\end{frame}
+\begin{frame}[t]{P49 --- Worked solution 2 of 2}
+\begin{block}{Derivation, results and checks}
+\fontsize{10}{12}\selectfont
+The average acceleration is below $10g$; (b) the simplified average-based test passes, but peak acceleration cannot be inferred. For (c), reduced mass $\mu=157\unit{kg}$:
+\[\Delta K=-\tfrac12\mu(1-e^2)u^2=\boxed{-2.14\times10^3\unit{J}}.\]
+Momentum conservation does not imply kinetic-energy conservation.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 108; worked solution.}
+\end{frame}
+\begin{frame}[t]{P50 --- Halliday Problem 110}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.58\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ A paintball strikes a person's arm normally (Fig. 9.60), diameter $17.3\unit{mm}$, mass $2.0\unit{g}$, incoming speed $90\unit{m/s}$, final speed zero; duration $0.050\unit{ms}$. Find (a) impulse $J$, (b) average force, (c) kinetic energy lost and (d) loss per unit collision area.
+ \end{block}
+ \column{0.39\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_60.jpg}
+ \par\scriptsize Fig.~9.60
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 110; wording adapted for clarity.}
+ \end{frame}
+ \begin{frame}[t]{P50 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+Take positive toward arm. Ball momentum change $-mv=-0.180\unit{N\,s}$; impulse on arm is $+0.180\unit{N\,s}$ (same magnitude). Average force magnitude $0.180/(5.0\times10^{-5})=\boxed{3.6\times10^3\unit{N}}$.
+(c) $K_{\rm loss}=\tfrac12(0.0020)(90)^2=\boxed{8.1\unit{J}}$.
+(d) Approximate projected collision area $A=\pi(0.0173/2)^2=2.35\times10^{-4}\unit{m^2}$, so $K_{\rm loss}/A=\boxed{3.4\times10^4\unit{J/m^2}}$. This is an idealized impact model, not an injury threshold.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 110; worked solution.}
+\end{frame}
+\begin{frame}[t]{P51 --- Halliday Problem 111}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.58\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ Silbury Hill, near Stonehenge, is an incomplete right circular cone (Fig. 9.61), base radius $r_1=88\unit{m}$, top radius $r_2=16\unit{m}$, height $h=40\unit{m}$. The text also gives complete-cone height $H=50.8\unit{m}$. Find (a) CM height and (b) work required to lift its material from base level for density $\rho=1.5\times10^3\unit{kg/m^3}$.
+ \end{block}
+ \column{0.39\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_61.jpg}
+ \par\scriptsize Fig.~9.61
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 111; wording adapted for clarity.}
+ \end{frame}
+ \begin{frame}[t]{P51 --- Worked solution 1 of 2}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+Take $y$ upward from base. Use the actual frustum dimensions: $r(y)=r_1+(r_2-r_1)y/h$. Then $dm=\rho\pi r(y)^2dy$.
+\[V=\frac{\pi h}{3}(r_1^2+r_1r_2+r_2^2),\quad \bar y=\frac{\int_0^h y r(y)^2dy}{\int_0^h r(y)^2dy}=\frac{h(r_1^2+2r_1r_2+3r_2^2)}{4(r_1^2+r_1r_2+r_2^2)}.\]
+Substitute: $\bar y=\boxed{12.04\unit{m}}$; $V\simeq3.94\times10^5\unit{m^3}$.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 111; worked solution.}
+\end{frame}
+\begin{frame}[t]{P51 --- Worked solution 2 of 2}
+\begin{block}{Derivation, results and checks}
+\fontsize{10}{12}\selectfont
+Minimum gravitational work is $W=\rho Vg\bar y\simeq\boxed{6.97\times10^{10}\unit{J}}$. Source consistency note: the three frustum dimensions imply complete height $H'=hr_1/(r_1-r_2)=48.9\unit{m}$, not 50.8 m. Using $H=50.8$ with $r_1,h$ instead implies a different $r_2=18.7\unit{m}$. The displayed result uses the directly specified frustum radii and height; do not silently combine inconsistent cone dimensions.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 111; worked solution.}
+\end{frame}
+\begin{frame}[t]{P52 --- Halliday Problem 112}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.64\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ A $0.70\unit{kg}$ fist strikes a supported object (Fig. 9.62): a $0.14\unit{kg}$ board ($k=4.1\times10^4\unit{N/m}$, breaking deflection $16\unit{mm}$) or a $3.2\unit{kg}$ concrete slab ($k=2.6\times10^6\unit{N/m}$, $d=1.1\unit{mm}$). Model bending as spring compression. Find stored energy just before break for (a) board, (b) slab and initial fist speed at contact needed for (c) board, (d) slab. Collision at bending onset is totally inelastic, mechanical energy is conserved during bending, and fist/object stop immediately before breaking.
+ \end{block}
+ \column{0.33\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_62.jpg}
+ \par\scriptsize Fig.~9.62
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 112; wording adapted for clarity.}
+ \end{frame}
+ \begin{frame}[t]{P52 --- Worked solution 1 of 2}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+Spring energy is $U=kd^2/2$. Board: $U_b=\frac12(4.1\times10^4)(0.016)^2=\boxed{5.25\unit{J}}$. Slab: $U_s=\frac12(2.6\times10^6)(0.0011)^2=\boxed{1.57\unit{J}}$. With fist mass $m_1$ and object mass $m_2$, during short embedding $m_1v=(m_1+m_2)V$ under the intended impulse model.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 112; worked solution.}
+\end{frame}
+\begin{frame}[t]{P52 --- Worked solution 2 of 2}
+\begin{block}{Derivation, results and checks}
+\fontsize{10}{12}\selectfont
+During bending, neglect gravity across the small deflection for the standard approximation: $\tfrac12(m_1+m_2)V^2=U$. Thus $v=\sqrt{2U(m_1+m_2)}/m_1$. Board $\boxed{4.24\unit{m/s}}$; slab $\boxed{5.00\unit{m/s}}$. Including gravity replaces $U$ by $U-(m_1+m_2)gd$, giving about 4.19 and 4.94 m/s. This lumped model neglects detailed support impulses and material dynamics.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 112; worked solution.}
+\end{frame}
+\begin{frame}[t]{P53 --- Halliday Problem 114}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.58\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ Figure 9.63 models the weight supported by each foot of a standing person of weight $mg$. Each foot supports $mg/2$; the forefoot at $x_f=0$ bears fraction $f$, heel at $x_h=25\unit{cm}$ fraction $h$. The person and foot are in equilibrium. During pregnancy the CM moves $41\unit{mm}$ toward the heels, then returns afterward. What percentage of body weight shifts toward the heels?
+ \end{block}
+ \column{0.39\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_63.jpg}
+ \par\scriptsize Fig.~9.63
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 114; wording adapted for clarity.}
+ \end{frame}
+ \begin{frame}[t]{P53 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+Force balance $f+h=1$. Take moments about the forefoot: $h(mg/2)x_h=(mg/2)x_{\rm CM}$; hence $h=x_{\rm CM}/x_h$. Shift in heel fraction:
+\[\Delta h=\Delta x_{\rm CM}/x_h=0.041/0.25=0.164.\]
+Thus $\boxed{16.4\%}$ of total body weight shifts from forefeet to heels (both feet together). This is a percentage-point change, not the relative percentage of initial heel load.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 114; worked solution.}
+\end{frame}
+\begin{frame}[t]{P54 --- Halliday Problem 115}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.58\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ Figure 9.64 shows a race car colliding with a wall, overhead. Before impact speed is $70\unit{m/s}$ at $30^\circ$ to the wall, afterward $50\unit{m/s}$ at $10^\circ$ to the wall. Driver mass $80\unit{kg}$; collision duration $14\unit{ms}$. Treat driver as a particle. Find (a) impulse in unit-vector and magnitude-angle notation, (b) average force magnitude and (c) acceleration magnitude in $g$ units.
+ \end{block}
+ \column{0.39\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_64.jpg}
+ \par\scriptsize Fig.~9.64
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 115; wording adapted for clarity.}
+ \end{frame}
+
+
+ \begin{frame}[t]{P54 --- Worked solution 1 of 2}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+Use the diagram's $+x$ right along wall, $+y$ up. Incoming $(70\cos30^\circ,70\sin30^\circ)$; outgoing $(50\cos10^\circ,-50\sin10^\circ)$ in m/s.
+\[\vec J=80(50\cos10^\circ-70\cos30^\circ,\;-50\sin10^\circ-70\sin30^\circ)\]
+\[=\boxed{(-910\hat\imath-3495\hat\jmath)\unit{N\,s}}.\]
+Magnitude $J=3.61\times10^3\unit{N\,s}$ and angle $\operatorname{atan2}(-3495,-910)=-104.6^\circ$ (or $255.4^\circ$ counterclockwise).
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 115; worked solution.}
+\end{frame}
+\begin{frame}[t]{P54 --- Worked solution 2 of 2}
+\begin{block}{Derivation, results and checks}
+\fontsize{10}{12}\selectfont
+Average force $F_{\rm avg}=J/\Delta t=\boxed{2.58\times10^5\unit{N}}$. Average acceleration magnitude $a=F_{\rm avg}/m=3225\unit{m/s^2}$, hence $\boxed{329g}$. These are average values for the stipulated duration, not peak forces or accelerations.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 115; worked solution.}
+\end{frame}
+
+
+\begin{frame}[t]{P55 --- Halliday Problem 116}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.58\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ A fall onto an outstretched hand (Fig. 9.65) produces an average wrist-fracture force $F=2.1\unit{kN}$. Arm mass $3.3\unit{kg}$, impact time $5.0\unit{ms}$. Find (a) initial palm height $h$ that produces the fracture force, and (b) springlike compression of shoulder-to-palm distance for effective $k=27\unit{kN/m}$.
+ \end{block}
+ \column{0.39\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_65.jpg}
+ \par\scriptsize Fig.~9.65
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 116; wording adapted for clarity.}
+ \end{frame}
+ 
+ 
+ 
+ \begin{frame}[t]{P55 --- Worked solution 1 of 1}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+Assume arm starts from rest and stops on impact. Contact impulse approximately equals the incoming momentum magnitude: $mv=F\Delta t$ if gravity during impact is neglected, so $v=2.1\times10^3(0.0050)/3.3=3.18\unit{m/s}$. Then $h=v^2/(2g)=\boxed{0.52\unit{m}}$. Including arm weight gives $v=(F-mg)\Delta t/m=3.13\unit{m/s}$ and $h=0.50\unit{m}$.
+(b) In the stated effective-force spring estimate, $x=F/k=2100/27000=\boxed{0.078\unit{m}}$. Actual maximum compression would require the instantaneous force history; the average is used here as characteristic force.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 116; worked solution.}
+\end{frame}
+
+
+
+\begin{frame}[t]{P56 --- Halliday Problem 117}
+ \begin{columns}[T,onlytextwidth]
+ \column{0.64\textwidth}
+ \begin{block}{Problem statement}
+ \fontsize{10.2}{12.3}\selectfont\raggedright
+ A Tyrannosaurus rex (Fig. 9.66), mass $m$, trips while walking and its CM falls freely $1.5\unit{m}$, then descends another $0.30\unit{m}$ as body and ground compress. (a) Estimate average vertical contact force in multiples of its weight during this compression. Now let it run at $19\unit{m/s}$, trip, fall and slide to rest, $\mu_k=0.60$. Use the same average vertical contact force throughout impact and sliding. Find (b) average total ground force in weight multiples and (c) sliding distance.
+ \end{block}
+ \column{0.33\textwidth}
+ \begin{figure}\centering
+ \includegraphics[width=\linewidth,height=.60\textheight,keepaspectratio]{figures/halliday_jpg/Halliday_Figure_9_66.jpg}
+ \par\scriptsize Fig.~9.66
+ \end{figure}
+ \end{columns}
+ \vfill\SourceLine{Halliday, Resnick and Walker, 12th ed., Vol. 1, Ch. 9, Problem 117; wording adapted for clarity.}
+ \end{frame}
+
+
+\begin{frame}[t]{P56 --- Worked solution 1 of 2}
+\begin{block}{Physical model and calculation}
+\fontsize{10}{12}\selectfont
+After free fall, $\frac12mv^2=mg(1.5)$. During compression $d=0.30$, gravity adds $mgd$ and the vertical ground force removes $\bar N d$. Thus $\bar N d=mg(1.5+d)$ and
+\[\bar N/(mg)=1+1.5/0.30=\boxed{6.0}.\]
+(b) Horizontal friction magnitude $f=\mu_k\bar N=3.6mg$. Total ground force magnitude $\sqrt{\bar N^2+f^2}=\boxed{7.0mg}$.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 117; worked solution.}
+\end{frame}
+
+
+\begin{frame}[t]{P56 --- Worked solution 2 of 2}
+\begin{block}{Derivation, results and checks}
+\fontsize{10}{12}\selectfont
+Under the stipulated constant-average-force approximation, horizontal deceleration is $f/m=3.6g$. The work balance gives
+\[\tfrac12m(19)^2=(3.6mg)d_s,\quad d_s=\frac{19^2}{2(3.6)(9.80)}=\boxed{5.1\unit{m}}.\]
+The assumption of constant large normal force during sliding is a textbook idealization, not a general model of real falls.
+\end{block}
+\vfill\SourceLine{Halliday Chapter 9, Problem 117; worked solution.}
+\end{frame}
+
+
+
+\begin{frame}[t]{References and scientific figure provenance}
+	
+\small
+
+\begin{alertblock}{Primary sources}Halliday, D., Resnick, R., Walker, J., \emph{Fundamentals of Physics}, 12th ed., Volume 1, Wiley, Chapter 9, printed pp. 257--269; Fig. 9.8.1 on p. 251.\par 
+Khanpour, H., \emph{Physics for Technical and Engineering Students, Volume I}, revised Chapter 9: Center of Mass and Linear Momentum.
+\end{alertblock}
+
+
+\end{frame}
+
+
+
+
+
+% --------------------------------------------------------------------------
+% Thank You
+% --------------------------------------------------------------------------
+\begin{frame}[plain]
+\begin{center}
+\includegraphics[width=0.85\paperwidth,height=0.85\paperheight,keepaspectratio]{Thank_You_2.jpg}
+\end{center}
+\end{frame}
+
+
+
+\end{document}
+
+
+

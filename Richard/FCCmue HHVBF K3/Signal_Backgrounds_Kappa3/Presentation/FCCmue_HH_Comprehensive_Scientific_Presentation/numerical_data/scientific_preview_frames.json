@@ -1,0 +1,771 @@
+[
+  {
+    "id": "S01",
+    "part": "I Motivation and experimental constraints",
+    "title": "Why measure the Higgs self-coupling?",
+    "body": "HH production tests Higgs self-interactions through a coherent amplitude. Single-Higgs couplings do not fully specify the scalar potential.",
+    "modules": [
+      1,
+      4
+    ],
+    "graph": null,
+    "ob": null,
+    "source": "Theory; PRL 137 131803"
+  },
+  {
+    "id": "S02",
+    "part": "I Motivation and experimental constraints",
+    "title": "From the doublet potential to physical Higgs interactions",
+    "body": "V=−μ²Φ†Φ+λ(Φ†Φ)². With Φ=(0,(v+h)/√2), v²=μ²/λ and mH²=2λv²; V=mH²h²/2+mH²h³/(2v)+mH²h⁴/(8v²). λHHH=3mH²/v≈190.5 GeV. Local cubic deformation is illustrative.",
+    "modules": [
+      1
+    ],
+    "graph": null,
+    "ob": null,
+    "source": "Theory"
+  },
+  {
+    "id": "S03",
+    "part": "I Motivation and experimental constraints",
+    "title": "The κ framework and the HH measurement problem",
+    "body": "κ₃=κλ rescales HHH; κV rescales HVV and κ₂V rescales HHVV. Fix κV=κ₂V=1. The dimensionful trilinear vertex is distinct from the scalar-potential quartic λ.",
+    "modules": [
+      1,
+      4
+    ],
+    "graph": "CC_s",
+    "ob": null,
+    "source": "Signal MODEL_AUDIT; theory"
+  },
+  {
+    "id": "S04",
+    "part": "I Motivation and experimental constraints",
+    "title": "ATLAS, CMS and the combined LHC constraints",
+    "body": "Matched Run 2 at 13 TeV, 126–140 fb⁻¹: observed κλ intervals ATLAS [−1.3,7.2], CMS [−1.4,6.6], joint [−0.71,6.1]. Expected and κ₂V values in explorer. Newer single-channel results are separate.",
+    "modules": [
+      2
+    ],
+    "graph": null,
+    "ob": null,
+    "source": "PRL 137 131803 (2026), Table I"
+  },
+  {
+    "id": "S05",
+    "part": "I Motivation and experimental constraints",
+    "title": "Why a future μe collider and differential HH measurement?",
+    "body": "W fusion offers a complementary production mode. Equal total rates can differ in mHH and angular bins; aim to test this using the additional κ₃ samples, not claim sensitivity from the SM alone.",
+    "modules": [
+      5,
+      9
+    ],
+    "graph": null,
+    "ob": "m4b__O_Phi",
+    "source": "Cao et al. PRD 109 073005; Han et al. PRD 103 013002; historical fit"
+  },
+  {
+    "id": "S06",
+    "part": "II Asymmetric collider and signal",
+    "title": "FCC–μe E1: beam configuration",
+    "body": "E_e=125 GeV, E_μ=2000 GeV, both unpolarized. s≈4EeEμ, √s=1000 GeV. The electron defines +z.",
+    "modules": [
+      3
+    ],
+    "graph": null,
+    "ob": null,
+    "source": "Signal physics.json, E1 run card"
+  },
+  {
+    "id": "S07",
+    "part": "II Asymmetric collider and signal",
+    "title": "Laboratory–centre-of-mass boost and acceptance",
+    "body": "yCM=½ ln(Ee/Eμ)=−1.386294. In the massless approximation the CM has 500 GeV per beam. The lab boost explains negative rapidity preference; y and η differ for massive bottoms.",
+    "modules": [
+      3,
+      8
+    ],
+    "graph": null,
+    "ob": "eta_b",
+    "source": "Signal E1; exact kinematic relation"
+  },
+  {
+    "id": "S08",
+    "part": "II Asymmetric collider and signal",
+    "title": "Charged-current HH signal and observable signature",
+    "body": "e⁻μ⁺→νₑν̄μHH→νₑν̄μbb̄bb̄. Current objects are four bottom partons; the future experimental signature is four tagged jets plus missing transverse momentum.",
+    "modules": [
+      4
+    ],
+    "graph": "CC_s",
+    "ob": null,
+    "source": "CC_HH.mg5"
+  },
+  {
+    "id": "S09",
+    "part": "II Asymmetric collider and signal",
+    "title": "Monte Carlo campaign and numerical scope",
+    "body": "MG 3.7.3, HHVBF restricted model, mH=125, mb=4.7 GeV; MadSpin spinmode none. Seven P0 groups × ten 100k chunks. No showering, clustering, smearing or tag weighting. Prepared non-SM campaign is not the current differential collection.",
+    "modules": [
+      7,
+      16
+    ],
+    "graph": null,
+    "ob": null,
+    "source": "Generation and recovered metadata"
+  },
+  {
+    "id": "S10",
+    "part": "III Signal diagrams and theory",
+    "title": "The trilinear s-channel signal diagram",
+    "body": "W⁻W⁺→H*→HH: amplitude κVκ₃ Ms. The virtual Higgs invariant mass is at least 2mH for on-shell HH.",
+    "modules": [
+      4
+    ],
+    "graph": "CC_s",
+    "ob": null,
+    "source": "Historical restricted-model graph audit"
+  },
+  {
+    "id": "S11",
+    "part": "III Signal diagrams and theory",
+    "title": "The WWHH quartic contact diagram",
+    "body": "WWHH contact: i(2mW²/v²) κ₂V gμν. Nonzero at κ₃=0; not the scalar HHHH vertex.",
+    "modules": [
+      4
+    ],
+    "graph": "CC_q",
+    "ob": null,
+    "source": "HHVBF effective vertices"
+  },
+  {
+    "id": "S12",
+    "part": "III Signal diagrams and theory",
+    "title": "t- and u-channel W exchange",
+    "body": "Two WWH vertices and W exchange. t/u graphs interchange outgoing Higgs momenta, not independent processes. Use next/previous to compare both.",
+    "modules": [
+      4
+    ],
+    "graph": "CC_t",
+    "ob": null,
+    "source": "Restricted unitary-gauge model audit"
+  },
+  {
+    "id": "S13",
+    "part": "III Signal diagrams and theory",
+    "title": "HHVBF effective Lagrangian and coupling definitions",
+    "body": "L ⊃ [mW²W⁺W⁻+½mZ²ZZ](1+2κVh/v+κ₂Vh²/v²)−κ₃mH²h³/(2v). HHVBF is a HEFT-inspired κ slice, not a complete SMEFT calculation.",
+    "modules": [
+      4
+    ],
+    "graph": "CC_q",
+    "ob": null,
+    "source": "Model audit; theory"
+  },
+  {
+    "id": "S14",
+    "part": "III Signal diagrams and theory",
+    "title": "Feynman rules and actual model implementation",
+    "body": "HVV: i2mV²κVgμν/v; HHVV: i2mV²κ₂Vgμν/v²; HHH: −i3mH²κ₃/v. NEW entries 1,2,3=CV,C2V,C3; runtime SM card all unity. C3=1 in generate is an order restriction.",
+    "modules": [
+      4
+    ],
+    "graph": "CC_s",
+    "ob": null,
+    "source": "MODEL_AUDIT V_9, GC_89; SM parameter card"
+  },
+  {
+    "id": "S15",
+    "part": "III Signal diagrams and theory",
+    "title": "Coherent amplitude and destructive interference",
+    "body": "M=κVκ₃Ms+κ₂VMq+κV²(Mt+Mu). At fixed gauge-Higgs couplings σ=A+Bκ₃+Cκ₃². A,C≥0; B²≤4AC. Negative B gives destructive interference. κ₃=0 is not background only.",
+    "modules": [
+      4,
+      5
+    ],
+    "graph": "CC_s",
+    "ob": null,
+    "source": "Theory; reproduced historical fit"
+  },
+  {
+    "id": "S16",
+    "part": "IV Coupling scan and ambiguity",
+    "title": "Historical 23-point P0 κ₃ cross-section scan",
+    "body": "23 historical stable-HH points at 30k events per point, inverse-variance weighted fit: A=0.244821583, B=−0.251956693, C=0.081340272 fb. χ²=13.3775 for 20 dof.",
+    "modules": [
+      5
+    ],
+    "graph": null,
+    "ob": null,
+    "source": "Historical scan_points.csv; recalculated fit"
+  },
+  {
+    "id": "S17",
+    "part": "IV Coupling scan and ambiguity",
+    "title": "Near-SM destructive-interference minimum",
+    "body": "κmin=−B/(2C)=1.548782; σmin=0.04970859 fb. The integration-statistical fit error on κmin is 0.0003905; not an experimental CL.",
+    "modules": [
+      5
+    ],
+    "graph": null,
+    "ob": null,
+    "source": "Fit covariance, historical scan"
+  },
+  {
+    "id": "S18",
+    "part": "IV Coupling scan and ambiguity",
+    "title": "Two distinct κ₃ values, one inclusive rate",
+    "body": "σ(κ)=σ(1) has roots 1 and −B/C−1=2.097564. Fitted stable rate 0.07420516 fb; current million-event stable anchor 0.07428404 fb is distinct.",
+    "modules": [
+      5
+    ],
+    "graph": null,
+    "ob": null,
+    "source": "Historical fit + current cross_sections.csv"
+  },
+  {
+    "id": "S19",
+    "part": "IV Coupling scan and ambiguity",
+    "title": "Strategy: differential information beyond the total rate",
+    "body": "At fixed width and other couplings, each bin obeys σi=Ai+Biκ₃+Ciκ₃² if the amplitude is linear in κ₃. Fit all available benchmarks, validate closure and retain mass/angular correlations.",
+    "modules": [
+      5,
+      8,
+      9
+    ],
+    "graph": null,
+    "ob": "m4b__abs_coschi",
+    "source": "Theory; existing SM histograms"
+  },
+  {
+    "id": "S20",
+    "part": "V Background classification",
+    "title": "Complete background classification",
+    "body": "Four families: CC genuine identical 4bνν; NC genuine 4b with charged leptons; reducible flavour; mixed current. These labels are not necessarily mutually exclusive bookkeeping categories.",
+    "modules": [
+      6
+    ],
+    "graph": null,
+    "ob": null,
+    "source": "Four background packages"
+  },
+  {
+    "id": "S21",
+    "part": "V Background classification",
+    "title": "Irreducible versus observationally similar final states",
+    "body": "CC and NC have different external states. NC has no true invisible transverse momentum if all final particles are observed; lepton loss can mimic missing momentum. Recoil against 4b is νν or eμ respectively.",
+    "modules": [
+      6,
+      4
+    ],
+    "graph": "NC_s",
+    "ob": null,
+    "source": "Process cards and conservation"
+  },
+  {
+    "id": "S22",
+    "part": "V Background classification",
+    "title": "Reducible heavy-flavour and light-flavour backgrounds",
+    "body": "bb̄cc̄ or bb̄jj requires a future flavour model to enter four tagged b jets. Gluon→cc̄ example is permitted. No production rates or mistag efficiencies established here.",
+    "modules": [
+      6,
+      4
+    ],
+    "graph": "CC_reducible",
+    "ob": null,
+    "source": "Reducible native-discovery framework"
+  },
+  {
+    "id": "S23",
+    "part": "V Background classification",
+    "title": "Mixed-current channels and charge conservation",
+    "body": "Mixed example e⁻μ⁺→νₑμ⁺d ū bb̄. Hadronic charge −1; W⁻γ kernel is allowed. A lone neutral 4b system cannot balance this state.",
+    "modules": [
+      6,
+      4
+    ],
+    "graph": "Mixed_Wγ",
+    "ob": null,
+    "source": "Mixed-current framework; charge conservation"
+  },
+  {
+    "id": "S24",
+    "part": "VI CC processes",
+    "title": "A01: full coherent CC four-bottom prediction",
+    "body": "A01 = e⁻μ⁺→νₑν̄μ4b, QCD≤2 QED≤6; includes HH, other EW and QCD amplitudes coherently. P0 0.77954067 fb; not a signal-free background.",
+    "modules": [
+      4,
+      7
+    ],
+    "graph": "CC_EW",
+    "ob": null,
+    "source": "A01 card; current rates"
+  },
+  {
+    "id": "S25",
+    "part": "VI CC processes",
+    "title": "A02: EW contributions, including photon/Z continuum",
+    "body": "A02 QCD==0 QED==6 includes EW continuum and resonances. Example WW→bb̄ through top exchange and extra γ*/Z* emission. QED order is not photon-only. P0 0.37198127 fb.",
+    "modules": [
+      4,
+      7
+    ],
+    "graph": "CC_EW-Z",
+    "ob": null,
+    "source": "A02 card; current rates"
+  },
+  {
+    "id": "S26",
+    "part": "VI CC processes",
+    "title": "A03 and A04: QCD continuum and interference",
+    "body": "A03 QCD==2 QED==4; A04 candidate squared-order interference. Both omitted from current analysis. A01 retains QCD and interference; A01−A02 is not pure QCD without matched subtraction.",
+    "modules": [
+      4
+    ],
+    "graph": "CC_QCD",
+    "ob": null,
+    "source": "A03/A04 cards; sample policy"
+  },
+  {
+    "id": "S27",
+    "part": "VI CC processes",
+    "title": "A05: Higgs-associated bottom-pair production",
+    "body": "A05 Hb b̄ can include HH*→Hbb̄. At PL03 0.052391 fb > FULL 0.028539 fb. Native width/normalization and overlapping diagrams require further investigation.",
+    "modules": [
+      4,
+      8,
+      9
+    ],
+    "graph": "CC_Hbb",
+    "ob": "m1__m2",
+    "source": "A05 card; current cutflow"
+  },
+  {
+    "id": "S28",
+    "part": "VI CC processes",
+    "title": "A06 and A07: HZ and ZZ resonance production",
+    "body": "A06 HZ via WW→Z*→HZ; A07 ZZ via WWZZ and W exchange. Double H mass window strongly suppresses Z-rich topologies. Both have overlapping resonance content.",
+    "modules": [
+      4,
+      8,
+      13
+    ],
+    "graph": "CC_HZ",
+    "ob": "m1_centered",
+    "source": "A06/A07 cards; current data"
+  },
+  {
+    "id": "S29",
+    "part": "VI CC processes",
+    "title": "A08: Z-associated production and CC process summary",
+    "body": "A08 Zbb̄ includes Zγ*/ZZ* examples. The native sample is not an exclusive Z veto category. Compare coherent and resonance-rich templates, never sum them.",
+    "modules": [
+      4,
+      7
+    ],
+    "graph": "CC_Zbb",
+    "ob": null,
+    "source": "A08 card; sample policy"
+  },
+  {
+    "id": "S30",
+    "part": "VII NC processes",
+    "title": "N01: inclusive neutral-current four-bottom production",
+    "body": "N01 e⁻μ⁺→e⁻μ⁺4b QCD≤2 QED≤6, prepared framework. Includes many diagrams beyond VBF. Production cross section is unavailable.",
+    "modules": [
+      4,
+      6
+    ],
+    "graph": "NC_γγ",
+    "ob": null,
+    "source": "N01 card"
+  },
+  {
+    "id": "S31",
+    "part": "VII NC processes",
+    "title": "Photon-mediated neutral-current continua",
+    "body": "γγ, γZ, Zγ and ZZ exchanges into a fermion chain with γ*/Z* splitting. Forward photon poles require finite masses and controlled generation cuts. No tree γγH vertex in this model.",
+    "modules": [
+      4
+    ],
+    "graph": "NC_γZ",
+    "ob": null,
+    "source": "N02 card; allowed tree vertices"
+  },
+  {
+    "id": "S32",
+    "part": "VII NC processes",
+    "title": "NC QCD continuum and EW–QCD interference",
+    "body": "N03 QCD continuum from radiation on quark line; N04 signed interference candidate. No direct γγg or ZZg vertex. No validated NC rate decomposition.",
+    "modules": [
+      4
+    ],
+    "graph": "NC_QCD",
+    "ob": null,
+    "source": "N03/N04 cards"
+  },
+  {
+    "id": "S33",
+    "part": "VII NC processes",
+    "title": "Neutral-current HH and Hbb̄ topologies",
+    "body": "Restricted NC HH via ZZ fusion has four audited production topologies. N05 permits HH* examples. Historical NC HH anchor is not N01–N08 production.",
+    "modules": [
+      4
+    ],
+    "graph": "NC_Hbb",
+    "ob": null,
+    "source": "NV01/NV02, N05; historical model audit"
+  },
+  {
+    "id": "S34",
+    "part": "VII NC processes",
+    "title": "NC HZ, ZZ and Zbb̄ resonance-rich processes",
+    "body": "NC HZ: lepton radiates Z while exchanged Zs fuse into H. NC ZZ and Zbb̄: neutral exchange with lepton-line radiation; no ZZZ or ZZZZ tree vertices.",
+    "modules": [
+      4
+    ],
+    "graph": "NC_HZ",
+    "ob": null,
+    "source": "N06–N08; allowed field incidence"
+  },
+  {
+    "id": "S35",
+    "part": "VII NC processes",
+    "title": "NC forward-lepton acceptance and future rejection",
+    "body": "Qe²=−(pe−p′e)²; Qμ²=−(pμ−p′μ)². Forward acceptance/tagging is a proposed discriminator, not quantified detector rejection. True missing pT vanishes for fully observed NC final state.",
+    "modules": [
+      3,
+      6,
+      4
+    ],
+    "graph": "NC_γγ",
+    "ob": null,
+    "source": "NC process framework; conservation"
+  },
+  {
+    "id": "S36",
+    "part": "VIII Cross sections and normalization",
+    "title": "Stable HH to 4b: physical normalization",
+    "body": "σ(HH→4b)=σ(HH)×0.582². External factor 0.338724 applied once. Stable anchor inferred 0.0742840418 fb; 4b 0.0251617878 fb. Native direct rates need separate matching.",
+    "modules": [
+      7,
+      5
+    ],
+    "graph": null,
+    "ob": null,
+    "source": "Recovered normalization and signal config"
+  },
+  {
+    "id": "S37",
+    "part": "VIII Cross sections and normalization",
+    "title": "Validated inclusive P0 CC cross sections",
+    "body": "All seven P0 inclusive cross sections and their integration uncertainties are in the table. These are overlapping templates, not a total background sum.",
+    "modules": [
+      7
+    ],
+    "graph": null,
+    "ob": null,
+    "source": "cross_sections.csv"
+  },
+  {
+    "id": "S38",
+    "part": "VIII Cross sections and normalization",
+    "title": "NC cross sections: status and comparison with CC HH",
+    "body": "N01–N08 and NV validation anchors prepared, no current production cross sections. Display N/A rather than zero. Compare only verified rates after native validation.",
+    "modules": [
+      7,
+      6
+    ],
+    "graph": null,
+    "ob": null,
+    "source": "NC package; absence of validated results"
+  },
+  {
+    "id": "S39",
+    "part": "IX Inclusive differential physics",
+    "title": "Low-mass continuum: minimum opposite-charge bb̄ mass",
+    "body": "min_mbb is minimum of four opposite-charge masses, not just chosen Higgs pairs. 20 GeV cut retains 98.1355% HH and 52.08692% FULL at PL00. Finite mb regulates low-mass enhancement.",
+    "modules": [
+      8,
+      13,
+      10
+    ],
+    "graph": null,
+    "ob": "min_mbb",
+    "source": "P0 PL00 histogram; exact scan"
+  },
+  {
+    "id": "S40",
+    "part": "IX Inclusive differential physics",
+    "title": "Collinear continuum: all six angular separations",
+    "body": "min ΔR uses all six pairs; Δφ wrapped. ΔR>0.4 at PL00 retains 96.1725% HH and 74.28004% FULL. A resolved parton criterion, not jet clustering.",
+    "modules": [
+      8,
+      11,
+      13
+    ],
+    "graph": null,
+    "ob": "min_dr",
+    "source": "P0 PL00 histogram; exact scan"
+  },
+  {
+    "id": "S41",
+    "part": "IX Inclusive differential physics",
+    "title": "Bottom transverse momenta and soft-parton suppression",
+    "body": "Bottom labels ordered in lab pT. pT,b(4)>20 independently retains 79.3127% HH and 32.50499% FULL. Use all four pT spectra and energy distributions.",
+    "modules": [
+      8,
+      13
+    ],
+    "graph": null,
+    "ob": "pt_b4",
+    "source": "P0 PL00 histogram; exact scan"
+  },
+  {
+    "id": "S42",
+    "part": "IX Inclusive differential physics",
+    "title": "Asymmetric laboratory acceptance",
+    "body": "The boost toward the antimuon beam explains η asymmetry. The |η|<5 requirement alone is mild in these samples. Both asymmetric acceptance candidates available, do not assume detector coverage.",
+    "modules": [
+      8,
+      13,
+      3
+    ],
+    "graph": null,
+    "ob": "eta_b",
+    "source": "P0 PL00 histograms; exact scans"
+  },
+  {
+    "id": "S43",
+    "part": "IX Inclusive differential physics",
+    "title": "Correlations among continuum-sensitive observables",
+    "body": "Mass and separation are correlated. For massless kinematics m²≈2pTi pTj(coshΔη−cosΔφ). Use actual joint densities; do not multiply efficiencies.",
+    "modules": [
+      9,
+      11
+    ],
+    "graph": null,
+    "ob": "min_mbb__min_dr",
+    "source": "P0 PL00 2D histograms"
+  },
+  {
+    "id": "S44",
+    "part": "IX Inclusive differential physics",
+    "title": "Reconstructing the two Higgs candidates",
+    "body": "Two opposite-charge disjoint pairings. Minimize sum of squared mass distances to 125 GeV. Choose canonical tie; order candidates by lab energy, not pT.",
+    "modules": [
+      10,
+      8
+    ],
+    "graph": null,
+    "ob": "pairing_gap_HH",
+    "source": "Source physics.py; illustrative pairing tool"
+  },
+  {
+    "id": "S45",
+    "part": "IX Inclusive differential physics",
+    "title": "Higgs and Z peaks: reconstructed m₁ and m₂",
+    "body": "Centered 1 GeV mass bins put 125 GeV in one bin. Old edge splitting is numerical presentation, not two peaks. Z peak near 91.2 GeV motivates H mass window.",
+    "modules": [
+      8,
+      13
+    ],
+    "graph": null,
+    "ob": "m1_centered",
+    "source": "P0 PL00 centered histogram"
+  },
+  {
+    "id": "S46",
+    "part": "IX Inclusive differential physics",
+    "title": "The two-dimensional resonance mass plane",
+    "body": "m1–m2 plane shows HH, HZ and ZZ hypotheses and continuum; A05 has HH-like population. Density uses physical bin area and common scale.",
+    "modules": [
+      9
+    ],
+    "graph": null,
+    "ob": "m1__m2",
+    "source": "P0 PL00 2D histograms"
+  },
+  {
+    "id": "S47",
+    "part": "IX Inclusive differential physics",
+    "title": "Four-bottom invariant mass and the HH threshold",
+    "body": "m4b²=(Σpi)². On-shell HH threshold 250 GeV; a 20 GeV bin straddles the threshold, so check mass slices. m4b>250 retains all sampled HH but 32.08646% FULL at PL00. Preserve threshold region.",
+    "modules": [
+      8,
+      13,
+      15
+    ],
+    "graph": null,
+    "ob": "m4b",
+    "source": "P0 PL00 histograms and exact scans"
+  },
+  {
+    "id": "S48",
+    "part": "IX Inclusive differential physics",
+    "title": "Higgs-pair production and global event kinematics",
+    "body": "Candidate pT/E/y, 4b pT/E/y, HT, pT asymmetry and separations describe production. H1 is energy ordered; pT ordering applies to bottom labels only.",
+    "modules": [
+      8,
+      9
+    ],
+    "graph": null,
+    "ob": "pt_H1",
+    "source": "P0 PL00 catalogue"
+  },
+  {
+    "id": "S49",
+    "part": "IX Inclusive differential physics",
+    "title": "Missing momentum and recoil: CC physics and NC prospect",
+    "body": "For CC LO pTmiss=pT,νν=pT,4b and recoil mass=mνν. No extra independent information from exact identities. NC recoil is eμ; lepton loss not simulated.",
+    "modules": [
+      8,
+      9
+    ],
+    "graph": null,
+    "ob": "ptmiss",
+    "source": "P0 PL00 catalogue; conservation"
+  },
+  {
+    "id": "S50",
+    "part": "IX Inclusive differential physics",
+    "title": "Competing HH, HZ and ZZ hypotheses and the A05 challenge",
+    "body": "DHH, DHZ, DZZ minimize independently over allowed pairings/assignments. Joint HHCUT requires both differences positive. A05 overlap remains a critical issue.",
+    "modules": [
+      8,
+      9,
+      13
+    ],
+    "graph": null,
+    "ob": "DHZ_minus_DHH__DZZ_minus_DHH",
+    "source": "Source reconstruction; P0 PL00 and scans"
+  },
+  {
+    "id": "S51",
+    "part": "X Angles and correlations",
+    "title": "From the laboratory to the four-bottom rest frame",
+    "body": "Rotation-free boost β=P4b/E4b; Ei*=γ(Ei−β·pi), pi*=pi+[(γ−1)β·pi/β²−γEi]β. Reference F̂ is the lab flight direction. Undefined axes masked.",
+    "modules": [
+      12,
+      8
+    ],
+    "graph": null,
+    "ob": "O_Theta",
+    "source": "Source physics.py"
+  },
+  {
+    "id": "S52",
+    "part": "X Angles and correlations",
+    "title": "Raw and normalized decay-plane observables",
+    "body": "q12=u1×u2, q34=u3×u4, n=q/|q|. OΦ=q12·q34, OΘ=q12·F̂, cosΘ=n12·F̂, cosΦ=n12·n34, cosχ=unit(p1*+p2*)·F̂. Signed plane angle uses atan2. Raw magnitudes matter.",
+    "modules": [
+      12,
+      8
+    ],
+    "graph": null,
+    "ob": "O_Phi",
+    "source": "Source physics.py and extensions.py"
+  },
+  {
+    "id": "S53",
+    "part": "X Angles and correlations",
+    "title": "Inclusive angular distributions and scalar-decay checks",
+    "body": "At PL00 scalar helicity angles are approximately uniform; raw decay-plane observables and normalized angles differ. Pairing and kinematic selection can sculpt distributions.",
+    "modules": [
+      8,
+      12
+    ],
+    "graph": null,
+    "ob": "abs_cos_theta1_star",
+    "source": "P0 PL00 angular histograms"
+  },
+  {
+    "id": "S54",
+    "part": "X Angles and correlations",
+    "title": "Mass-dependent angular correlations",
+    "body": "m4b–angle correlations and seven explicit mass slices. P0 inclusive signal counts: 0,111837,357450,281864,195926,48107,4816. Zero-area normalized slices are undefined. Future κ study requires non-SM templates.",
+    "modules": [
+      9,
+      15
+    ],
+    "graph": null,
+    "ob": "m4b__O_Phi",
+    "source": "P0 PL00 slice arrays"
+  },
+  {
+    "id": "S55",
+    "part": "XI Selection and cutflow",
+    "title": "Selection definitions: common baseline versus candidate cuts",
+    "body": "PL00 exact final-state check; PL01 |η|<5; PL01_PT all pT>20; PL02 all ΔR>0.4; PL03 both masses 110–130 GeV; PL_REF alternative PL01+mass; HHCUT separate joint study after PL02 or PL03.",
+    "modules": [
+      13,
+      14
+    ],
+    "graph": null,
+    "ob": null,
+    "source": "Source SELECTION_DEFINITIONS"
+  },
+  {
+    "id": "S56",
+    "part": "XI Selection and cutflow",
+    "title": "All-sample candidate-cut studies and resonance rejection",
+    "body": "All exact P0 scan thresholds and parent denominators. min-mbb>30 retains 94.78% HH,38.11% FULL from PL00 but 97.87%,97.97% from PL03. Mass windows and HHCUT target Z resonances. No final optimized cut.",
+    "modules": [
+      13,
+      7
+    ],
+    "graph": null,
+    "ob": null,
+    "source": "2,660 P0 scan rows; 2,280 comparisons"
+  },
+  {
+    "id": "S57",
+    "part": "XI Selection and cutflow",
+    "title": "Complete validated P0 cutflow and cumulative efficiencies",
+    "body": "P0 PL03 signal retention 76.44%; FULL retention 3.6610%; HHCUT further reduces FULL to 0.026786856 fb. Raw MC counts are not yields. Branches kept separate.",
+    "modules": [
+      14,
+      7
+    ],
+    "graph": null,
+    "ob": null,
+    "source": "Current cutflow and covariance"
+  },
+  {
+    "id": "S58",
+    "part": "XII Conclusions",
+    "title": "Physics findings and the unresolved A05 overlap",
+    "body": "A05/FULL PL03=1.83575; strong HH-like mass concentration is evidence of overlap/matching problems. Do not assign exclusive fractions to individual amplitudes. Preserve low mass for κ study.",
+    "modules": [
+      9,
+      13
+    ],
+    "graph": null,
+    "ob": "m1__m2",
+    "source": "Current cutflow; review issue register"
+  },
+  {
+    "id": "S59",
+    "part": "XII Conclusions",
+    "title": "Reproducibility, numerical stability and limitations",
+    "body": "Current audit: 784 inclusive P0 templates, integral closure ≤6.03e−13 fb; 17,918 of 107,292 occupied bin instances have Neff<25. Prior broader 17,332-template audit exact legacy regression. Raw-event and independent-seed tests not repeated.",
+    "modules": [
+      16
+    ],
+    "graph": null,
+    "ob": null,
+    "source": "Current Gate A/B; previous v2.0 audit"
+  },
+  {
+    "id": "S60",
+    "part": "XII Conclusions",
+    "title": "Scientific roadmap and collaboration questions",
+    "body": "Priorities: native parameter/width and V01/V02 closure; NC and reducible/mixed validation; inventory 22 other P0 κ benchmarks; binwise quadratic fits and matched coherent predictions; then selection/sensitivity studies. No new CERN jobs now.",
+    "modules": [
+      16,
+      5,
+      6
+    ],
+    "graph": null,
+    "ob": null,
+    "source": "Scientific roadmap"
+  }
+]

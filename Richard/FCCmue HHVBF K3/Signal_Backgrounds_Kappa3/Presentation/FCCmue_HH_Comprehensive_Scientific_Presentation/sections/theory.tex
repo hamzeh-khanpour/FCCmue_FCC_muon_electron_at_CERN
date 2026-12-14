@@ -1,0 +1,88 @@
+\part{III. Signal theory}
+
+% S10 | main
+\begin{frame}[t,label=S10]{Signal diagram 1: the trilinear contribution}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.51\textheight,keepaspectratio]{diagrams/pdf/CC_s_stable.pdf}\par}
+\par $W^-W^+\to H^*\to HH$, with amplitude $\kappa_V\kappa_3\mathcal M_s$.
+For on-shell outgoing Higgs bosons, $m_{HH}\geq 2m_H$. The virtual Higgs diagram disappears when $\kappa_3=0$.\par\medskip {\scriptsize\textcolor{fblue}{fermions}\quad\textcolor{fgold}{W/Z}\quad\textcolor{fhiggs}{H}\quad\textcolor{fphoton}{photon}\quad\textcolor{fgluon}{gluon}. Arrows show fermion flow.}
+%\SourceLine{Restricted-model signal: HHVBF UFO vertices; historical four-topology audit.}
+\end{frame}
+
+% S11 | main
+\begin{frame}[t,label=S11]{Signal diagram 2: the WWHH contact interaction}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.51\textheight,keepaspectratio]{diagrams/pdf/CC_q_stable.pdf}\par}
+\par $W^-W^+\to HH$ directly through the quartic gauge-Higgs vertex.
+$i(2m_W^2/v^2)\kappa_{2V}g_{\mu\nu}$. This amplitude remains when $\kappa_3=0$.\par\medskip {\scriptsize\textcolor{fblue}{fermions}\quad\textcolor{fgold}{W/Z}\quad\textcolor{fhiggs}{H}\quad\textcolor{fphoton}{photon}\quad\textcolor{fgluon}{gluon}. Arrows show fermion flow.}
+%\SourceLine{Restricted-model signal; HHVBF UFO.}
+\end{frame}
+
+% S12 | main
+\begin{frame}[t,label=S12]{Signal diagram 3: t-channel W exchange}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.51\textheight,keepaspectratio]{diagrams/pdf/CC_t_stable.pdf}\par}
+\par Two $WWH$ vertices and an internal W propagator; amplitude $\kappa_V^2\mathcal M_t$.
+Outgoing momenta are labelled $p_3,p_4$ to distinguish the two exchange topologies.\par\medskip {\scriptsize\textcolor{fblue}{fermions}\quad\textcolor{fgold}{W/Z}\quad\textcolor{fhiggs}{H}\quad\textcolor{fphoton}{photon}\quad\textcolor{fgluon}{gluon}. Arrows show fermion flow.}
+%\SourceLine{Restricted-model signal; HHVBF UFO.}
+\end{frame}
+
+% S12b | main
+\begin{frame}[t,label=S12b]{Signal diagram 4: u-channel W exchange}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.51\textheight,keepaspectratio]{diagrams/pdf/CC_u_stable.pdf}\par}
+\par The identical outgoing Higgs momenta are interchanged; amplitude $\kappa_V^2\mathcal M_u$.
+The exchange diagrams must be combined coherently, not treated as independent physical rates.\par\medskip {\scriptsize\textcolor{fblue}{fermions}\quad\textcolor{fgold}{W/Z}\quad\textcolor{fhiggs}{H}\quad\textcolor{fphoton}{photon}\quad\textcolor{fgluon}{gluon}. Arrows show fermion flow.}
+%\SourceLine{Restricted-model signal; HHVBF UFO.}
+\end{frame}
+
+% S13 | main
+\begin{frame}[t,label=S13]{HHVBF effective Lagrangian}
+\small
+\begin{block}{HEFT-inspired anomalous-coupling parameterization}
+\[\begin{aligned}
+\mathcal L\supset{}&\left(m_W^2 W^+_\mu W^{-\mu}+\frac{m_Z^2}{2}Z_\mu Z^\mu\right)
+\left(1+2\kappa_V\frac{h}{v}+\kappa_{2V}\frac{h^2}{v^2}\right)\\
+&-\kappa_3\frac{m_H^2}{2v}h^3 .
+\end{aligned}\]
+\end{block}
+\begin{block}{Implemented slice}
+\[\kappa_V=\kappa_{2V}=1,\qquad \kappa_3\ \text{varied}.\]
+The relevant physical-field interactions are modified independently. This is not a complete dimension-six SMEFT calculation.
+\end{block}
+%\SourceLine{HHVBF UFO (parameters.py, couplings.py, vertices.py); MODEL\_AUDIT.md.}
+\end{frame}
+
+% S14 | main
+\begin{frame}[t,label=S14]{Feynman rules and actual model parameters}
+\small
+\begin{center}\begin{tikzpicture}[x=1cm,y=1cm,font=\footnotesize]
+\draw[vector](-.8,1)--(0,0);\draw[vector](-.8,-1)--(0,0);\draw[scalar](0,0)--(1.1,0);\fill(0,0)circle(1.4pt);\node at(0,-1.35){$HVV$};
+\begin{scope}[xshift=3.5cm]\draw[vector](-.8,1)--(0,0);\draw[vector](-.8,-1)--(0,0);\draw[scalar](0,0)--(.9,1);\draw[scalar](0,0)--(.9,-1);\fill(0,0)circle(1.4pt);\node at(0,-1.35){$HHVV$};\end{scope}
+\begin{scope}[xshift=7cm]\draw[scalar](-1.0,0)--(0,0);\draw[scalar](0,0)--(.9,1);\draw[scalar](0,0)--(.9,-1);\fill(0,0)circle(1.4pt);\node at(0,-1.35){$HHH$};\end{scope}
+\end{tikzpicture}\end{center}
+\[i\frac{2m_V^2}{v}\kappa_Vg_{\mu\nu}\qquad
+ i\frac{2m_V^2}{v^2}\kappa_{2V}g_{\mu\nu}\qquad
+ -i\frac{3m_H^2}{v}\kappa_3\]
+{\centering \footnotesize\setlength{\tabcolsep}{3.0pt}\renewcommand{\arraystretch}{1.2}\begin{tabular}{lrr}\toprule
+UFO parameter & SLHA block & Modifier\\\midrule
+CV & NEW 1 & $\kappa_V$\\
+C2V & NEW 2 & $\kappa_{2V}$\\
+C3 & NEW 3 & $\kappa_3$\\
+\bottomrule\end{tabular}\par}
+{\footnotesize The same neutral and charged gauge-Higgs factors apply for $V=Z,W$. Coupling-order restrictions are not numerical parameter assignments.}
+%\SourceLine{Actual supplied UFO; GC\_89 $=-6i C_3\lambda v$.}
+\end{frame}
+
+% S15 | main
+\begin{frame}[t,label=S15]{Coherent amplitude and destructive interference}
+\small
+\[\mathcal M=\kappa_V\kappa_3\mathcal M_s+\kappa_{2V}\mathcal M_q+\kappa_V^2(\mathcal M_t+\mathcal M_u).\]
+At fixed gauge-Higgs couplings, define $\mathcal M_0=\mathcal M_q+\mathcal M_t+\mathcal M_u$:
+\[|\mathcal M|^2=|\mathcal M_0|^2+2\kappa_3\mathrm{Re}(\mathcal M_0\mathcal M_s^*)+\kappa_3^2|\mathcal M_s|^2.\]
+\begin{alertblock}{Integrated cross section}
+\[\boxed{\sigma_{HH}(\kappa_3)=A+B\kappa_3+C\kappa_3^2}\]
+$A,C\geq0$, $B^2\leq4AC$. The observed negative $B$ gives destructive interference. $\kappa_3=0$ does not remove all HH amplitudes.
+\end{alertblock}
+%\SourceLine{LO fixed-coupling amplitude decomposition; historical numerical fit.}
+\end{frame}

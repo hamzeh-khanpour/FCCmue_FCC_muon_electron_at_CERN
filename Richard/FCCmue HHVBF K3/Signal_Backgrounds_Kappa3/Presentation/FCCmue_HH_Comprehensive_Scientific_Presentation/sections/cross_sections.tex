@@ -1,0 +1,60 @@
+\part{VIII. Cross sections}
+
+% S36 | main
+\begin{frame}[t,label=S36]{Stable HH to four bottoms: physical normalization}
+\small
+\begin{block}{External narrow-width signal normalization}
+\[\sigma_{HH\to4b}=\sigma_{HH}\,[\mathrm{BR}(H\to b\bar b)]^2.\]
+\[\mathrm{BR}=0.582,\qquad \mathrm{BR}^2=0.338724.\]
+\[\sigma_{HH}^{\rm SM}=0.07428404\ \mathrm{fb},\qquad \boxed{\sigma_{HH\to4b}^{\rm SM}=0.02516179\ \mathrm{fb}}.\]
+\end{block}
+\begin{alertblock}{Important distinction}
+Native direct 4b samples use their own generator rates. No second branching factor is applied. External signal normalization and native coherent predictions require physical matching.
+\end{alertblock}
+
+%\SourceLine{Recovered cross\_sections.csv, signal v1.3 normalization protocol.}
+\end{frame}
+
+% S37 | main
+\begin{frame}[t,label=S37]{Validated inclusive P0 cross sections}
+\small
+{\centering \small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.2}\begin{tabular}{lrrr}\toprule
+Sample & $\sigma$ [fb] & $\delta_{\rm int}$ [fb] & MC events\\\midrule
+SM HH & 0.02516179 & 7.479e-06 & 1,000,000\\
+A01 FULL & 0.77954067 & 2.484e-04 & 1,000,000\\
+A02 EW & 0.37198127 & 1.164e-04 & 1,000,000\\
+A05 $Hb\bar b$ & 0.18602228 & 5.754e-05 & 1,000,000\\
+A06 HZ & 0.11665145 & 3.629e-05 & 1,000,000\\
+A07 ZZ & 0.14074722 & 4.250e-05 & 1,000,000\\
+A08 $Zb\bar b$ & 0.46850854 & 1.441e-04 & 1,000,000\\
+\bottomrule\end{tabular}\par}
+\textbf{Physics message:} the inclusive A01 rate is about 31 times the independently normalized HH signal rate. These are overlapping reference predictions, not a total-background sum.
+%\SourceLine{Recovered v1.2.1 cross\_sections.csv; seven million P0 events.}
+\end{frame}
+
+% S37b | main
+\begin{frame}[t,label=S37b]{Inclusive rate hierarchy}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.63\textheight,keepaspectratio]{figures/studies/rates.pdf}\par}
+\par\textbf{Physics message:} Native four-bottom templates span different resonance and continuum contributions. The hierarchy motivates reconstruction and rejection studies.
+%\SourceLine{Recovered cross\_sections.csv, P0; integration errors shown.}
+\end{frame}
+
+% S38 | main
+\begin{frame}[t,label=S38]{NC cross sections: status and comparison with CC}
+\small
+{\centering \small\setlength{\tabcolsep}{3.0pt}\renewcommand{\arraystretch}{1.2}\begin{tabular}{lll}\toprule
+Sample & P0 rate [fb] & Status\\\midrule
+CC HH & $0.02516179$ & Validated\\
+N01 FULL & -- & Not established\\
+N02 EW & -- & Not established\\
+N03 QCD & -- & Not established\\
+N04 interference & -- & Not established\\
+N05 $Hb\bar b$ & -- & Not established\\
+N06 HZ & -- & Not established\\
+N07 ZZ & -- & Not established\\
+N08 $Zb\bar b$ & -- & Not established\\
+\bottomrule\end{tabular}\par}
+No invented NC rates are used. The production framework and process cards are ready; native validation and numerical analysis remain next tasks.
+%\SourceLine{Current recovered CC collection and NC package inventory.}
+\end{frame}

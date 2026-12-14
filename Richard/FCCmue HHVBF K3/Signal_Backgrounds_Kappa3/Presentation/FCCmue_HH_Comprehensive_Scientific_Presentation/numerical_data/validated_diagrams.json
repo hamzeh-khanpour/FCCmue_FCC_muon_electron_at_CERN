@@ -1,0 +1,6670 @@
+[
+  {
+    "id": "CC_s",
+    "title": "Trilinear H* → HH",
+    "current": "CC",
+    "description": "Amplitude factor κV κ₃. Off-shell H subsequently produces two Higgs bosons.",
+    "cards": [
+      "CC_HH"
+    ],
+    "evidence": "Four-graph restricted unitary-gauge inventory supported by historical model audit; graph drawn from verified vertices, not a fresh MG run.",
+    "nodes": {
+      "L1": {
+        "x": 140,
+        "y": 78,
+        "external": false
+      },
+      "L2": {
+        "x": 140,
+        "y": 342,
+        "external": false
+      },
+      "ei": {
+        "x": 24,
+        "y": 78,
+        "external": true
+      },
+      "mi": {
+        "x": 24,
+        "y": 342,
+        "external": true
+      },
+      "eo": {
+        "x": 240,
+        "y": 23,
+        "external": true
+      },
+      "mo": {
+        "x": 240,
+        "y": 397,
+        "external": true
+      },
+      "F": {
+        "x": 300,
+        "y": 210,
+        "external": false
+      },
+      "Hstar": {
+        "x": 420,
+        "y": 210,
+        "external": false
+      },
+      "P1": {
+        "x": 540,
+        "y": 130,
+        "external": false
+      },
+      "P1f": {
+        "x": 680,
+        "y": 107,
+        "external": true
+      },
+      "P1af": {
+        "x": 680,
+        "y": 153,
+        "external": true
+      },
+      "P2": {
+        "x": 540,
+        "y": 290,
+        "external": false
+      },
+      "P2f": {
+        "x": 680,
+        "y": 267,
+        "external": true
+      },
+      "P2af": {
+        "x": 680,
+        "y": 313,
+        "external": true
+      }
+    },
+    "edges": [
+      {
+        "a": "ei",
+        "b": "L1",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L2",
+        "b": "mi",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "eo",
+        "field": "ve",
+        "label": "νₑ",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "mo",
+        "b": "L2",
+        "field": "vm",
+        "label": "ν̄μ",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "F",
+        "field": "W-",
+        "label": "W⁻",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "L2",
+        "b": "F",
+        "field": "W+",
+        "label": "W⁺",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "F",
+        "b": "Hstar",
+        "field": "H",
+        "label": "H*",
+        "optional": false,
+        "kind": "scalar"
+      },
+      {
+        "a": "Hstar",
+        "b": "P1",
+        "field": "H",
+        "label": "H (p₃)",
+        "optional": false,
+        "kind": "scalar"
+      },
+      {
+        "a": "P1",
+        "b": "P1f",
+        "field": "b",
+        "label": "b",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "P1af",
+        "b": "P1",
+        "field": "b",
+        "label": "b̄",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "Hstar",
+        "b": "P2",
+        "field": "H",
+        "label": "H (p₄)",
+        "optional": false,
+        "kind": "scalar"
+      },
+      {
+        "a": "P2",
+        "b": "P2f",
+        "field": "b",
+        "label": "b",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "P2af",
+        "b": "P2",
+        "field": "b",
+        "label": "b̄",
+        "optional": true,
+        "kind": "fermion"
+      }
+    ],
+    "parents": [
+      {
+        "node": "P1",
+        "label": "H (p₃)",
+        "optional": true
+      },
+      {
+        "node": "P2",
+        "label": "H (p₄)",
+        "optional": true
+      }
+    ],
+    "vertices": [
+      {
+        "node": "L1",
+        "all_incoming": [
+          "e",
+          "~ve",
+          "W+"
+        ]
+      },
+      {
+        "node": "L2",
+        "all_incoming": [
+          "vm",
+          "~mu",
+          "W-"
+        ]
+      },
+      {
+        "node": "F",
+        "all_incoming": [
+          "W-",
+          "W+",
+          "H"
+        ]
+      },
+      {
+        "node": "Hstar",
+        "all_incoming": [
+          "H",
+          "H",
+          "H"
+        ]
+      },
+      {
+        "node": "P1",
+        "all_incoming": [
+          "H",
+          "b",
+          "~b"
+        ]
+      },
+      {
+        "node": "P2",
+        "all_incoming": [
+          "H",
+          "b",
+          "~b"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CC_q",
+    "title": "Quartic VVHH",
+    "current": "CC",
+    "description": "Amplitude factor κ₂V. Contact interaction remains at κ₃=0.",
+    "cards": [
+      "CC_HH"
+    ],
+    "evidence": "Four-graph restricted unitary-gauge inventory supported by historical model audit; graph drawn from verified vertices, not a fresh MG run.",
+    "nodes": {
+      "L1": {
+        "x": 140,
+        "y": 78,
+        "external": false
+      },
+      "L2": {
+        "x": 140,
+        "y": 342,
+        "external": false
+      },
+      "ei": {
+        "x": 24,
+        "y": 78,
+        "external": true
+      },
+      "mi": {
+        "x": 24,
+        "y": 342,
+        "external": true
+      },
+      "eo": {
+        "x": 240,
+        "y": 23,
+        "external": true
+      },
+      "mo": {
+        "x": 240,
+        "y": 397,
+        "external": true
+      },
+      "F": {
+        "x": 350,
+        "y": 210,
+        "external": false
+      },
+      "P1": {
+        "x": 540,
+        "y": 130,
+        "external": false
+      },
+      "P1f": {
+        "x": 680,
+        "y": 107,
+        "external": true
+      },
+      "P1af": {
+        "x": 680,
+        "y": 153,
+        "external": true
+      },
+      "P2": {
+        "x": 540,
+        "y": 290,
+        "external": false
+      },
+      "P2f": {
+        "x": 680,
+        "y": 267,
+        "external": true
+      },
+      "P2af": {
+        "x": 680,
+        "y": 313,
+        "external": true
+      }
+    },
+    "edges": [
+      {
+        "a": "ei",
+        "b": "L1",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L2",
+        "b": "mi",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "eo",
+        "field": "ve",
+        "label": "νₑ",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "mo",
+        "b": "L2",
+        "field": "vm",
+        "label": "ν̄μ",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "F",
+        "field": "W-",
+        "label": "W⁻",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "L2",
+        "b": "F",
+        "field": "W+",
+        "label": "W⁺",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "F",
+        "b": "P1",
+        "field": "H",
+        "label": "H (p₃)",
+        "optional": false,
+        "kind": "scalar"
+      },
+      {
+        "a": "P1",
+        "b": "P1f",
+        "field": "b",
+        "label": "b",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "P1af",
+        "b": "P1",
+        "field": "b",
+        "label": "b̄",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "F",
+        "b": "P2",
+        "field": "H",
+        "label": "H (p₄)",
+        "optional": false,
+        "kind": "scalar"
+      },
+      {
+        "a": "P2",
+        "b": "P2f",
+        "field": "b",
+        "label": "b",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "P2af",
+        "b": "P2",
+        "field": "b",
+        "label": "b̄",
+        "optional": true,
+        "kind": "fermion"
+      }
+    ],
+    "parents": [
+      {
+        "node": "P1",
+        "label": "H (p₃)",
+        "optional": true
+      },
+      {
+        "node": "P2",
+        "label": "H (p₄)",
+        "optional": true
+      }
+    ],
+    "vertices": [
+      {
+        "node": "L1",
+        "all_incoming": [
+          "e",
+          "~ve",
+          "W+"
+        ]
+      },
+      {
+        "node": "L2",
+        "all_incoming": [
+          "vm",
+          "~mu",
+          "W-"
+        ]
+      },
+      {
+        "node": "F",
+        "all_incoming": [
+          "W-",
+          "W+",
+          "H",
+          "H"
+        ]
+      },
+      {
+        "node": "P1",
+        "all_incoming": [
+          "H",
+          "b",
+          "~b"
+        ]
+      },
+      {
+        "node": "P2",
+        "all_incoming": [
+          "H",
+          "b",
+          "~b"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CC_t",
+    "title": "t-channel vector exchange",
+    "current": "CC",
+    "description": "Amplitude factor κV². Two HVV vertices, outgoing Higgs momenta p₃,p₄.",
+    "cards": [
+      "CC_HH"
+    ],
+    "evidence": "Four-graph restricted unitary-gauge inventory supported by historical model audit; graph drawn from verified vertices, not a fresh MG run.",
+    "nodes": {
+      "L1": {
+        "x": 140,
+        "y": 78,
+        "external": false
+      },
+      "L2": {
+        "x": 140,
+        "y": 342,
+        "external": false
+      },
+      "ei": {
+        "x": 24,
+        "y": 78,
+        "external": true
+      },
+      "mi": {
+        "x": 24,
+        "y": 342,
+        "external": true
+      },
+      "eo": {
+        "x": 240,
+        "y": 23,
+        "external": true
+      },
+      "mo": {
+        "x": 240,
+        "y": 397,
+        "external": true
+      },
+      "F1": {
+        "x": 335,
+        "y": 125,
+        "external": false
+      },
+      "F2": {
+        "x": 335,
+        "y": 295,
+        "external": false
+      },
+      "P1": {
+        "x": 540,
+        "y": 125,
+        "external": false
+      },
+      "P1f": {
+        "x": 680,
+        "y": 102,
+        "external": true
+      },
+      "P1af": {
+        "x": 680,
+        "y": 148,
+        "external": true
+      },
+      "P2": {
+        "x": 540,
+        "y": 295,
+        "external": false
+      },
+      "P2f": {
+        "x": 680,
+        "y": 272,
+        "external": true
+      },
+      "P2af": {
+        "x": 680,
+        "y": 318,
+        "external": true
+      }
+    },
+    "edges": [
+      {
+        "a": "ei",
+        "b": "L1",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L2",
+        "b": "mi",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "eo",
+        "field": "ve",
+        "label": "νₑ",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "mo",
+        "b": "L2",
+        "field": "vm",
+        "label": "ν̄μ",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "F1",
+        "field": "W-",
+        "label": "W⁻",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "L2",
+        "b": "F2",
+        "field": "W+",
+        "label": "W⁺",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "F1",
+        "b": "F2",
+        "field": "W-",
+        "label": "W⁻",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "F1",
+        "b": "P1",
+        "field": "H",
+        "label": "H (p₃)",
+        "optional": false,
+        "kind": "scalar"
+      },
+      {
+        "a": "P1",
+        "b": "P1f",
+        "field": "b",
+        "label": "b",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "P1af",
+        "b": "P1",
+        "field": "b",
+        "label": "b̄",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "F2",
+        "b": "P2",
+        "field": "H",
+        "label": "H (p₄)",
+        "optional": false,
+        "kind": "scalar"
+      },
+      {
+        "a": "P2",
+        "b": "P2f",
+        "field": "b",
+        "label": "b",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "P2af",
+        "b": "P2",
+        "field": "b",
+        "label": "b̄",
+        "optional": true,
+        "kind": "fermion"
+      }
+    ],
+    "parents": [
+      {
+        "node": "P1",
+        "label": "H (p₃)",
+        "optional": true
+      },
+      {
+        "node": "P2",
+        "label": "H (p₄)",
+        "optional": true
+      }
+    ],
+    "vertices": [
+      {
+        "node": "L1",
+        "all_incoming": [
+          "e",
+          "~ve",
+          "W+"
+        ]
+      },
+      {
+        "node": "L2",
+        "all_incoming": [
+          "vm",
+          "~mu",
+          "W-"
+        ]
+      },
+      {
+        "node": "F1",
+        "all_incoming": [
+          "W-",
+          "W+",
+          "H"
+        ]
+      },
+      {
+        "node": "F2",
+        "all_incoming": [
+          "W+",
+          "W-",
+          "H"
+        ]
+      },
+      {
+        "node": "P1",
+        "all_incoming": [
+          "H",
+          "b",
+          "~b"
+        ]
+      },
+      {
+        "node": "P2",
+        "all_incoming": [
+          "H",
+          "b",
+          "~b"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CC_u",
+    "title": "u-channel vector exchange",
+    "current": "CC",
+    "description": "Amplitude factor κV². Interchange of outgoing identical Higgs momenta.",
+    "cards": [
+      "CC_HH"
+    ],
+    "evidence": "Four-graph restricted unitary-gauge inventory supported by historical model audit; graph drawn from verified vertices, not a fresh MG run.",
+    "nodes": {
+      "L1": {
+        "x": 140,
+        "y": 78,
+        "external": false
+      },
+      "L2": {
+        "x": 140,
+        "y": 342,
+        "external": false
+      },
+      "ei": {
+        "x": 24,
+        "y": 78,
+        "external": true
+      },
+      "mi": {
+        "x": 24,
+        "y": 342,
+        "external": true
+      },
+      "eo": {
+        "x": 240,
+        "y": 23,
+        "external": true
+      },
+      "mo": {
+        "x": 240,
+        "y": 397,
+        "external": true
+      },
+      "F1": {
+        "x": 335,
+        "y": 125,
+        "external": false
+      },
+      "F2": {
+        "x": 335,
+        "y": 295,
+        "external": false
+      },
+      "P1": {
+        "x": 540,
+        "y": 125,
+        "external": false
+      },
+      "P1f": {
+        "x": 680,
+        "y": 102,
+        "external": true
+      },
+      "P1af": {
+        "x": 680,
+        "y": 148,
+        "external": true
+      },
+      "P2": {
+        "x": 540,
+        "y": 295,
+        "external": false
+      },
+      "P2f": {
+        "x": 680,
+        "y": 272,
+        "external": true
+      },
+      "P2af": {
+        "x": 680,
+        "y": 318,
+        "external": true
+      }
+    },
+    "edges": [
+      {
+        "a": "ei",
+        "b": "L1",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L2",
+        "b": "mi",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "eo",
+        "field": "ve",
+        "label": "νₑ",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "mo",
+        "b": "L2",
+        "field": "vm",
+        "label": "ν̄μ",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "F1",
+        "field": "W-",
+        "label": "W⁻",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "L2",
+        "b": "F2",
+        "field": "W+",
+        "label": "W⁺",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "F1",
+        "b": "F2",
+        "field": "W-",
+        "label": "W⁻",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "F1",
+        "b": "P1",
+        "field": "H",
+        "label": "H (p₄)",
+        "optional": false,
+        "kind": "scalar"
+      },
+      {
+        "a": "P1",
+        "b": "P1f",
+        "field": "b",
+        "label": "b",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "P1af",
+        "b": "P1",
+        "field": "b",
+        "label": "b̄",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "F2",
+        "b": "P2",
+        "field": "H",
+        "label": "H (p₃)",
+        "optional": false,
+        "kind": "scalar"
+      },
+      {
+        "a": "P2",
+        "b": "P2f",
+        "field": "b",
+        "label": "b",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "P2af",
+        "b": "P2",
+        "field": "b",
+        "label": "b̄",
+        "optional": true,
+        "kind": "fermion"
+      }
+    ],
+    "parents": [
+      {
+        "node": "P1",
+        "label": "H (p₄)",
+        "optional": true
+      },
+      {
+        "node": "P2",
+        "label": "H (p₃)",
+        "optional": true
+      }
+    ],
+    "vertices": [
+      {
+        "node": "L1",
+        "all_incoming": [
+          "e",
+          "~ve",
+          "W+"
+        ]
+      },
+      {
+        "node": "L2",
+        "all_incoming": [
+          "vm",
+          "~mu",
+          "W-"
+        ]
+      },
+      {
+        "node": "F1",
+        "all_incoming": [
+          "W-",
+          "W+",
+          "H"
+        ]
+      },
+      {
+        "node": "F2",
+        "all_incoming": [
+          "W+",
+          "W-",
+          "H"
+        ]
+      },
+      {
+        "node": "P1",
+        "all_incoming": [
+          "H",
+          "b",
+          "~b"
+        ]
+      },
+      {
+        "node": "P2",
+        "all_incoming": [
+          "H",
+          "b",
+          "~b"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NC_s",
+    "title": "Trilinear H* → HH",
+    "current": "NC",
+    "description": "Amplitude factor κV κ₃. Off-shell H subsequently produces two Higgs bosons.",
+    "cards": [
+      "NV01/NV02"
+    ],
+    "evidence": "Four corresponding restricted ZZ-fusion topologies; not an exhaustive native sm-full NC HH inventory.",
+    "nodes": {
+      "L1": {
+        "x": 140,
+        "y": 78,
+        "external": false
+      },
+      "L2": {
+        "x": 140,
+        "y": 342,
+        "external": false
+      },
+      "ei": {
+        "x": 24,
+        "y": 78,
+        "external": true
+      },
+      "mi": {
+        "x": 24,
+        "y": 342,
+        "external": true
+      },
+      "eo": {
+        "x": 240,
+        "y": 23,
+        "external": true
+      },
+      "mo": {
+        "x": 240,
+        "y": 397,
+        "external": true
+      },
+      "F": {
+        "x": 300,
+        "y": 210,
+        "external": false
+      },
+      "Hstar": {
+        "x": 420,
+        "y": 210,
+        "external": false
+      },
+      "P1": {
+        "x": 540,
+        "y": 130,
+        "external": false
+      },
+      "P1f": {
+        "x": 680,
+        "y": 107,
+        "external": true
+      },
+      "P1af": {
+        "x": 680,
+        "y": 153,
+        "external": true
+      },
+      "P2": {
+        "x": 540,
+        "y": 290,
+        "external": false
+      },
+      "P2f": {
+        "x": 680,
+        "y": 267,
+        "external": true
+      },
+      "P2af": {
+        "x": 680,
+        "y": 313,
+        "external": true
+      }
+    },
+    "edges": [
+      {
+        "a": "ei",
+        "b": "L1",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L2",
+        "b": "mi",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "eo",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "mo",
+        "b": "L2",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "F",
+        "field": "Z",
+        "label": "Z",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "L2",
+        "b": "F",
+        "field": "Z",
+        "label": "Z",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "F",
+        "b": "Hstar",
+        "field": "H",
+        "label": "H*",
+        "optional": false,
+        "kind": "scalar"
+      },
+      {
+        "a": "Hstar",
+        "b": "P1",
+        "field": "H",
+        "label": "H (p₃)",
+        "optional": false,
+        "kind": "scalar"
+      },
+      {
+        "a": "P1",
+        "b": "P1f",
+        "field": "b",
+        "label": "b",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "P1af",
+        "b": "P1",
+        "field": "b",
+        "label": "b̄",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "Hstar",
+        "b": "P2",
+        "field": "H",
+        "label": "H (p₄)",
+        "optional": false,
+        "kind": "scalar"
+      },
+      {
+        "a": "P2",
+        "b": "P2f",
+        "field": "b",
+        "label": "b",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "P2af",
+        "b": "P2",
+        "field": "b",
+        "label": "b̄",
+        "optional": true,
+        "kind": "fermion"
+      }
+    ],
+    "parents": [
+      {
+        "node": "P1",
+        "label": "H (p₃)",
+        "optional": true
+      },
+      {
+        "node": "P2",
+        "label": "H (p₄)",
+        "optional": true
+      }
+    ],
+    "vertices": [
+      {
+        "node": "L1",
+        "all_incoming": [
+          "e",
+          "~e",
+          "Z"
+        ]
+      },
+      {
+        "node": "L2",
+        "all_incoming": [
+          "mu",
+          "~mu",
+          "Z"
+        ]
+      },
+      {
+        "node": "F",
+        "all_incoming": [
+          "Z",
+          "Z",
+          "H"
+        ]
+      },
+      {
+        "node": "Hstar",
+        "all_incoming": [
+          "H",
+          "H",
+          "H"
+        ]
+      },
+      {
+        "node": "P1",
+        "all_incoming": [
+          "H",
+          "b",
+          "~b"
+        ]
+      },
+      {
+        "node": "P2",
+        "all_incoming": [
+          "H",
+          "b",
+          "~b"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NC_q",
+    "title": "Quartic VVHH",
+    "current": "NC",
+    "description": "Amplitude factor κ₂V. Contact interaction remains at κ₃=0.",
+    "cards": [
+      "NV01/NV02"
+    ],
+    "evidence": "Four corresponding restricted ZZ-fusion topologies; not an exhaustive native sm-full NC HH inventory.",
+    "nodes": {
+      "L1": {
+        "x": 140,
+        "y": 78,
+        "external": false
+      },
+      "L2": {
+        "x": 140,
+        "y": 342,
+        "external": false
+      },
+      "ei": {
+        "x": 24,
+        "y": 78,
+        "external": true
+      },
+      "mi": {
+        "x": 24,
+        "y": 342,
+        "external": true
+      },
+      "eo": {
+        "x": 240,
+        "y": 23,
+        "external": true
+      },
+      "mo": {
+        "x": 240,
+        "y": 397,
+        "external": true
+      },
+      "F": {
+        "x": 350,
+        "y": 210,
+        "external": false
+      },
+      "P1": {
+        "x": 540,
+        "y": 130,
+        "external": false
+      },
+      "P1f": {
+        "x": 680,
+        "y": 107,
+        "external": true
+      },
+      "P1af": {
+        "x": 680,
+        "y": 153,
+        "external": true
+      },
+      "P2": {
+        "x": 540,
+        "y": 290,
+        "external": false
+      },
+      "P2f": {
+        "x": 680,
+        "y": 267,
+        "external": true
+      },
+      "P2af": {
+        "x": 680,
+        "y": 313,
+        "external": true
+      }
+    },
+    "edges": [
+      {
+        "a": "ei",
+        "b": "L1",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L2",
+        "b": "mi",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "eo",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "mo",
+        "b": "L2",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "F",
+        "field": "Z",
+        "label": "Z",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "L2",
+        "b": "F",
+        "field": "Z",
+        "label": "Z",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "F",
+        "b": "P1",
+        "field": "H",
+        "label": "H (p₃)",
+        "optional": false,
+        "kind": "scalar"
+      },
+      {
+        "a": "P1",
+        "b": "P1f",
+        "field": "b",
+        "label": "b",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "P1af",
+        "b": "P1",
+        "field": "b",
+        "label": "b̄",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "F",
+        "b": "P2",
+        "field": "H",
+        "label": "H (p₄)",
+        "optional": false,
+        "kind": "scalar"
+      },
+      {
+        "a": "P2",
+        "b": "P2f",
+        "field": "b",
+        "label": "b",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "P2af",
+        "b": "P2",
+        "field": "b",
+        "label": "b̄",
+        "optional": true,
+        "kind": "fermion"
+      }
+    ],
+    "parents": [
+      {
+        "node": "P1",
+        "label": "H (p₃)",
+        "optional": true
+      },
+      {
+        "node": "P2",
+        "label": "H (p₄)",
+        "optional": true
+      }
+    ],
+    "vertices": [
+      {
+        "node": "L1",
+        "all_incoming": [
+          "e",
+          "~e",
+          "Z"
+        ]
+      },
+      {
+        "node": "L2",
+        "all_incoming": [
+          "mu",
+          "~mu",
+          "Z"
+        ]
+      },
+      {
+        "node": "F",
+        "all_incoming": [
+          "Z",
+          "Z",
+          "H",
+          "H"
+        ]
+      },
+      {
+        "node": "P1",
+        "all_incoming": [
+          "H",
+          "b",
+          "~b"
+        ]
+      },
+      {
+        "node": "P2",
+        "all_incoming": [
+          "H",
+          "b",
+          "~b"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NC_t",
+    "title": "t-channel vector exchange",
+    "current": "NC",
+    "description": "Amplitude factor κV². Two HVV vertices, outgoing Higgs momenta p₃,p₄.",
+    "cards": [
+      "NV01/NV02"
+    ],
+    "evidence": "Four corresponding restricted ZZ-fusion topologies; not an exhaustive native sm-full NC HH inventory.",
+    "nodes": {
+      "L1": {
+        "x": 140,
+        "y": 78,
+        "external": false
+      },
+      "L2": {
+        "x": 140,
+        "y": 342,
+        "external": false
+      },
+      "ei": {
+        "x": 24,
+        "y": 78,
+        "external": true
+      },
+      "mi": {
+        "x": 24,
+        "y": 342,
+        "external": true
+      },
+      "eo": {
+        "x": 240,
+        "y": 23,
+        "external": true
+      },
+      "mo": {
+        "x": 240,
+        "y": 397,
+        "external": true
+      },
+      "F1": {
+        "x": 335,
+        "y": 125,
+        "external": false
+      },
+      "F2": {
+        "x": 335,
+        "y": 295,
+        "external": false
+      },
+      "P1": {
+        "x": 540,
+        "y": 125,
+        "external": false
+      },
+      "P1f": {
+        "x": 680,
+        "y": 102,
+        "external": true
+      },
+      "P1af": {
+        "x": 680,
+        "y": 148,
+        "external": true
+      },
+      "P2": {
+        "x": 540,
+        "y": 295,
+        "external": false
+      },
+      "P2f": {
+        "x": 680,
+        "y": 272,
+        "external": true
+      },
+      "P2af": {
+        "x": 680,
+        "y": 318,
+        "external": true
+      }
+    },
+    "edges": [
+      {
+        "a": "ei",
+        "b": "L1",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L2",
+        "b": "mi",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "eo",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "mo",
+        "b": "L2",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "F1",
+        "field": "Z",
+        "label": "Z",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "L2",
+        "b": "F2",
+        "field": "Z",
+        "label": "Z",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "F1",
+        "b": "F2",
+        "field": "Z",
+        "label": "Z",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "F1",
+        "b": "P1",
+        "field": "H",
+        "label": "H (p₃)",
+        "optional": false,
+        "kind": "scalar"
+      },
+      {
+        "a": "P1",
+        "b": "P1f",
+        "field": "b",
+        "label": "b",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "P1af",
+        "b": "P1",
+        "field": "b",
+        "label": "b̄",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "F2",
+        "b": "P2",
+        "field": "H",
+        "label": "H (p₄)",
+        "optional": false,
+        "kind": "scalar"
+      },
+      {
+        "a": "P2",
+        "b": "P2f",
+        "field": "b",
+        "label": "b",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "P2af",
+        "b": "P2",
+        "field": "b",
+        "label": "b̄",
+        "optional": true,
+        "kind": "fermion"
+      }
+    ],
+    "parents": [
+      {
+        "node": "P1",
+        "label": "H (p₃)",
+        "optional": true
+      },
+      {
+        "node": "P2",
+        "label": "H (p₄)",
+        "optional": true
+      }
+    ],
+    "vertices": [
+      {
+        "node": "L1",
+        "all_incoming": [
+          "e",
+          "~e",
+          "Z"
+        ]
+      },
+      {
+        "node": "L2",
+        "all_incoming": [
+          "mu",
+          "~mu",
+          "Z"
+        ]
+      },
+      {
+        "node": "F1",
+        "all_incoming": [
+          "Z",
+          "Z",
+          "H"
+        ]
+      },
+      {
+        "node": "F2",
+        "all_incoming": [
+          "Z",
+          "Z",
+          "H"
+        ]
+      },
+      {
+        "node": "P1",
+        "all_incoming": [
+          "H",
+          "b",
+          "~b"
+        ]
+      },
+      {
+        "node": "P2",
+        "all_incoming": [
+          "H",
+          "b",
+          "~b"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NC_u",
+    "title": "u-channel vector exchange",
+    "current": "NC",
+    "description": "Amplitude factor κV². Interchange of outgoing identical Higgs momenta.",
+    "cards": [
+      "NV01/NV02"
+    ],
+    "evidence": "Four corresponding restricted ZZ-fusion topologies; not an exhaustive native sm-full NC HH inventory.",
+    "nodes": {
+      "L1": {
+        "x": 140,
+        "y": 78,
+        "external": false
+      },
+      "L2": {
+        "x": 140,
+        "y": 342,
+        "external": false
+      },
+      "ei": {
+        "x": 24,
+        "y": 78,
+        "external": true
+      },
+      "mi": {
+        "x": 24,
+        "y": 342,
+        "external": true
+      },
+      "eo": {
+        "x": 240,
+        "y": 23,
+        "external": true
+      },
+      "mo": {
+        "x": 240,
+        "y": 397,
+        "external": true
+      },
+      "F1": {
+        "x": 335,
+        "y": 125,
+        "external": false
+      },
+      "F2": {
+        "x": 335,
+        "y": 295,
+        "external": false
+      },
+      "P1": {
+        "x": 540,
+        "y": 125,
+        "external": false
+      },
+      "P1f": {
+        "x": 680,
+        "y": 102,
+        "external": true
+      },
+      "P1af": {
+        "x": 680,
+        "y": 148,
+        "external": true
+      },
+      "P2": {
+        "x": 540,
+        "y": 295,
+        "external": false
+      },
+      "P2f": {
+        "x": 680,
+        "y": 272,
+        "external": true
+      },
+      "P2af": {
+        "x": 680,
+        "y": 318,
+        "external": true
+      }
+    },
+    "edges": [
+      {
+        "a": "ei",
+        "b": "L1",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L2",
+        "b": "mi",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "eo",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "mo",
+        "b": "L2",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "F1",
+        "field": "Z",
+        "label": "Z",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "L2",
+        "b": "F2",
+        "field": "Z",
+        "label": "Z",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "F1",
+        "b": "F2",
+        "field": "Z",
+        "label": "Z",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "F1",
+        "b": "P1",
+        "field": "H",
+        "label": "H (p₄)",
+        "optional": false,
+        "kind": "scalar"
+      },
+      {
+        "a": "P1",
+        "b": "P1f",
+        "field": "b",
+        "label": "b",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "P1af",
+        "b": "P1",
+        "field": "b",
+        "label": "b̄",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "F2",
+        "b": "P2",
+        "field": "H",
+        "label": "H (p₃)",
+        "optional": false,
+        "kind": "scalar"
+      },
+      {
+        "a": "P2",
+        "b": "P2f",
+        "field": "b",
+        "label": "b",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "P2af",
+        "b": "P2",
+        "field": "b",
+        "label": "b̄",
+        "optional": true,
+        "kind": "fermion"
+      }
+    ],
+    "parents": [
+      {
+        "node": "P1",
+        "label": "H (p₄)",
+        "optional": true
+      },
+      {
+        "node": "P2",
+        "label": "H (p₃)",
+        "optional": true
+      }
+    ],
+    "vertices": [
+      {
+        "node": "L1",
+        "all_incoming": [
+          "e",
+          "~e",
+          "Z"
+        ]
+      },
+      {
+        "node": "L2",
+        "all_incoming": [
+          "mu",
+          "~mu",
+          "Z"
+        ]
+      },
+      {
+        "node": "F1",
+        "all_incoming": [
+          "Z",
+          "Z",
+          "H"
+        ]
+      },
+      {
+        "node": "F2",
+        "all_incoming": [
+          "Z",
+          "Z",
+          "H"
+        ]
+      },
+      {
+        "node": "P1",
+        "all_incoming": [
+          "H",
+          "b",
+          "~b"
+        ]
+      },
+      {
+        "node": "P2",
+        "all_incoming": [
+          "H",
+          "b",
+          "~b"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CC_EW",
+    "title": "EW — fermion-line radiation",
+    "current": "CC",
+    "description": "Allowed fermion-exchange kernel followed by neutral-boson splitting. Illustrates continuum enhancement; not a separate gauge-invariant numerical rate.",
+    "cards": [
+      "A01",
+      "A02"
+    ],
+    "evidence": "Representative allowed tree topology; not exhaustive or exclusive",
+    "nodes": {
+      "L1": {
+        "x": 140,
+        "y": 78,
+        "external": false
+      },
+      "L2": {
+        "x": 140,
+        "y": 342,
+        "external": false
+      },
+      "ei": {
+        "x": 24,
+        "y": 78,
+        "external": true
+      },
+      "mi": {
+        "x": 24,
+        "y": 342,
+        "external": true
+      },
+      "eo": {
+        "x": 240,
+        "y": 23,
+        "external": true
+      },
+      "mo": {
+        "x": 240,
+        "y": 397,
+        "external": true
+      },
+      "F1": {
+        "x": 310,
+        "y": 118,
+        "external": false
+      },
+      "F2": {
+        "x": 310,
+        "y": 310,
+        "external": false
+      },
+      "rad": {
+        "x": 430,
+        "y": 118,
+        "external": false
+      },
+      "bext": {
+        "x": 680,
+        "y": 76,
+        "external": true
+      },
+      "abext": {
+        "x": 680,
+        "y": 354,
+        "external": true
+      },
+      "split": {
+        "x": 545,
+        "y": 223,
+        "external": false
+      },
+      "splitf": {
+        "x": 680,
+        "y": 200,
+        "external": true
+      },
+      "splitaf": {
+        "x": 680,
+        "y": 246,
+        "external": true
+      }
+    },
+    "edges": [
+      {
+        "a": "ei",
+        "b": "L1",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L2",
+        "b": "mi",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "eo",
+        "field": "ve",
+        "label": "νₑ",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "mo",
+        "b": "L2",
+        "field": "vm",
+        "label": "ν̄μ",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "F1",
+        "field": "W-",
+        "label": "W⁻",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "L2",
+        "b": "F2",
+        "field": "W+",
+        "label": "W⁺",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "F2",
+        "b": "F1",
+        "field": "t",
+        "label": "t",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "F1",
+        "b": "rad",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "rad",
+        "b": "bext",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "abext",
+        "b": "F2",
+        "field": "b",
+        "label": "b̄",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "rad",
+        "b": "split",
+        "field": "ph",
+        "label": "γ*",
+        "optional": false,
+        "kind": "photon"
+      },
+      {
+        "a": "split",
+        "b": "splitf",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "splitaf",
+        "b": "split",
+        "field": "b",
+        "label": "b̄",
+        "optional": false,
+        "kind": "fermion"
+      }
+    ],
+    "parents": [],
+    "vertices": [
+      {
+        "node": "L1",
+        "all_incoming": [
+          "e",
+          "~ve",
+          "W+"
+        ]
+      },
+      {
+        "node": "L2",
+        "all_incoming": [
+          "vm",
+          "~mu",
+          "W-"
+        ]
+      },
+      {
+        "node": "F1",
+        "all_incoming": [
+          "W-",
+          "t",
+          "~b"
+        ]
+      },
+      {
+        "node": "F2",
+        "all_incoming": [
+          "W+",
+          "b",
+          "~t"
+        ]
+      },
+      {
+        "node": "rad",
+        "all_incoming": [
+          "b",
+          "~b",
+          "ph"
+        ]
+      },
+      {
+        "node": "split",
+        "all_incoming": [
+          "ph",
+          "b",
+          "~b"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CC_EW-Z",
+    "title": "EW-Z — fermion-line radiation",
+    "current": "CC",
+    "description": "Allowed fermion-exchange kernel followed by neutral-boson splitting. Illustrates continuum enhancement; not a separate gauge-invariant numerical rate.",
+    "cards": [
+      "A01",
+      "A02"
+    ],
+    "evidence": "Representative allowed tree topology; not exhaustive or exclusive",
+    "nodes": {
+      "L1": {
+        "x": 140,
+        "y": 78,
+        "external": false
+      },
+      "L2": {
+        "x": 140,
+        "y": 342,
+        "external": false
+      },
+      "ei": {
+        "x": 24,
+        "y": 78,
+        "external": true
+      },
+      "mi": {
+        "x": 24,
+        "y": 342,
+        "external": true
+      },
+      "eo": {
+        "x": 240,
+        "y": 23,
+        "external": true
+      },
+      "mo": {
+        "x": 240,
+        "y": 397,
+        "external": true
+      },
+      "F1": {
+        "x": 310,
+        "y": 118,
+        "external": false
+      },
+      "F2": {
+        "x": 310,
+        "y": 310,
+        "external": false
+      },
+      "rad": {
+        "x": 430,
+        "y": 118,
+        "external": false
+      },
+      "bext": {
+        "x": 680,
+        "y": 76,
+        "external": true
+      },
+      "abext": {
+        "x": 680,
+        "y": 354,
+        "external": true
+      },
+      "split": {
+        "x": 545,
+        "y": 223,
+        "external": false
+      },
+      "splitf": {
+        "x": 680,
+        "y": 200,
+        "external": true
+      },
+      "splitaf": {
+        "x": 680,
+        "y": 246,
+        "external": true
+      }
+    },
+    "edges": [
+      {
+        "a": "ei",
+        "b": "L1",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L2",
+        "b": "mi",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "eo",
+        "field": "ve",
+        "label": "νₑ",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "mo",
+        "b": "L2",
+        "field": "vm",
+        "label": "ν̄μ",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "F1",
+        "field": "W-",
+        "label": "W⁻",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "L2",
+        "b": "F2",
+        "field": "W+",
+        "label": "W⁺",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "F2",
+        "b": "F1",
+        "field": "t",
+        "label": "t",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "F1",
+        "b": "rad",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "rad",
+        "b": "bext",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "abext",
+        "b": "F2",
+        "field": "b",
+        "label": "b̄",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "rad",
+        "b": "split",
+        "field": "Z",
+        "label": "Z*",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "split",
+        "b": "splitf",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "splitaf",
+        "b": "split",
+        "field": "b",
+        "label": "b̄",
+        "optional": false,
+        "kind": "fermion"
+      }
+    ],
+    "parents": [],
+    "vertices": [
+      {
+        "node": "L1",
+        "all_incoming": [
+          "e",
+          "~ve",
+          "W+"
+        ]
+      },
+      {
+        "node": "L2",
+        "all_incoming": [
+          "vm",
+          "~mu",
+          "W-"
+        ]
+      },
+      {
+        "node": "F1",
+        "all_incoming": [
+          "W-",
+          "t",
+          "~b"
+        ]
+      },
+      {
+        "node": "F2",
+        "all_incoming": [
+          "W+",
+          "b",
+          "~t"
+        ]
+      },
+      {
+        "node": "rad",
+        "all_incoming": [
+          "b",
+          "~b",
+          "Z"
+        ]
+      },
+      {
+        "node": "split",
+        "all_incoming": [
+          "Z",
+          "b",
+          "~b"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CC_QCD",
+    "title": "QCD — fermion-line radiation",
+    "current": "CC",
+    "description": "Allowed fermion-exchange kernel followed by gluon splitting. Illustrates continuum enhancement; not a separate gauge-invariant numerical rate.",
+    "cards": [
+      "A01",
+      "A03"
+    ],
+    "evidence": "Representative allowed tree topology; not exhaustive or exclusive",
+    "nodes": {
+      "L1": {
+        "x": 140,
+        "y": 78,
+        "external": false
+      },
+      "L2": {
+        "x": 140,
+        "y": 342,
+        "external": false
+      },
+      "ei": {
+        "x": 24,
+        "y": 78,
+        "external": true
+      },
+      "mi": {
+        "x": 24,
+        "y": 342,
+        "external": true
+      },
+      "eo": {
+        "x": 240,
+        "y": 23,
+        "external": true
+      },
+      "mo": {
+        "x": 240,
+        "y": 397,
+        "external": true
+      },
+      "F1": {
+        "x": 310,
+        "y": 118,
+        "external": false
+      },
+      "F2": {
+        "x": 310,
+        "y": 310,
+        "external": false
+      },
+      "rad": {
+        "x": 430,
+        "y": 118,
+        "external": false
+      },
+      "bext": {
+        "x": 680,
+        "y": 76,
+        "external": true
+      },
+      "abext": {
+        "x": 680,
+        "y": 354,
+        "external": true
+      },
+      "split": {
+        "x": 545,
+        "y": 223,
+        "external": false
+      },
+      "splitf": {
+        "x": 680,
+        "y": 200,
+        "external": true
+      },
+      "splitaf": {
+        "x": 680,
+        "y": 246,
+        "external": true
+      }
+    },
+    "edges": [
+      {
+        "a": "ei",
+        "b": "L1",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L2",
+        "b": "mi",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "eo",
+        "field": "ve",
+        "label": "νₑ",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "mo",
+        "b": "L2",
+        "field": "vm",
+        "label": "ν̄μ",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "F1",
+        "field": "W-",
+        "label": "W⁻",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "L2",
+        "b": "F2",
+        "field": "W+",
+        "label": "W⁺",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "F2",
+        "b": "F1",
+        "field": "t",
+        "label": "t",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "F1",
+        "b": "rad",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "rad",
+        "b": "bext",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "abext",
+        "b": "F2",
+        "field": "b",
+        "label": "b̄",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "rad",
+        "b": "split",
+        "field": "g",
+        "label": "g*",
+        "optional": false,
+        "kind": "gluon"
+      },
+      {
+        "a": "split",
+        "b": "splitf",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "splitaf",
+        "b": "split",
+        "field": "b",
+        "label": "b̄",
+        "optional": false,
+        "kind": "fermion"
+      }
+    ],
+    "parents": [],
+    "vertices": [
+      {
+        "node": "L1",
+        "all_incoming": [
+          "e",
+          "~ve",
+          "W+"
+        ]
+      },
+      {
+        "node": "L2",
+        "all_incoming": [
+          "vm",
+          "~mu",
+          "W-"
+        ]
+      },
+      {
+        "node": "F1",
+        "all_incoming": [
+          "W-",
+          "t",
+          "~b"
+        ]
+      },
+      {
+        "node": "F2",
+        "all_incoming": [
+          "W+",
+          "b",
+          "~t"
+        ]
+      },
+      {
+        "node": "rad",
+        "all_incoming": [
+          "b",
+          "~b",
+          "g"
+        ]
+      },
+      {
+        "node": "split",
+        "all_incoming": [
+          "g",
+          "b",
+          "~b"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NC_γγ",
+    "title": "γγ — fermion-line radiation",
+    "current": "NC",
+    "description": "Allowed fermion-exchange kernel followed by neutral-boson splitting. Illustrates continuum enhancement; not a separate gauge-invariant numerical rate.",
+    "cards": [
+      "N01",
+      "N02"
+    ],
+    "evidence": "Representative allowed tree topology; not exhaustive or exclusive",
+    "nodes": {
+      "L1": {
+        "x": 140,
+        "y": 78,
+        "external": false
+      },
+      "L2": {
+        "x": 140,
+        "y": 342,
+        "external": false
+      },
+      "ei": {
+        "x": 24,
+        "y": 78,
+        "external": true
+      },
+      "mi": {
+        "x": 24,
+        "y": 342,
+        "external": true
+      },
+      "eo": {
+        "x": 240,
+        "y": 23,
+        "external": true
+      },
+      "mo": {
+        "x": 240,
+        "y": 397,
+        "external": true
+      },
+      "F1": {
+        "x": 310,
+        "y": 118,
+        "external": false
+      },
+      "F2": {
+        "x": 310,
+        "y": 310,
+        "external": false
+      },
+      "rad": {
+        "x": 430,
+        "y": 118,
+        "external": false
+      },
+      "bext": {
+        "x": 680,
+        "y": 76,
+        "external": true
+      },
+      "abext": {
+        "x": 680,
+        "y": 354,
+        "external": true
+      },
+      "split": {
+        "x": 545,
+        "y": 223,
+        "external": false
+      },
+      "splitf": {
+        "x": 680,
+        "y": 200,
+        "external": true
+      },
+      "splitaf": {
+        "x": 680,
+        "y": 246,
+        "external": true
+      }
+    },
+    "edges": [
+      {
+        "a": "ei",
+        "b": "L1",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L2",
+        "b": "mi",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "eo",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "mo",
+        "b": "L2",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "F1",
+        "field": "ph",
+        "label": "γ",
+        "optional": false,
+        "kind": "photon"
+      },
+      {
+        "a": "L2",
+        "b": "F2",
+        "field": "ph",
+        "label": "γ",
+        "optional": false,
+        "kind": "photon"
+      },
+      {
+        "a": "F2",
+        "b": "F1",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "F1",
+        "b": "rad",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "rad",
+        "b": "bext",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "abext",
+        "b": "F2",
+        "field": "b",
+        "label": "b̄",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "rad",
+        "b": "split",
+        "field": "ph",
+        "label": "γ*",
+        "optional": false,
+        "kind": "photon"
+      },
+      {
+        "a": "split",
+        "b": "splitf",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "splitaf",
+        "b": "split",
+        "field": "b",
+        "label": "b̄",
+        "optional": false,
+        "kind": "fermion"
+      }
+    ],
+    "parents": [],
+    "vertices": [
+      {
+        "node": "L1",
+        "all_incoming": [
+          "e",
+          "~e",
+          "ph"
+        ]
+      },
+      {
+        "node": "L2",
+        "all_incoming": [
+          "mu",
+          "~mu",
+          "ph"
+        ]
+      },
+      {
+        "node": "F1",
+        "all_incoming": [
+          "ph",
+          "b",
+          "~b"
+        ]
+      },
+      {
+        "node": "F2",
+        "all_incoming": [
+          "ph",
+          "b",
+          "~b"
+        ]
+      },
+      {
+        "node": "rad",
+        "all_incoming": [
+          "b",
+          "~b",
+          "ph"
+        ]
+      },
+      {
+        "node": "split",
+        "all_incoming": [
+          "ph",
+          "b",
+          "~b"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NC_γZ",
+    "title": "γZ — fermion-line radiation",
+    "current": "NC",
+    "description": "Allowed fermion-exchange kernel followed by neutral-boson splitting. Illustrates continuum enhancement; not a separate gauge-invariant numerical rate.",
+    "cards": [
+      "N01",
+      "N02"
+    ],
+    "evidence": "Representative allowed tree topology; not exhaustive or exclusive",
+    "nodes": {
+      "L1": {
+        "x": 140,
+        "y": 78,
+        "external": false
+      },
+      "L2": {
+        "x": 140,
+        "y": 342,
+        "external": false
+      },
+      "ei": {
+        "x": 24,
+        "y": 78,
+        "external": true
+      },
+      "mi": {
+        "x": 24,
+        "y": 342,
+        "external": true
+      },
+      "eo": {
+        "x": 240,
+        "y": 23,
+        "external": true
+      },
+      "mo": {
+        "x": 240,
+        "y": 397,
+        "external": true
+      },
+      "F1": {
+        "x": 310,
+        "y": 118,
+        "external": false
+      },
+      "F2": {
+        "x": 310,
+        "y": 310,
+        "external": false
+      },
+      "rad": {
+        "x": 430,
+        "y": 118,
+        "external": false
+      },
+      "bext": {
+        "x": 680,
+        "y": 76,
+        "external": true
+      },
+      "abext": {
+        "x": 680,
+        "y": 354,
+        "external": true
+      },
+      "split": {
+        "x": 545,
+        "y": 223,
+        "external": false
+      },
+      "splitf": {
+        "x": 680,
+        "y": 200,
+        "external": true
+      },
+      "splitaf": {
+        "x": 680,
+        "y": 246,
+        "external": true
+      }
+    },
+    "edges": [
+      {
+        "a": "ei",
+        "b": "L1",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L2",
+        "b": "mi",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "eo",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "mo",
+        "b": "L2",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "F1",
+        "field": "ph",
+        "label": "γ",
+        "optional": false,
+        "kind": "photon"
+      },
+      {
+        "a": "L2",
+        "b": "F2",
+        "field": "Z",
+        "label": "Z",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "F2",
+        "b": "F1",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "F1",
+        "b": "rad",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "rad",
+        "b": "bext",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "abext",
+        "b": "F2",
+        "field": "b",
+        "label": "b̄",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "rad",
+        "b": "split",
+        "field": "ph",
+        "label": "γ*",
+        "optional": false,
+        "kind": "photon"
+      },
+      {
+        "a": "split",
+        "b": "splitf",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "splitaf",
+        "b": "split",
+        "field": "b",
+        "label": "b̄",
+        "optional": false,
+        "kind": "fermion"
+      }
+    ],
+    "parents": [],
+    "vertices": [
+      {
+        "node": "L1",
+        "all_incoming": [
+          "e",
+          "~e",
+          "ph"
+        ]
+      },
+      {
+        "node": "L2",
+        "all_incoming": [
+          "mu",
+          "~mu",
+          "Z"
+        ]
+      },
+      {
+        "node": "F1",
+        "all_incoming": [
+          "ph",
+          "b",
+          "~b"
+        ]
+      },
+      {
+        "node": "F2",
+        "all_incoming": [
+          "Z",
+          "b",
+          "~b"
+        ]
+      },
+      {
+        "node": "rad",
+        "all_incoming": [
+          "b",
+          "~b",
+          "ph"
+        ]
+      },
+      {
+        "node": "split",
+        "all_incoming": [
+          "ph",
+          "b",
+          "~b"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NC_Zγ",
+    "title": "Zγ — fermion-line radiation",
+    "current": "NC",
+    "description": "Allowed fermion-exchange kernel followed by neutral-boson splitting. Illustrates continuum enhancement; not a separate gauge-invariant numerical rate.",
+    "cards": [
+      "N01",
+      "N02"
+    ],
+    "evidence": "Representative allowed tree topology; not exhaustive or exclusive",
+    "nodes": {
+      "L1": {
+        "x": 140,
+        "y": 78,
+        "external": false
+      },
+      "L2": {
+        "x": 140,
+        "y": 342,
+        "external": false
+      },
+      "ei": {
+        "x": 24,
+        "y": 78,
+        "external": true
+      },
+      "mi": {
+        "x": 24,
+        "y": 342,
+        "external": true
+      },
+      "eo": {
+        "x": 240,
+        "y": 23,
+        "external": true
+      },
+      "mo": {
+        "x": 240,
+        "y": 397,
+        "external": true
+      },
+      "F1": {
+        "x": 310,
+        "y": 118,
+        "external": false
+      },
+      "F2": {
+        "x": 310,
+        "y": 310,
+        "external": false
+      },
+      "rad": {
+        "x": 430,
+        "y": 118,
+        "external": false
+      },
+      "bext": {
+        "x": 680,
+        "y": 76,
+        "external": true
+      },
+      "abext": {
+        "x": 680,
+        "y": 354,
+        "external": true
+      },
+      "split": {
+        "x": 545,
+        "y": 223,
+        "external": false
+      },
+      "splitf": {
+        "x": 680,
+        "y": 200,
+        "external": true
+      },
+      "splitaf": {
+        "x": 680,
+        "y": 246,
+        "external": true
+      }
+    },
+    "edges": [
+      {
+        "a": "ei",
+        "b": "L1",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L2",
+        "b": "mi",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "eo",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "mo",
+        "b": "L2",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "F1",
+        "field": "Z",
+        "label": "Z",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "L2",
+        "b": "F2",
+        "field": "ph",
+        "label": "γ",
+        "optional": false,
+        "kind": "photon"
+      },
+      {
+        "a": "F2",
+        "b": "F1",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "F1",
+        "b": "rad",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "rad",
+        "b": "bext",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "abext",
+        "b": "F2",
+        "field": "b",
+        "label": "b̄",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "rad",
+        "b": "split",
+        "field": "Z",
+        "label": "Z*",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "split",
+        "b": "splitf",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "splitaf",
+        "b": "split",
+        "field": "b",
+        "label": "b̄",
+        "optional": false,
+        "kind": "fermion"
+      }
+    ],
+    "parents": [],
+    "vertices": [
+      {
+        "node": "L1",
+        "all_incoming": [
+          "e",
+          "~e",
+          "Z"
+        ]
+      },
+      {
+        "node": "L2",
+        "all_incoming": [
+          "mu",
+          "~mu",
+          "ph"
+        ]
+      },
+      {
+        "node": "F1",
+        "all_incoming": [
+          "Z",
+          "b",
+          "~b"
+        ]
+      },
+      {
+        "node": "F2",
+        "all_incoming": [
+          "ph",
+          "b",
+          "~b"
+        ]
+      },
+      {
+        "node": "rad",
+        "all_incoming": [
+          "b",
+          "~b",
+          "Z"
+        ]
+      },
+      {
+        "node": "split",
+        "all_incoming": [
+          "Z",
+          "b",
+          "~b"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NC_ZZ continuum",
+    "title": "ZZ continuum — fermion-line radiation",
+    "current": "NC",
+    "description": "Allowed fermion-exchange kernel followed by neutral-boson splitting. Illustrates continuum enhancement; not a separate gauge-invariant numerical rate.",
+    "cards": [
+      "N01",
+      "N02"
+    ],
+    "evidence": "Representative allowed tree topology; not exhaustive or exclusive",
+    "nodes": {
+      "L1": {
+        "x": 140,
+        "y": 78,
+        "external": false
+      },
+      "L2": {
+        "x": 140,
+        "y": 342,
+        "external": false
+      },
+      "ei": {
+        "x": 24,
+        "y": 78,
+        "external": true
+      },
+      "mi": {
+        "x": 24,
+        "y": 342,
+        "external": true
+      },
+      "eo": {
+        "x": 240,
+        "y": 23,
+        "external": true
+      },
+      "mo": {
+        "x": 240,
+        "y": 397,
+        "external": true
+      },
+      "F1": {
+        "x": 310,
+        "y": 118,
+        "external": false
+      },
+      "F2": {
+        "x": 310,
+        "y": 310,
+        "external": false
+      },
+      "rad": {
+        "x": 430,
+        "y": 118,
+        "external": false
+      },
+      "bext": {
+        "x": 680,
+        "y": 76,
+        "external": true
+      },
+      "abext": {
+        "x": 680,
+        "y": 354,
+        "external": true
+      },
+      "split": {
+        "x": 545,
+        "y": 223,
+        "external": false
+      },
+      "splitf": {
+        "x": 680,
+        "y": 200,
+        "external": true
+      },
+      "splitaf": {
+        "x": 680,
+        "y": 246,
+        "external": true
+      }
+    },
+    "edges": [
+      {
+        "a": "ei",
+        "b": "L1",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L2",
+        "b": "mi",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "eo",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "mo",
+        "b": "L2",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "F1",
+        "field": "Z",
+        "label": "Z",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "L2",
+        "b": "F2",
+        "field": "Z",
+        "label": "Z",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "F2",
+        "b": "F1",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "F1",
+        "b": "rad",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "rad",
+        "b": "bext",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "abext",
+        "b": "F2",
+        "field": "b",
+        "label": "b̄",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "rad",
+        "b": "split",
+        "field": "Z",
+        "label": "Z*",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "split",
+        "b": "splitf",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "splitaf",
+        "b": "split",
+        "field": "b",
+        "label": "b̄",
+        "optional": false,
+        "kind": "fermion"
+      }
+    ],
+    "parents": [],
+    "vertices": [
+      {
+        "node": "L1",
+        "all_incoming": [
+          "e",
+          "~e",
+          "Z"
+        ]
+      },
+      {
+        "node": "L2",
+        "all_incoming": [
+          "mu",
+          "~mu",
+          "Z"
+        ]
+      },
+      {
+        "node": "F1",
+        "all_incoming": [
+          "Z",
+          "b",
+          "~b"
+        ]
+      },
+      {
+        "node": "F2",
+        "all_incoming": [
+          "Z",
+          "b",
+          "~b"
+        ]
+      },
+      {
+        "node": "rad",
+        "all_incoming": [
+          "b",
+          "~b",
+          "Z"
+        ]
+      },
+      {
+        "node": "split",
+        "all_incoming": [
+          "Z",
+          "b",
+          "~b"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NC_QCD",
+    "title": "QCD — fermion-line radiation",
+    "current": "NC",
+    "description": "Allowed fermion-exchange kernel followed by gluon splitting. Illustrates continuum enhancement; not a separate gauge-invariant numerical rate.",
+    "cards": [
+      "N01",
+      "N03"
+    ],
+    "evidence": "Representative allowed tree topology; not exhaustive or exclusive",
+    "nodes": {
+      "L1": {
+        "x": 140,
+        "y": 78,
+        "external": false
+      },
+      "L2": {
+        "x": 140,
+        "y": 342,
+        "external": false
+      },
+      "ei": {
+        "x": 24,
+        "y": 78,
+        "external": true
+      },
+      "mi": {
+        "x": 24,
+        "y": 342,
+        "external": true
+      },
+      "eo": {
+        "x": 240,
+        "y": 23,
+        "external": true
+      },
+      "mo": {
+        "x": 240,
+        "y": 397,
+        "external": true
+      },
+      "F1": {
+        "x": 310,
+        "y": 118,
+        "external": false
+      },
+      "F2": {
+        "x": 310,
+        "y": 310,
+        "external": false
+      },
+      "rad": {
+        "x": 430,
+        "y": 118,
+        "external": false
+      },
+      "bext": {
+        "x": 680,
+        "y": 76,
+        "external": true
+      },
+      "abext": {
+        "x": 680,
+        "y": 354,
+        "external": true
+      },
+      "split": {
+        "x": 545,
+        "y": 223,
+        "external": false
+      },
+      "splitf": {
+        "x": 680,
+        "y": 200,
+        "external": true
+      },
+      "splitaf": {
+        "x": 680,
+        "y": 246,
+        "external": true
+      }
+    },
+    "edges": [
+      {
+        "a": "ei",
+        "b": "L1",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L2",
+        "b": "mi",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "eo",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "mo",
+        "b": "L2",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "F1",
+        "field": "ph",
+        "label": "γ",
+        "optional": false,
+        "kind": "photon"
+      },
+      {
+        "a": "L2",
+        "b": "F2",
+        "field": "ph",
+        "label": "γ",
+        "optional": false,
+        "kind": "photon"
+      },
+      {
+        "a": "F2",
+        "b": "F1",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "F1",
+        "b": "rad",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "rad",
+        "b": "bext",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "abext",
+        "b": "F2",
+        "field": "b",
+        "label": "b̄",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "rad",
+        "b": "split",
+        "field": "g",
+        "label": "g*",
+        "optional": false,
+        "kind": "gluon"
+      },
+      {
+        "a": "split",
+        "b": "splitf",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "splitaf",
+        "b": "split",
+        "field": "b",
+        "label": "b̄",
+        "optional": false,
+        "kind": "fermion"
+      }
+    ],
+    "parents": [],
+    "vertices": [
+      {
+        "node": "L1",
+        "all_incoming": [
+          "e",
+          "~e",
+          "ph"
+        ]
+      },
+      {
+        "node": "L2",
+        "all_incoming": [
+          "mu",
+          "~mu",
+          "ph"
+        ]
+      },
+      {
+        "node": "F1",
+        "all_incoming": [
+          "ph",
+          "b",
+          "~b"
+        ]
+      },
+      {
+        "node": "F2",
+        "all_incoming": [
+          "ph",
+          "b",
+          "~b"
+        ]
+      },
+      {
+        "node": "rad",
+        "all_incoming": [
+          "b",
+          "~b",
+          "g"
+        ]
+      },
+      {
+        "node": "split",
+        "all_incoming": [
+          "g",
+          "b",
+          "~b"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CC_reducible",
+    "title": "reducible — fermion-line radiation",
+    "current": "CC",
+    "description": "Allowed fermion-exchange kernel followed by gluon splitting. A c c̄ pair needs later flavour misidentification to enter four tags.",
+    "cards": [
+      "native flavour discovery"
+    ],
+    "evidence": "Representative allowed tree topology; not exhaustive or exclusive",
+    "nodes": {
+      "L1": {
+        "x": 140,
+        "y": 78,
+        "external": false
+      },
+      "L2": {
+        "x": 140,
+        "y": 342,
+        "external": false
+      },
+      "ei": {
+        "x": 24,
+        "y": 78,
+        "external": true
+      },
+      "mi": {
+        "x": 24,
+        "y": 342,
+        "external": true
+      },
+      "eo": {
+        "x": 240,
+        "y": 23,
+        "external": true
+      },
+      "mo": {
+        "x": 240,
+        "y": 397,
+        "external": true
+      },
+      "F1": {
+        "x": 310,
+        "y": 118,
+        "external": false
+      },
+      "F2": {
+        "x": 310,
+        "y": 310,
+        "external": false
+      },
+      "rad": {
+        "x": 430,
+        "y": 118,
+        "external": false
+      },
+      "bext": {
+        "x": 680,
+        "y": 76,
+        "external": true
+      },
+      "abext": {
+        "x": 680,
+        "y": 354,
+        "external": true
+      },
+      "split": {
+        "x": 545,
+        "y": 223,
+        "external": false
+      },
+      "splitf": {
+        "x": 680,
+        "y": 200,
+        "external": true
+      },
+      "splitaf": {
+        "x": 680,
+        "y": 246,
+        "external": true
+      }
+    },
+    "edges": [
+      {
+        "a": "ei",
+        "b": "L1",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L2",
+        "b": "mi",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "eo",
+        "field": "ve",
+        "label": "νₑ",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "mo",
+        "b": "L2",
+        "field": "vm",
+        "label": "ν̄μ",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "F1",
+        "field": "W-",
+        "label": "W⁻",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "L2",
+        "b": "F2",
+        "field": "W+",
+        "label": "W⁺",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "F2",
+        "b": "F1",
+        "field": "t",
+        "label": "t",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "F1",
+        "b": "rad",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "rad",
+        "b": "bext",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "abext",
+        "b": "F2",
+        "field": "b",
+        "label": "b̄",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "rad",
+        "b": "split",
+        "field": "g",
+        "label": "g*",
+        "optional": false,
+        "kind": "gluon"
+      },
+      {
+        "a": "split",
+        "b": "splitf",
+        "field": "c",
+        "label": "c",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "splitaf",
+        "b": "split",
+        "field": "c",
+        "label": "c̄",
+        "optional": false,
+        "kind": "fermion"
+      }
+    ],
+    "parents": [],
+    "vertices": [
+      {
+        "node": "L1",
+        "all_incoming": [
+          "e",
+          "~ve",
+          "W+"
+        ]
+      },
+      {
+        "node": "L2",
+        "all_incoming": [
+          "vm",
+          "~mu",
+          "W-"
+        ]
+      },
+      {
+        "node": "F1",
+        "all_incoming": [
+          "W-",
+          "t",
+          "~b"
+        ]
+      },
+      {
+        "node": "F2",
+        "all_incoming": [
+          "W+",
+          "b",
+          "~t"
+        ]
+      },
+      {
+        "node": "rad",
+        "all_incoming": [
+          "b",
+          "~b",
+          "g"
+        ]
+      },
+      {
+        "node": "split",
+        "all_incoming": [
+          "g",
+          "c",
+          "~c"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "Mixed_Wγ",
+    "title": "Wγ — fermion-line radiation",
+    "current": "Mixed",
+    "description": "Allowed fermion-exchange kernel followed by gluon splitting. Charge −1 hadronic system d ū b b̄.",
+    "cards": [
+      "native flavour discovery"
+    ],
+    "evidence": "Representative allowed tree topology; not exhaustive or exclusive",
+    "nodes": {
+      "L1": {
+        "x": 140,
+        "y": 78,
+        "external": false
+      },
+      "L2": {
+        "x": 140,
+        "y": 342,
+        "external": false
+      },
+      "ei": {
+        "x": 24,
+        "y": 78,
+        "external": true
+      },
+      "mi": {
+        "x": 24,
+        "y": 342,
+        "external": true
+      },
+      "eo": {
+        "x": 240,
+        "y": 23,
+        "external": true
+      },
+      "mo": {
+        "x": 240,
+        "y": 397,
+        "external": true
+      },
+      "F1": {
+        "x": 310,
+        "y": 118,
+        "external": false
+      },
+      "F2": {
+        "x": 310,
+        "y": 310,
+        "external": false
+      },
+      "rad": {
+        "x": 430,
+        "y": 118,
+        "external": false
+      },
+      "bext": {
+        "x": 680,
+        "y": 76,
+        "external": true
+      },
+      "abext": {
+        "x": 680,
+        "y": 354,
+        "external": true
+      },
+      "split": {
+        "x": 545,
+        "y": 223,
+        "external": false
+      },
+      "splitf": {
+        "x": 680,
+        "y": 200,
+        "external": true
+      },
+      "splitaf": {
+        "x": 680,
+        "y": 246,
+        "external": true
+      }
+    },
+    "edges": [
+      {
+        "a": "ei",
+        "b": "L1",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L2",
+        "b": "mi",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "eo",
+        "field": "ve",
+        "label": "νₑ",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "mo",
+        "b": "L2",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "F1",
+        "field": "W-",
+        "label": "W⁻",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "L2",
+        "b": "F2",
+        "field": "ph",
+        "label": "γ",
+        "optional": false,
+        "kind": "photon"
+      },
+      {
+        "a": "F2",
+        "b": "F1",
+        "field": "u",
+        "label": "u",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "F1",
+        "b": "rad",
+        "field": "d",
+        "label": "d",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "rad",
+        "b": "bext",
+        "field": "d",
+        "label": "d",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "abext",
+        "b": "F2",
+        "field": "u",
+        "label": "ū",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "rad",
+        "b": "split",
+        "field": "g",
+        "label": "g*",
+        "optional": false,
+        "kind": "gluon"
+      },
+      {
+        "a": "split",
+        "b": "splitf",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "splitaf",
+        "b": "split",
+        "field": "b",
+        "label": "b̄",
+        "optional": false,
+        "kind": "fermion"
+      }
+    ],
+    "parents": [],
+    "vertices": [
+      {
+        "node": "L1",
+        "all_incoming": [
+          "e",
+          "~ve",
+          "W+"
+        ]
+      },
+      {
+        "node": "L2",
+        "all_incoming": [
+          "mu",
+          "~mu",
+          "ph"
+        ]
+      },
+      {
+        "node": "F1",
+        "all_incoming": [
+          "W-",
+          "u",
+          "~d"
+        ]
+      },
+      {
+        "node": "F2",
+        "all_incoming": [
+          "ph",
+          "u",
+          "~u"
+        ]
+      },
+      {
+        "node": "rad",
+        "all_incoming": [
+          "d",
+          "~d",
+          "g"
+        ]
+      },
+      {
+        "node": "split",
+        "all_incoming": [
+          "g",
+          "b",
+          "~b"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CC_Hbb",
+    "title": "Hbb̄ — possible HH* overlap",
+    "current": "CC",
+    "description": "VV→HH* with H*→bb̄ is an allowed example in the Higgs-associated card. It is not proof of the event fraction from this graph.",
+    "cards": [
+      "A05"
+    ],
+    "evidence": "Representative allowed tree topology; not exhaustive or exclusive",
+    "nodes": {
+      "L1": {
+        "x": 140,
+        "y": 78,
+        "external": false
+      },
+      "L2": {
+        "x": 140,
+        "y": 342,
+        "external": false
+      },
+      "ei": {
+        "x": 24,
+        "y": 78,
+        "external": true
+      },
+      "mi": {
+        "x": 24,
+        "y": 342,
+        "external": true
+      },
+      "eo": {
+        "x": 240,
+        "y": 23,
+        "external": true
+      },
+      "mo": {
+        "x": 240,
+        "y": 397,
+        "external": true
+      },
+      "F": {
+        "x": 350,
+        "y": 210,
+        "external": false
+      },
+      "P1": {
+        "x": 540,
+        "y": 130,
+        "external": false
+      },
+      "P1f": {
+        "x": 680,
+        "y": 107,
+        "external": true
+      },
+      "P1af": {
+        "x": 680,
+        "y": 153,
+        "external": true
+      },
+      "P2": {
+        "x": 540,
+        "y": 290,
+        "external": false
+      },
+      "P2f": {
+        "x": 680,
+        "y": 267,
+        "external": true
+      },
+      "P2af": {
+        "x": 680,
+        "y": 313,
+        "external": true
+      }
+    },
+    "edges": [
+      {
+        "a": "ei",
+        "b": "L1",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L2",
+        "b": "mi",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "eo",
+        "field": "ve",
+        "label": "νₑ",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "mo",
+        "b": "L2",
+        "field": "vm",
+        "label": "ν̄μ",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "F",
+        "field": "W-",
+        "label": "W⁻",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "L2",
+        "b": "F",
+        "field": "W+",
+        "label": "W⁺",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "F",
+        "b": "P1",
+        "field": "H",
+        "label": "H",
+        "optional": false,
+        "kind": "scalar"
+      },
+      {
+        "a": "P1",
+        "b": "P1f",
+        "field": "b",
+        "label": "b",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "P1af",
+        "b": "P1",
+        "field": "b",
+        "label": "b̄",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "F",
+        "b": "P2",
+        "field": "H",
+        "label": "H*",
+        "optional": false,
+        "kind": "scalar"
+      },
+      {
+        "a": "P2",
+        "b": "P2f",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "P2af",
+        "b": "P2",
+        "field": "b",
+        "label": "b̄",
+        "optional": false,
+        "kind": "fermion"
+      }
+    ],
+    "parents": [
+      {
+        "node": "P1",
+        "label": "H",
+        "optional": true
+      },
+      {
+        "node": "P2",
+        "label": "H*",
+        "optional": false
+      }
+    ],
+    "vertices": [
+      {
+        "node": "L1",
+        "all_incoming": [
+          "e",
+          "~ve",
+          "W+"
+        ]
+      },
+      {
+        "node": "L2",
+        "all_incoming": [
+          "vm",
+          "~mu",
+          "W-"
+        ]
+      },
+      {
+        "node": "F",
+        "all_incoming": [
+          "W-",
+          "W+",
+          "H",
+          "H"
+        ]
+      },
+      {
+        "node": "P1",
+        "all_incoming": [
+          "H",
+          "b",
+          "~b"
+        ]
+      },
+      {
+        "node": "P2",
+        "all_incoming": [
+          "H",
+          "b",
+          "~b"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NC_Hbb",
+    "title": "Hbb̄ — possible HH* overlap",
+    "current": "NC",
+    "description": "VV→HH* with H*→bb̄ is an allowed example in the Higgs-associated card. It is not proof of the event fraction from this graph.",
+    "cards": [
+      "N05"
+    ],
+    "evidence": "Representative allowed tree topology; not exhaustive or exclusive",
+    "nodes": {
+      "L1": {
+        "x": 140,
+        "y": 78,
+        "external": false
+      },
+      "L2": {
+        "x": 140,
+        "y": 342,
+        "external": false
+      },
+      "ei": {
+        "x": 24,
+        "y": 78,
+        "external": true
+      },
+      "mi": {
+        "x": 24,
+        "y": 342,
+        "external": true
+      },
+      "eo": {
+        "x": 240,
+        "y": 23,
+        "external": true
+      },
+      "mo": {
+        "x": 240,
+        "y": 397,
+        "external": true
+      },
+      "F": {
+        "x": 350,
+        "y": 210,
+        "external": false
+      },
+      "P1": {
+        "x": 540,
+        "y": 130,
+        "external": false
+      },
+      "P1f": {
+        "x": 680,
+        "y": 107,
+        "external": true
+      },
+      "P1af": {
+        "x": 680,
+        "y": 153,
+        "external": true
+      },
+      "P2": {
+        "x": 540,
+        "y": 290,
+        "external": false
+      },
+      "P2f": {
+        "x": 680,
+        "y": 267,
+        "external": true
+      },
+      "P2af": {
+        "x": 680,
+        "y": 313,
+        "external": true
+      }
+    },
+    "edges": [
+      {
+        "a": "ei",
+        "b": "L1",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L2",
+        "b": "mi",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "eo",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "mo",
+        "b": "L2",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "F",
+        "field": "Z",
+        "label": "Z",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "L2",
+        "b": "F",
+        "field": "Z",
+        "label": "Z",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "F",
+        "b": "P1",
+        "field": "H",
+        "label": "H",
+        "optional": false,
+        "kind": "scalar"
+      },
+      {
+        "a": "P1",
+        "b": "P1f",
+        "field": "b",
+        "label": "b",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "P1af",
+        "b": "P1",
+        "field": "b",
+        "label": "b̄",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "F",
+        "b": "P2",
+        "field": "H",
+        "label": "H*",
+        "optional": false,
+        "kind": "scalar"
+      },
+      {
+        "a": "P2",
+        "b": "P2f",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "P2af",
+        "b": "P2",
+        "field": "b",
+        "label": "b̄",
+        "optional": false,
+        "kind": "fermion"
+      }
+    ],
+    "parents": [
+      {
+        "node": "P1",
+        "label": "H",
+        "optional": true
+      },
+      {
+        "node": "P2",
+        "label": "H*",
+        "optional": false
+      }
+    ],
+    "vertices": [
+      {
+        "node": "L1",
+        "all_incoming": [
+          "e",
+          "~e",
+          "Z"
+        ]
+      },
+      {
+        "node": "L2",
+        "all_incoming": [
+          "mu",
+          "~mu",
+          "Z"
+        ]
+      },
+      {
+        "node": "F",
+        "all_incoming": [
+          "Z",
+          "Z",
+          "H",
+          "H"
+        ]
+      },
+      {
+        "node": "P1",
+        "all_incoming": [
+          "H",
+          "b",
+          "~b"
+        ]
+      },
+      {
+        "node": "P2",
+        "all_incoming": [
+          "H",
+          "b",
+          "~b"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CC_HZ",
+    "title": "HZ resonance-rich",
+    "current": "CC",
+    "description": "Representative allowed WW production kernel and resonance decays; resonance categories overlap the coherent sample.",
+    "cards": [
+      "A06"
+    ],
+    "evidence": "Representative allowed tree topology; not exhaustive or exclusive",
+    "nodes": {
+      "L1": {
+        "x": 140,
+        "y": 78,
+        "external": false
+      },
+      "L2": {
+        "x": 140,
+        "y": 342,
+        "external": false
+      },
+      "ei": {
+        "x": 24,
+        "y": 78,
+        "external": true
+      },
+      "mi": {
+        "x": 24,
+        "y": 342,
+        "external": true
+      },
+      "eo": {
+        "x": 240,
+        "y": 23,
+        "external": true
+      },
+      "mo": {
+        "x": 240,
+        "y": 397,
+        "external": true
+      },
+      "F": {
+        "x": 300,
+        "y": 210,
+        "external": false
+      },
+      "Zstar": {
+        "x": 420,
+        "y": 210,
+        "external": false
+      },
+      "P1": {
+        "x": 540,
+        "y": 130,
+        "external": false
+      },
+      "P1f": {
+        "x": 680,
+        "y": 107,
+        "external": true
+      },
+      "P1af": {
+        "x": 680,
+        "y": 153,
+        "external": true
+      },
+      "P2": {
+        "x": 540,
+        "y": 290,
+        "external": false
+      },
+      "P2f": {
+        "x": 680,
+        "y": 267,
+        "external": true
+      },
+      "P2af": {
+        "x": 680,
+        "y": 313,
+        "external": true
+      }
+    },
+    "edges": [
+      {
+        "a": "ei",
+        "b": "L1",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L2",
+        "b": "mi",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "eo",
+        "field": "ve",
+        "label": "νₑ",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "mo",
+        "b": "L2",
+        "field": "vm",
+        "label": "ν̄μ",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "F",
+        "field": "W-",
+        "label": "W⁻",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "L2",
+        "b": "F",
+        "field": "W+",
+        "label": "W⁺",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "F",
+        "b": "Zstar",
+        "field": "Z",
+        "label": "Z*",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "Zstar",
+        "b": "P1",
+        "field": "H",
+        "label": "H",
+        "optional": false,
+        "kind": "scalar"
+      },
+      {
+        "a": "P1",
+        "b": "P1f",
+        "field": "b",
+        "label": "b",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "P1af",
+        "b": "P1",
+        "field": "b",
+        "label": "b̄",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "Zstar",
+        "b": "P2",
+        "field": "Z",
+        "label": "Z",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "P2",
+        "b": "P2f",
+        "field": "b",
+        "label": "b",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "P2af",
+        "b": "P2",
+        "field": "b",
+        "label": "b̄",
+        "optional": true,
+        "kind": "fermion"
+      }
+    ],
+    "parents": [
+      {
+        "node": "P1",
+        "label": "H",
+        "optional": true
+      },
+      {
+        "node": "P2",
+        "label": "Z",
+        "optional": true
+      }
+    ],
+    "vertices": [
+      {
+        "node": "L1",
+        "all_incoming": [
+          "e",
+          "~ve",
+          "W+"
+        ]
+      },
+      {
+        "node": "L2",
+        "all_incoming": [
+          "vm",
+          "~mu",
+          "W-"
+        ]
+      },
+      {
+        "node": "F",
+        "all_incoming": [
+          "W-",
+          "W+",
+          "Z"
+        ]
+      },
+      {
+        "node": "Zstar",
+        "all_incoming": [
+          "Z",
+          "H",
+          "Z"
+        ]
+      },
+      {
+        "node": "P1",
+        "all_incoming": [
+          "H",
+          "b",
+          "~b"
+        ]
+      },
+      {
+        "node": "P2",
+        "all_incoming": [
+          "Z",
+          "b",
+          "~b"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CC_ZZ",
+    "title": "ZZ resonance-rich",
+    "current": "CC",
+    "description": "Representative allowed WW production kernel and resonance decays; resonance categories overlap the coherent sample.",
+    "cards": [
+      "A07"
+    ],
+    "evidence": "Representative allowed tree topology; not exhaustive or exclusive",
+    "nodes": {
+      "L1": {
+        "x": 140,
+        "y": 78,
+        "external": false
+      },
+      "L2": {
+        "x": 140,
+        "y": 342,
+        "external": false
+      },
+      "ei": {
+        "x": 24,
+        "y": 78,
+        "external": true
+      },
+      "mi": {
+        "x": 24,
+        "y": 342,
+        "external": true
+      },
+      "eo": {
+        "x": 240,
+        "y": 23,
+        "external": true
+      },
+      "mo": {
+        "x": 240,
+        "y": 397,
+        "external": true
+      },
+      "F": {
+        "x": 300,
+        "y": 210,
+        "external": false
+      },
+      "P1": {
+        "x": 540,
+        "y": 130,
+        "external": false
+      },
+      "P1f": {
+        "x": 680,
+        "y": 107,
+        "external": true
+      },
+      "P1af": {
+        "x": 680,
+        "y": 153,
+        "external": true
+      },
+      "P2": {
+        "x": 540,
+        "y": 290,
+        "external": false
+      },
+      "P2f": {
+        "x": 680,
+        "y": 267,
+        "external": true
+      },
+      "P2af": {
+        "x": 680,
+        "y": 313,
+        "external": true
+      }
+    },
+    "edges": [
+      {
+        "a": "ei",
+        "b": "L1",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L2",
+        "b": "mi",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "eo",
+        "field": "ve",
+        "label": "νₑ",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "mo",
+        "b": "L2",
+        "field": "vm",
+        "label": "ν̄μ",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "F",
+        "field": "W-",
+        "label": "W⁻",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "L2",
+        "b": "F",
+        "field": "W+",
+        "label": "W⁺",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "F",
+        "b": "P1",
+        "field": "Z",
+        "label": "Z",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "P1",
+        "b": "P1f",
+        "field": "b",
+        "label": "b",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "P1af",
+        "b": "P1",
+        "field": "b",
+        "label": "b̄",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "F",
+        "b": "P2",
+        "field": "Z",
+        "label": "Z",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "P2",
+        "b": "P2f",
+        "field": "b",
+        "label": "b",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "P2af",
+        "b": "P2",
+        "field": "b",
+        "label": "b̄",
+        "optional": true,
+        "kind": "fermion"
+      }
+    ],
+    "parents": [
+      {
+        "node": "P1",
+        "label": "Z",
+        "optional": true
+      },
+      {
+        "node": "P2",
+        "label": "Z",
+        "optional": true
+      }
+    ],
+    "vertices": [
+      {
+        "node": "L1",
+        "all_incoming": [
+          "e",
+          "~ve",
+          "W+"
+        ]
+      },
+      {
+        "node": "L2",
+        "all_incoming": [
+          "vm",
+          "~mu",
+          "W-"
+        ]
+      },
+      {
+        "node": "F",
+        "all_incoming": [
+          "W-",
+          "W+",
+          "Z",
+          "Z"
+        ]
+      },
+      {
+        "node": "P1",
+        "all_incoming": [
+          "Z",
+          "b",
+          "~b"
+        ]
+      },
+      {
+        "node": "P2",
+        "all_incoming": [
+          "Z",
+          "b",
+          "~b"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CC_Zbb",
+    "title": "Zbb resonance-rich",
+    "current": "CC",
+    "description": "Representative allowed WW production kernel and resonance decays; resonance categories overlap the coherent sample.",
+    "cards": [
+      "A08"
+    ],
+    "evidence": "Representative allowed tree topology; not exhaustive or exclusive",
+    "nodes": {
+      "L1": {
+        "x": 140,
+        "y": 78,
+        "external": false
+      },
+      "L2": {
+        "x": 140,
+        "y": 342,
+        "external": false
+      },
+      "ei": {
+        "x": 24,
+        "y": 78,
+        "external": true
+      },
+      "mi": {
+        "x": 24,
+        "y": 342,
+        "external": true
+      },
+      "eo": {
+        "x": 240,
+        "y": 23,
+        "external": true
+      },
+      "mo": {
+        "x": 240,
+        "y": 397,
+        "external": true
+      },
+      "F": {
+        "x": 300,
+        "y": 210,
+        "external": false
+      },
+      "P1": {
+        "x": 540,
+        "y": 130,
+        "external": false
+      },
+      "P1f": {
+        "x": 680,
+        "y": 107,
+        "external": true
+      },
+      "P1af": {
+        "x": 680,
+        "y": 153,
+        "external": true
+      },
+      "P2": {
+        "x": 540,
+        "y": 290,
+        "external": false
+      },
+      "P2f": {
+        "x": 680,
+        "y": 267,
+        "external": true
+      },
+      "P2af": {
+        "x": 680,
+        "y": 313,
+        "external": true
+      }
+    },
+    "edges": [
+      {
+        "a": "ei",
+        "b": "L1",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L2",
+        "b": "mi",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "eo",
+        "field": "ve",
+        "label": "νₑ",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "mo",
+        "b": "L2",
+        "field": "vm",
+        "label": "ν̄μ",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "F",
+        "field": "W-",
+        "label": "W⁻",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "L2",
+        "b": "F",
+        "field": "W+",
+        "label": "W⁺",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "F",
+        "b": "P1",
+        "field": "Z",
+        "label": "Z",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "P1",
+        "b": "P1f",
+        "field": "b",
+        "label": "b",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "P1af",
+        "b": "P1",
+        "field": "b",
+        "label": "b̄",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "F",
+        "b": "P2",
+        "field": "ph",
+        "label": "γ*",
+        "optional": false,
+        "kind": "photon"
+      },
+      {
+        "a": "P2",
+        "b": "P2f",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "P2af",
+        "b": "P2",
+        "field": "b",
+        "label": "b̄",
+        "optional": false,
+        "kind": "fermion"
+      }
+    ],
+    "parents": [
+      {
+        "node": "P1",
+        "label": "Z",
+        "optional": true
+      },
+      {
+        "node": "P2",
+        "label": "γ*",
+        "optional": false
+      }
+    ],
+    "vertices": [
+      {
+        "node": "L1",
+        "all_incoming": [
+          "e",
+          "~ve",
+          "W+"
+        ]
+      },
+      {
+        "node": "L2",
+        "all_incoming": [
+          "vm",
+          "~mu",
+          "W-"
+        ]
+      },
+      {
+        "node": "F",
+        "all_incoming": [
+          "W-",
+          "W+",
+          "Z",
+          "ph"
+        ]
+      },
+      {
+        "node": "P1",
+        "all_incoming": [
+          "Z",
+          "b",
+          "~b"
+        ]
+      },
+      {
+        "node": "P2",
+        "all_incoming": [
+          "ph",
+          "b",
+          "~b"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NC_HZ",
+    "title": "HZ — lepton radiation",
+    "current": "NC",
+    "description": "Valid neutral-current lepton radiation graph. No tree-level neutral triple or quartic gauge vertex is assumed.",
+    "cards": [
+      "N06"
+    ],
+    "evidence": "Representative allowed tree topology; not exhaustive or exclusive",
+    "nodes": {
+      "ei": {
+        "x": 24,
+        "y": 78,
+        "external": true
+      },
+      "mi": {
+        "x": 24,
+        "y": 342,
+        "external": true
+      },
+      "L1": {
+        "x": 140,
+        "y": 78,
+        "external": false
+      },
+      "L2": {
+        "x": 140,
+        "y": 342,
+        "external": false
+      },
+      "R1": {
+        "x": 285,
+        "y": 78,
+        "external": false
+      },
+      "eo": {
+        "x": 410,
+        "y": 23,
+        "external": true
+      },
+      "P1": {
+        "x": 540,
+        "y": 125,
+        "external": false
+      },
+      "P1f": {
+        "x": 680,
+        "y": 102,
+        "external": true
+      },
+      "P1af": {
+        "x": 680,
+        "y": 148,
+        "external": true
+      },
+      "mo": {
+        "x": 250,
+        "y": 397,
+        "external": true
+      },
+      "F": {
+        "x": 330,
+        "y": 230,
+        "external": false
+      },
+      "P2": {
+        "x": 540,
+        "y": 290,
+        "external": false
+      },
+      "P2f": {
+        "x": 680,
+        "y": 267,
+        "external": true
+      },
+      "P2af": {
+        "x": 680,
+        "y": 313,
+        "external": true
+      }
+    },
+    "edges": [
+      {
+        "a": "ei",
+        "b": "L1",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "R1",
+        "field": "e",
+        "label": "",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "R1",
+        "b": "eo",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L2",
+        "b": "mi",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "R1",
+        "b": "P1",
+        "field": "Z",
+        "label": "Z",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "P1",
+        "b": "P1f",
+        "field": "b",
+        "label": "b",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "P1af",
+        "b": "P1",
+        "field": "b",
+        "label": "b̄",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "mo",
+        "b": "L2",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "F",
+        "field": "Z",
+        "label": "Z",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "L2",
+        "b": "F",
+        "field": "Z",
+        "label": "Z",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "F",
+        "b": "P2",
+        "field": "H",
+        "label": "H",
+        "optional": false,
+        "kind": "scalar"
+      },
+      {
+        "a": "P2",
+        "b": "P2f",
+        "field": "b",
+        "label": "b",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "P2af",
+        "b": "P2",
+        "field": "b",
+        "label": "b̄",
+        "optional": true,
+        "kind": "fermion"
+      }
+    ],
+    "parents": [
+      {
+        "node": "P1",
+        "label": "Z",
+        "optional": true
+      },
+      {
+        "node": "P2",
+        "label": "H",
+        "optional": true
+      }
+    ],
+    "vertices": [
+      {
+        "node": "L1",
+        "all_incoming": [
+          "e",
+          "~e",
+          "Z"
+        ]
+      },
+      {
+        "node": "L2",
+        "all_incoming": [
+          "mu",
+          "~mu",
+          "Z"
+        ]
+      },
+      {
+        "node": "R1",
+        "all_incoming": [
+          "e",
+          "~e",
+          "Z"
+        ]
+      },
+      {
+        "node": "P1",
+        "all_incoming": [
+          "Z",
+          "b",
+          "~b"
+        ]
+      },
+      {
+        "node": "F",
+        "all_incoming": [
+          "Z",
+          "Z",
+          "H"
+        ]
+      },
+      {
+        "node": "P2",
+        "all_incoming": [
+          "H",
+          "b",
+          "~b"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NC_ZZ",
+    "title": "ZZ — lepton radiation",
+    "current": "NC",
+    "description": "Valid neutral-current lepton radiation graph. No tree-level neutral triple or quartic gauge vertex is assumed.",
+    "cards": [
+      "N07"
+    ],
+    "evidence": "Representative allowed tree topology; not exhaustive or exclusive",
+    "nodes": {
+      "ei": {
+        "x": 24,
+        "y": 78,
+        "external": true
+      },
+      "mi": {
+        "x": 24,
+        "y": 342,
+        "external": true
+      },
+      "L1": {
+        "x": 140,
+        "y": 78,
+        "external": false
+      },
+      "L2": {
+        "x": 140,
+        "y": 342,
+        "external": false
+      },
+      "R1": {
+        "x": 285,
+        "y": 78,
+        "external": false
+      },
+      "eo": {
+        "x": 410,
+        "y": 23,
+        "external": true
+      },
+      "P1": {
+        "x": 540,
+        "y": 125,
+        "external": false
+      },
+      "P1f": {
+        "x": 680,
+        "y": 102,
+        "external": true
+      },
+      "P1af": {
+        "x": 680,
+        "y": 148,
+        "external": true
+      },
+      "R2": {
+        "x": 285,
+        "y": 342,
+        "external": false
+      },
+      "mo": {
+        "x": 410,
+        "y": 397,
+        "external": true
+      },
+      "P2": {
+        "x": 540,
+        "y": 290,
+        "external": false
+      },
+      "P2f": {
+        "x": 680,
+        "y": 267,
+        "external": true
+      },
+      "P2af": {
+        "x": 680,
+        "y": 313,
+        "external": true
+      }
+    },
+    "edges": [
+      {
+        "a": "ei",
+        "b": "L1",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "R1",
+        "field": "e",
+        "label": "",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "R1",
+        "b": "eo",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L2",
+        "b": "mi",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "R1",
+        "b": "P1",
+        "field": "Z",
+        "label": "Z",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "P1",
+        "b": "P1f",
+        "field": "b",
+        "label": "b",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "P1af",
+        "b": "P1",
+        "field": "b",
+        "label": "b̄",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "R2",
+        "b": "L2",
+        "field": "mu",
+        "label": "",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "mo",
+        "b": "R2",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "L2",
+        "field": "Z",
+        "label": "Z",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "R2",
+        "b": "P2",
+        "field": "Z",
+        "label": "Z",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "P2",
+        "b": "P2f",
+        "field": "b",
+        "label": "b",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "P2af",
+        "b": "P2",
+        "field": "b",
+        "label": "b̄",
+        "optional": true,
+        "kind": "fermion"
+      }
+    ],
+    "parents": [
+      {
+        "node": "P1",
+        "label": "Z",
+        "optional": true
+      },
+      {
+        "node": "P2",
+        "label": "Z",
+        "optional": true
+      }
+    ],
+    "vertices": [
+      {
+        "node": "L1",
+        "all_incoming": [
+          "e",
+          "~e",
+          "Z"
+        ]
+      },
+      {
+        "node": "L2",
+        "all_incoming": [
+          "mu",
+          "Z",
+          "~mu"
+        ]
+      },
+      {
+        "node": "R1",
+        "all_incoming": [
+          "e",
+          "~e",
+          "Z"
+        ]
+      },
+      {
+        "node": "P1",
+        "all_incoming": [
+          "Z",
+          "b",
+          "~b"
+        ]
+      },
+      {
+        "node": "R2",
+        "all_incoming": [
+          "mu",
+          "~mu",
+          "Z"
+        ]
+      },
+      {
+        "node": "P2",
+        "all_incoming": [
+          "Z",
+          "b",
+          "~b"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NC_Zbb",
+    "title": "Zbb — lepton radiation",
+    "current": "NC",
+    "description": "Valid neutral-current lepton radiation graph. No tree-level neutral triple or quartic gauge vertex is assumed.",
+    "cards": [
+      "N08"
+    ],
+    "evidence": "Representative allowed tree topology; not exhaustive or exclusive",
+    "nodes": {
+      "ei": {
+        "x": 24,
+        "y": 78,
+        "external": true
+      },
+      "mi": {
+        "x": 24,
+        "y": 342,
+        "external": true
+      },
+      "L1": {
+        "x": 140,
+        "y": 78,
+        "external": false
+      },
+      "L2": {
+        "x": 140,
+        "y": 342,
+        "external": false
+      },
+      "R1": {
+        "x": 285,
+        "y": 78,
+        "external": false
+      },
+      "eo": {
+        "x": 410,
+        "y": 23,
+        "external": true
+      },
+      "P1": {
+        "x": 540,
+        "y": 125,
+        "external": false
+      },
+      "P1f": {
+        "x": 680,
+        "y": 102,
+        "external": true
+      },
+      "P1af": {
+        "x": 680,
+        "y": 148,
+        "external": true
+      },
+      "R2": {
+        "x": 285,
+        "y": 342,
+        "external": false
+      },
+      "mo": {
+        "x": 410,
+        "y": 397,
+        "external": true
+      },
+      "P2": {
+        "x": 540,
+        "y": 290,
+        "external": false
+      },
+      "P2f": {
+        "x": 680,
+        "y": 267,
+        "external": true
+      },
+      "P2af": {
+        "x": 680,
+        "y": 313,
+        "external": true
+      }
+    },
+    "edges": [
+      {
+        "a": "ei",
+        "b": "L1",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "R1",
+        "field": "e",
+        "label": "",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "R1",
+        "b": "eo",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L2",
+        "b": "mi",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "R1",
+        "b": "P1",
+        "field": "Z",
+        "label": "Z",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "P1",
+        "b": "P1f",
+        "field": "b",
+        "label": "b",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "P1af",
+        "b": "P1",
+        "field": "b",
+        "label": "b̄",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "R2",
+        "b": "L2",
+        "field": "mu",
+        "label": "",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "mo",
+        "b": "R2",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "L2",
+        "field": "Z",
+        "label": "Z",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "R2",
+        "b": "P2",
+        "field": "ph",
+        "label": "γ*",
+        "optional": false,
+        "kind": "photon"
+      },
+      {
+        "a": "P2",
+        "b": "P2f",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "P2af",
+        "b": "P2",
+        "field": "b",
+        "label": "b̄",
+        "optional": false,
+        "kind": "fermion"
+      }
+    ],
+    "parents": [
+      {
+        "node": "P1",
+        "label": "Z",
+        "optional": true
+      },
+      {
+        "node": "P2",
+        "label": "γ*",
+        "optional": false
+      }
+    ],
+    "vertices": [
+      {
+        "node": "L1",
+        "all_incoming": [
+          "e",
+          "~e",
+          "Z"
+        ]
+      },
+      {
+        "node": "L2",
+        "all_incoming": [
+          "mu",
+          "Z",
+          "~mu"
+        ]
+      },
+      {
+        "node": "R1",
+        "all_incoming": [
+          "e",
+          "~e",
+          "Z"
+        ]
+      },
+      {
+        "node": "P1",
+        "all_incoming": [
+          "Z",
+          "b",
+          "~b"
+        ]
+      },
+      {
+        "node": "R2",
+        "all_incoming": [
+          "mu",
+          "~mu",
+          "ph"
+        ]
+      },
+      {
+        "node": "P2",
+        "all_incoming": [
+          "ph",
+          "b",
+          "~b"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CC_Hbb_radiation",
+    "title": "Higgs radiation from a bottom line",
+    "current": "CC",
+    "description": "Allowed Yukawa radiation example, distinct from the HH* production topology. Not an exclusive contribution.",
+    "cards": [
+      "A05"
+    ],
+    "evidence": "Representative tree-level Yukawa radiation; not exhaustive.",
+    "nodes": {
+      "L1": {
+        "x": 140,
+        "y": 78,
+        "external": false
+      },
+      "L2": {
+        "x": 140,
+        "y": 342,
+        "external": false
+      },
+      "ei": {
+        "x": 24,
+        "y": 78,
+        "external": true
+      },
+      "mi": {
+        "x": 24,
+        "y": 342,
+        "external": true
+      },
+      "eo": {
+        "x": 240,
+        "y": 23,
+        "external": true
+      },
+      "mo": {
+        "x": 240,
+        "y": 397,
+        "external": true
+      },
+      "F1": {
+        "x": 310,
+        "y": 118,
+        "external": false
+      },
+      "F2": {
+        "x": 310,
+        "y": 310,
+        "external": false
+      },
+      "rad": {
+        "x": 430,
+        "y": 118,
+        "external": false
+      },
+      "bext": {
+        "x": 680,
+        "y": 76,
+        "external": true
+      },
+      "abext": {
+        "x": 680,
+        "y": 354,
+        "external": true
+      },
+      "split": {
+        "x": 545,
+        "y": 223,
+        "external": false
+      },
+      "splitf": {
+        "x": 680,
+        "y": 200,
+        "external": true
+      },
+      "splitaf": {
+        "x": 680,
+        "y": 246,
+        "external": true
+      }
+    },
+    "edges": [
+      {
+        "a": "ei",
+        "b": "L1",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L2",
+        "b": "mi",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "eo",
+        "field": "ve",
+        "label": "νₑ",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "mo",
+        "b": "L2",
+        "field": "vm",
+        "label": "ν̄μ",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "F1",
+        "field": "W-",
+        "label": "W⁻",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "L2",
+        "b": "F2",
+        "field": "W+",
+        "label": "W⁺",
+        "optional": false,
+        "kind": "vector"
+      },
+      {
+        "a": "F2",
+        "b": "F1",
+        "field": "t",
+        "label": "t",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "F1",
+        "b": "rad",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "rad",
+        "b": "bext",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "abext",
+        "b": "F2",
+        "field": "b",
+        "label": "b̄",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "rad",
+        "b": "split",
+        "field": "H",
+        "label": "H",
+        "optional": false,
+        "kind": "scalar"
+      },
+      {
+        "a": "split",
+        "b": "splitf",
+        "field": "b",
+        "label": "b",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "splitaf",
+        "b": "split",
+        "field": "b",
+        "label": "b̄",
+        "optional": true,
+        "kind": "fermion"
+      }
+    ],
+    "parents": [
+      {
+        "node": "split",
+        "label": "H",
+        "optional": true
+      }
+    ]
+  },
+  {
+    "id": "NC_Hbb_radiation",
+    "title": "Higgs radiation from a bottom line",
+    "current": "NC",
+    "description": "Allowed Yukawa radiation example, distinct from the HH* production topology. Not an exclusive contribution.",
+    "cards": [
+      "N05"
+    ],
+    "evidence": "Representative tree-level Yukawa radiation; not exhaustive.",
+    "nodes": {
+      "L1": {
+        "x": 140,
+        "y": 78,
+        "external": false
+      },
+      "L2": {
+        "x": 140,
+        "y": 342,
+        "external": false
+      },
+      "ei": {
+        "x": 24,
+        "y": 78,
+        "external": true
+      },
+      "mi": {
+        "x": 24,
+        "y": 342,
+        "external": true
+      },
+      "eo": {
+        "x": 240,
+        "y": 23,
+        "external": true
+      },
+      "mo": {
+        "x": 240,
+        "y": 397,
+        "external": true
+      },
+      "F1": {
+        "x": 310,
+        "y": 118,
+        "external": false
+      },
+      "F2": {
+        "x": 310,
+        "y": 310,
+        "external": false
+      },
+      "rad": {
+        "x": 430,
+        "y": 118,
+        "external": false
+      },
+      "bext": {
+        "x": 680,
+        "y": 76,
+        "external": true
+      },
+      "abext": {
+        "x": 680,
+        "y": 354,
+        "external": true
+      },
+      "split": {
+        "x": 545,
+        "y": 223,
+        "external": false
+      },
+      "splitf": {
+        "x": 680,
+        "y": 200,
+        "external": true
+      },
+      "splitaf": {
+        "x": 680,
+        "y": 246,
+        "external": true
+      }
+    },
+    "edges": [
+      {
+        "a": "ei",
+        "b": "L1",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L2",
+        "b": "mi",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "eo",
+        "field": "e",
+        "label": "e⁻",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "mo",
+        "b": "L2",
+        "field": "mu",
+        "label": "μ⁺",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "L1",
+        "b": "F1",
+        "field": "ph",
+        "label": "γ",
+        "optional": false,
+        "kind": "photon"
+      },
+      {
+        "a": "L2",
+        "b": "F2",
+        "field": "ph",
+        "label": "γ",
+        "optional": false,
+        "kind": "photon"
+      },
+      {
+        "a": "F2",
+        "b": "F1",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "F1",
+        "b": "rad",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "rad",
+        "b": "bext",
+        "field": "b",
+        "label": "b",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "abext",
+        "b": "F2",
+        "field": "b",
+        "label": "b̄",
+        "optional": false,
+        "kind": "fermion"
+      },
+      {
+        "a": "rad",
+        "b": "split",
+        "field": "H",
+        "label": "H",
+        "optional": false,
+        "kind": "scalar"
+      },
+      {
+        "a": "split",
+        "b": "splitf",
+        "field": "b",
+        "label": "b",
+        "optional": true,
+        "kind": "fermion"
+      },
+      {
+        "a": "splitaf",
+        "b": "split",
+        "field": "b",
+        "label": "b̄",
+        "optional": true,
+        "kind": "fermion"
+      }
+    ],
+    "parents": [
+      {
+        "node": "split",
+        "label": "H",
+        "optional": true
+      }
+    ]
+  }
+]

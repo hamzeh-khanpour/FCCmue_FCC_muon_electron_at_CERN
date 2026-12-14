@@ -1,0 +1,34 @@
+{
+  "inputs_sha256": {
+    "FCCmue_P0_Interactive_Scientific_Preview.zip": "cf07fea4ba60b369f0af0211b88cbd23c0cbc30961b17949885a4399212d1feb",
+    "FCCmue_Presentation_MEGA_PROMPT_v1.0.zip": "bf5ee0296a5db2da3f27c472a9848fac527faba45de916bf9819729a0a00fab2",
+    "sm_71003c13ee9a4ab8851d0b52d340adcd.tar.gz": "8b56d52eef14703cd6d4c4dc5e822f283f999a290be0865ceb7011671db1da82",
+    "FCCmue_HH_PartonLevel_Baseline_Analysis_v1.2.1.zip": "ac93c328aea7f91fdc6efe85b448b9da12e78f429fe82e9a66cdb5fd9ecd5fdf",
+    "FCCmue_CC_HH_SM_Comprehensive_Physics_Review_v2.0.zip": "170505356cbcd51d4b91c3cd948510bc5ef65f63db20e709060a7ef56ebf6931"
+  },
+  "nested_background_sha256": {
+    "FCCmue_CC_4b_Irreducible_CC_Backgrounds_E1_P0_P80_1M_MG373_v1.5.zip": "bed543e6c218b6f53d1ee6b846fefae015b67b0248c9e6e70e2ca921e7f6aea4",
+    "FCCmue_NC_4b_Backgrounds_E1_P0_P80_1M_MG373_v1.0.zip": "399b20a108860cf69a2d21b4f2af3b4954e9c615bf9e53a341490e0089521e21",
+    "FCCmue_CC_NC_Reducible_HeavyFlavour_E1_P0_P80_MG373_v1.0.zip": "f88be7917e2bac5a096c5c89069ac9a24f1ef683572cd71c7f8e3bbe22ce2f06",
+    "FCCmue_MixedCurrent_Backgrounds_E1_P0_P80_MG373_v1.0.zip": "2a0ec02a62f8a962702cc75e7e53d968f37daafc2dcc02be189beb23bc1d7013"
+  },
+  "archive_files": 4186,
+  "export_checks": 4185,
+  "collection_checks": 21,
+  "figure_manifest_checks": 4158,
+  "p0_events": 7000000,
+  "p0_chunks": 70,
+  "inclusive_templates": 784,
+  "mass_slice_templates": 441,
+  "total_histograms_compared": 1225,
+  "max_absolute_preview_array_difference": 0.0,
+  "max_inclusive_integral_difference_fb": 6.03073146976385e-13,
+  "occupied_bin_instances": 107292,
+  "sparse_occupied_bins_neff_lt25": 17918,
+  "historical_fit_recomputed": true,
+  "p0_candidate_rows": 2660,
+  "p0_baseline_rows": 56,
+  "background_cards_checked": 20,
+  "theme_assets_byte_identical": true,
+  "notes": "Numerical source comparison, not fresh generator-level validation. Raw events, effective native background cards and NC production results unavailable."
+}

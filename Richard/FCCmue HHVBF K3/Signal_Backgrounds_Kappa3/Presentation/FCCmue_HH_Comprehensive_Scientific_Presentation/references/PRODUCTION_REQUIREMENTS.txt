@@ -1,0 +1,1640 @@
+# MASTER MEGA PROMPT
+
+## Final Production of the FCC–μe Higgs-Pair Production Scientific Presentation
+
+### Interactive HTML to Professional AGH LaTeX Beamer Conversion
+
+### Release designation
+
+`FCCmue_HH_Comprehensive_Scientific_Presentation_P0_E1_AGH_v1.0`
+
+---
+
+## 1. Execution role and primary objective
+
+Act as a senior theoretical particle physicist, collider phenomenologist, Higgs physics specialist, Monte Carlo validation expert, professional scientific visualization developer, LaTeX Beamer specialist and experienced international research presentation designer.
+
+Your responsibility is to create an exceptionally accurate, comprehensive, scientifically rigorous, mathematically self-contained and professionally designed scientific presentation based on the attached FCC–μe interactive HTML scientific preview and its authoritative numerical source files.
+
+The final presentation must be suitable for an advanced scientific collaboration meeting involving professional particle physicists.
+
+The proposed title is:
+
+**Higgs-Pair Production and Higgs Self-Coupling at a Future Muon–Electron Collider**
+
+The proposed subtitle is:
+
+**Signal Dynamics, Standard Model Backgrounds and Differential Parton-Level Phenomenology**
+
+The final primary deliverables must be:
+
+- Complete LaTeX Beamer source (`.tex`).
+- Fully compiled scientific presentation (`.pdf`).
+- All necessary vector figures, Feynman diagrams and numerical tables.
+- A complete, independently compilable presentation ZIP package.
+
+This is a final presentation-production task.
+
+**Do not generate another MEGA PROMPT. Do not merely produce an outline. Execute the complete scientific presentation-generation workflow and deliver the actual compiled slides.**
+
+---
+
+## 2. Authoritative input files
+
+Carefully inspect, extract and use all supplied scientific packages.
+
+### A. Primary interactive presentation reference
+
+`FCCmue_P0_Interactive_Scientific_Preview.zip`
+
+Pay particular attention to:
+
+- `index.html`
+- `scientific_preview_frames.json`
+- `slide_inventory.csv`
+- `diagrams.json`
+- `Gate_A_B_validation.json`
+- `interactive_validation.json`
+- `preview.js`
+- `README.md`
+
+The HTML scientific preview constitutes the primary reference for the scientific narrative, presentation organization, diagram style, mathematical illustrations and visual content.
+
+Read the entire HTML, including its embedded numerical and scientific JSON payloads.
+
+The HTML contains:
+
+- 60 main scientific frame definitions.
+- 16 interactive scientific modules.
+- 26 Feynman topology definitions.
+- 82 one-dimensional observable definitions.
+- 30 double-differential observable definitions.
+- 63 mass-sliced angular definitions.
+- Seven P0 sample configurations.
+- 2,660 P0 candidate-cut records.
+- Historical 23-point Higgs self-coupling scan results.
+- Complete P0 cross-section and cutflow information.
+
+Do not restrict the analysis to whichever plot is initially visible when opening the HTML.
+
+Inspect the full set of selectable observables, samples, diagrams, coupling values and candidate selections.
+
+### B. Authoritative numerical collection
+
+`sm_71003c13ee9a4ab8851d0b52d340adcd.tar.gz`
+
+and its SHA-256 file.
+
+Use the actual numerical collection as the authoritative source of histogram contents, cross sections, uncertainties and efficiencies.
+
+### C. Scientific review and implementation references
+
+- `FCCmue_CC_HH_SM_Comprehensive_Physics_Review_v2.0.zip`
+- `FCCmue_HH_PartonLevel_Baseline_Analysis_v1.2.1.zip`
+- `FCCmue_Presentation_MEGA_PROMPT_v1.0.zip`
+- Corresponding CC HH signal-generation package.
+- `Bkgs zip.zip`, containing the four background-generation packages.
+- Historical signal integration results.
+- Available generator process cards and model files.
+
+### D. Mandatory AGH formatting references
+
+- `Physics_I_Chap09_Tutorial_Slides_Final.tex`
+- `beamerthemeAGH.sty`
+- `beamercolorthemeAGH.sty`
+- `Thank_You_2.jpg`
+
+These four original formatting files are also included in the previous MEGA PROMPT package.
+
+Verify their availability and use the exact supplied formatting references.
+
+If any necessary input is unavailable, identify the resulting limitation and complete the supported portions without inventing numerical results.
+
+---
+
+## 3. Source hierarchy and scientific consistency
+
+Use the following source hierarchy:
+
+1. Original validated numerical collection and actual generator provenance.
+2. Actual analysis and model implementation.
+3. Independent scientific review v2.0.
+4. Interactive HTML data and scientific frame registry.
+5. Previously prepared MEGA PROMPT and scientific discussions.
+
+The HTML must guide the presentation structure and visual design, but it does not override the original numerical results or physically correct model definitions.
+
+Independently verify all significant numerical values, physical statements, mathematical expressions and Feynman topologies.
+
+If a discrepancy exists between the HTML preview and the authoritative numerical collection, use the verified numerical collection and document the correction.
+
+Do not blindly reproduce a previously generated diagram or numerical table simply because it appears in the HTML.
+
+---
+
+## 4. Mandatory scientific configuration
+
+Focus exclusively on the following principal physics configuration:
+
+| Parameter | Configuration |
+|---|---|
+| Collider | FCC–μe |
+| Energy benchmark | E1 |
+| Electron energy | 125 GeV |
+| Positive-muon energy | 2000 GeV |
+| Centre-of-mass energy | 1 TeV |
+| Electron polarization | 0% |
+| Antimuon polarization | 0% |
+| Signal benchmark | κ₃ = 1 |
+| Gauge-Higgs coupling modifiers | κV = κ₂V = 1 |
+| Higgs mass | 125 GeV |
+| Simulation level | Leading-order parton level |
+| Principal differential selection | PL00 |
+| P0 analyzed statistics | 7 million events |
+
+Verify these settings against the actual supplied files.
+
+The principal signal process is
+
+\[
+e^-\mu^+\rightarrow\nu_e\bar\nu_\mu HH
+\rightarrow\nu_e\bar\nu_\mu b\bar b b\bar b.
+\]
+
+Do not introduce P80 distributions into the main presentation.
+
+The complete two-polarization audit may be mentioned on the reproducibility slide, provided it is clearly distinguished from the seven-million-event P0 scientific dataset.
+
+Do not present detector simulation, parton showering, hadronization, realistic tagging, mistagging or final experimental sensitivity as completed investigations.
+
+---
+
+## 5. Mandatory AGH Beamer format
+
+Strictly follow the attached AGH reference presentation.
+
+Use:
+
+```latex
+\documentclass[aspectratio=1610,english]{beamer}
+
+\usetheme[parttitle=rightfooter]{AGH}
+```
+
+Preserve the original institutional design, including:
+
+- The 16:10 slide aspect ratio.
+- The AGH title-page format.
+- Institutional logo and sidebar.
+- Original colour theme.
+- Footer and frame numbering.
+- Latin Modern typography.
+- Mathematical notation and font conventions.
+- `block` and `alertblock` environments.
+- Top-aligned frames and columns.
+- Compact scientific source lines.
+- Boxed principal equations.
+- Original section and part organization.
+
+Use the established packages and conventions from the reference preamble, including TikZ, PGFPlots, booktabs, amsmath, graphicx and relevant mathematical and layout packages.
+
+Preserve the supplied theme files byte-for-byte wherever possible.
+
+Use the author and affiliation information from the supplied reference:
+
+**Hamzeh Khanpour**
+
+Faculty of Physics and Applied Computer Science
+
+AGH University of Krakow
+
+Do not invent additional affiliations, collaboration memberships, coauthorship or institutional endorsements.
+
+Do not reproduce unrelated Physics I tutorial content.
+
+The resulting presentation must resemble a professional scientific AGH presentation, not a generic commercial PowerPoint deck.
+
+---
+
+## 6. Conversion of the interactive HTML into scientific slides
+
+The final Beamer presentation must faithfully reproduce the scientific content and visual organization of the HTML preview.
+
+However, do not convert the presentation simply by taking screenshots of the HTML pages.
+
+Instead:
+
+- Recreate the important Feynman diagrams as vector-quality TikZ figures.
+- Regenerate scientific plots from the embedded or original numerical arrays.
+- Reconstruct tables using native LaTeX and booktabs.
+- Translate the interactive mathematical illustrations into scientifically accurate TikZ diagrams.
+- Translate important interactive states into separate panels, frames or Beamer overlays.
+- Include clickable internal navigation where scientifically useful.
+- Preserve the original interactive HTML as a supplementary scientific companion.
+
+For example, the interactive Feynman diagram selector must become a collection of individual diagram slides or readable comparison panels.
+
+The interactive κ₃ slider must become the full cross-section curve, the near-SM zoom, the minimum and the equal-rate comparison.
+
+The interactive candidate-cut selector must become threshold-scan curves, representative all-sample tables and scientifically interpreted rejection figures.
+
+The interactive differential-distribution selector must become a substantial collection of actual numerical distributions.
+
+Do not omit important physics merely because it was contained inside an interactive dropdown.
+
+A standard PDF cannot reproduce arbitrary HTML sliders and dynamic controls. Preserve the scientific information represented by those controls rather than falsely claiming that the PDF supports the same interaction.
+
+---
+
+## 7. Presentation structure and length
+
+Preserve the complete 60-frame scientific storyboard contained in `scientific_preview_frames.json` and `slide_inventory.csv`.
+
+Maintain the original frame identifiers S01–S60 in source comments and the slide provenance register.
+
+Where necessary, split individual scientific frames into readable subframes, for example S12a and S12b.
+
+Target approximately 60–75 main scientific frames, plus 15–25 backup frames.
+
+Do not enforce a fixed slide count at the expense of scientific completeness or readability.
+
+The title page, contents, bibliography and final thank-you slide are additional.
+
+Follow the scientific structure below.
+
+| Part | Scientific content | Original frame IDs |
+|---|---|---|
+| I | Motivation and experimental constraints | S01–S05 |
+| II | Asymmetric collider configuration and signal | S06–S09 |
+| III | Signal diagrams, Lagrangian and interference | S10–S15 |
+| IV | κ₃ scan and inclusive ambiguity | S16–S19 |
+| V | Four major background families | S20–S23 |
+| VI | Detailed CC process definitions and diagrams | S24–S29 |
+| VII | Detailed NC process definitions and diagrams | S30–S35 |
+| VIII | Inclusive cross sections and normalization | S36–S38 |
+| IX | Inclusive differential physics and suppression mechanisms | S39–S50 |
+| X | Angular observables and double-differential correlations | S51–S54 |
+| XI | Selection definitions, suppression studies and cutflows | S55–S57 |
+| XII | Scientific conclusions, validation and roadmap | S58–S60 |
+
+Every original scientific frame must be represented in the final presentation.
+
+---
+
+## 8. Part I — Scientific motivation and experimental constraints
+
+Introduce the Standard Model Higgs potential:
+
+\[
+V(\Phi)=-\mu^2\Phi^\dagger\Phi
++\lambda(\Phi^\dagger\Phi)^2.
+\]
+
+Derive the physical Higgs potential after electroweak symmetry breaking:
+
+\[
+V(h)=
+\frac12m_H^2h^2+
+\frac{m_H^2}{2v}h^3+
+\frac{m_H^2}{8v^2}h^4.
+\]
+
+Define:
+
+\[
+\lambda_{HHH}^{\mathrm{SM}}=\frac{3m_H^2}{v},
+\qquad
+\kappa_3=\kappa_\lambda
+=\frac{\lambda_{HHH}}{\lambda_{HHH}^{\mathrm{SM}}}.
+\]
+
+Reproduce the HTML Higgs potential visualization using several representative κ₃ values.
+
+Explain the distinction between an illustrative independent cubic-coupling deformation and a complete gauge-invariant effective field theory.
+
+Include a professional comparison of:
+
+- ATLAS constraints on κλ.
+- CMS constraints on κλ.
+- Combined ATLAS–CMS constraints.
+- Observed and expected intervals.
+- HH signal-strength limits.
+- κ₂V limits.
+
+Use the verified joint Run-2 publication underlying the HTML preview, with the correct SM reference line at κλ = 1.
+
+Recheck the original publication and identify any relevant newer results separately.
+
+Do not mix constraints obtained with incompatible datasets or coupling assumptions.
+
+Conclude the motivation section by explaining why differential Higgs-pair measurements are scientifically necessary.
+
+---
+
+## 9. Part II — Collider configuration and signal
+
+Create a professional asymmetric beam-collision diagram.
+
+Show the laboratory and centre-of-mass configurations.
+
+Derive:
+
+\[
+\sqrt{s}\simeq2\sqrt{E_{e^-}E_{\mu^+}}
+=1000\ \mathrm{GeV},
+\]
+
+and
+
+\[
+y_{\mathrm{CM}}
+=\frac12\ln\frac{125}{2000}
+=-1.3863.
+\]
+
+Explain the electron-positive-z convention.
+
+Show the complete charged-current signal topology, including both Higgs decays into bottom pairs.
+
+Introduce the four-bottom plus missing-transverse-momentum signature.
+
+Provide a verified table of the actual Monte Carlo model, generation version, beam configuration, masses, MadSpin treatment, coupling settings, branching fractions and event statistics.
+
+Clearly distinguish bottom partons from reconstructed b-tagged jets.
+
+---
+
+## 10. Part III — Mandatory signal Feynman diagrams
+
+This is a central requirement.
+
+Include all four restricted-model leading-order CC HH production topologies:
+
+1. s-channel virtual Higgs, followed by H* → HH.
+2. Quartic WWHH contact interaction.
+3. t-channel W exchange.
+4. u-channel W exchange.
+
+Present the four production diagrams individually or in sufficiently large comparison panels.
+
+Also include the corresponding four-bottom decay topologies.
+
+Do not omit the t- and u-channel diagrams merely because their coupling dependence is identical.
+
+For each diagram, explain:
+
+- External particles.
+- Propagators.
+- Interaction vertices.
+- Coupling dependence.
+- Physical contribution to the coherent amplitude.
+- Behavior when κ₃ is varied.
+
+### Mandatory Feynman diagram drawing convention
+
+Follow the standard established throughout the interactive HTML presentation:
+
+- Incoming electron at upper left.
+- Incoming antimuon at lower left.
+- Left-to-right production orientation.
+- Outgoing neutrinos or charged leptons branching upward and downward.
+- Blue solid fermion lines.
+- Correct fermion-flow arrows.
+- Golden or ochre wavy W and Z propagators.
+- Distinct photon propagators.
+- Distinct curly gluon propagators.
+- Purple dashed Higgs propagators.
+- Clearly labelled bottom and antibottom final states.
+- Visible interaction vertices.
+- Correct particle charges and flavour assignments.
+
+Where practical, use green labels or lines for outgoing neutrinos and green accents for bottom final states, while preserving a consistent diagram legend.
+
+Use high-quality TikZ or TikZ-Feynman source.
+
+If TikZ-Feynman introduces unnecessary compiler dependencies, use ordinary TikZ with explicitly defined fermion, scalar, vector and gluon styles.
+
+All diagram labels must remain readable at their actual projected slide size.
+
+### Mandatory physical validation
+
+Before including any diagram, verify:
+
+- Electric-charge conservation.
+- Fermion flow.
+- Flavour assignments.
+- Allowed Standard Model vertices.
+- Propagator identities.
+- External-state consistency.
+- Coupling-order compatibility.
+
+Use the HTML `diagrams.json` registry as a starting point, not as unquestionable proof of physical correctness.
+
+The background diagrams are representative tree-level examples, not exhaustive MadGraph diagram inventories.
+
+Do not introduce nonexistent vertices or claim an unsupported complete diagram count.
+
+---
+
+## 11. Effective Lagrangian and Feynman rules
+
+Introduce the implemented HHVBF UFO model using the appropriate terminology:
+
+**HEFT-inspired anomalous Higgs-coupling parameterization of vector-boson fusion.**
+
+Present the relevant effective Lagrangian:
+
+\[
+\begin{aligned}
+\mathcal L\supset{}&
+m_W^2W_\mu^+W^{-\mu}
+\left(1+2\kappa_V\frac hv+
+\kappa_{2V}\frac{h^2}{v^2}\right)
+\\
+&+\frac{m_Z^2}{2}Z_\mu Z^\mu
+\left(1+2\kappa_V\frac hv+
+\kappa_{2V}\frac{h^2}{v^2}\right)
+\\
+&-\kappa_3\frac{m_H^2}{2v}h^3.
+\end{aligned}
+\]
+
+Include the corresponding WWH, WWHH, ZZH, ZZHH and HHH vertex diagrams and Feynman rules.
+
+Verify all signs and combinatorial factors.
+
+Explain the UFO parameter mapping:
+
+- `CV` → κV.
+- `C2V` → κ₂V.
+- `C3` → κ₃.
+
+Distinguish numerical parameter-card values from MadGraph coupling-order restrictions.
+
+Do not describe the restricted coupling-modifier calculation as a complete SMEFT analysis.
+
+Derive the coherent amplitude:
+
+\[
+\mathcal M=
+\kappa_V\kappa_3\mathcal M_s+
+\kappa_{2V}\mathcal M_q+
+\kappa_V^2(\mathcal M_t+\mathcal M_u).
+\]
+
+For κV = κ₂V = 1, derive the quadratic cross-section dependence and explain the physical interference mechanism.
+
+---
+
+## 12. Part IV — Higgs self-coupling scan
+
+Use the actual historical 23-point P0 numerical integration scan.
+
+Independently reproduce the weighted quadratic fit.
+
+The previously verified regression anchor is:
+
+\[
+\sigma_{HH}(\kappa_3)=
+0.244821583
+-0.251956693\kappa_3
++0.081340272\kappa_3^2
+\quad\mathrm{fb}.
+\]
+
+Include:
+
+- Full scan over −10 ≤ κ₃ ≤ 10.
+- All 23 actual benchmark points.
+- Integration uncertainties.
+- Fitted curve and fit quality.
+- Near-SM zoom.
+- Destructive-interference minimum.
+- SM and alternative equal-rate hypotheses.
+- Stable-HH and HH → 4b normalization.
+
+The expected historical minimum is approximately
+
+\[
+\kappa_3^{\min}=1.548782,
+\]
+
+and the alternative coupling giving the fitted SM inclusive rate is approximately
+
+\[
+\kappa_3^{\mathrm{alternative}}=2.097564.
+\]
+
+Verify these numerical values before generating the figures.
+
+Distinguish the historical integration scan from the new million-event SM anchor.
+
+Explain that the inclusive degeneracy motivates the future differential investigation but has not yet been resolved.
+
+Do not interpret Monte Carlo fit uncertainties as experimental coupling uncertainties.
+
+---
+
+## 13. Part V — Complete background classification
+
+Construct a professionally designed visual classification of the four major background families:
+
+### Family I — CC irreducible four-bottom production
+
+\[
+e^-\mu^+\rightarrow
+\nu_e\bar\nu_\mu b\bar b b\bar b.
+\]
+
+### Family II — NC genuine four-bottom production
+
+\[
+e^-\mu^+\rightarrow
+e^-\mu^+b\bar b b\bar b.
+\]
+
+### Family III — Reducible heavy- and light-flavour processes
+
+Include representative bb̄cc̄ and bb̄jj mechanisms, subject to the actual process definitions.
+
+Explain their relevance to a future four-tag selection.
+
+### Family IV — Mixed-current processes
+
+One outgoing neutrino and one outgoing charged lepton, with an appropriately charged hadronic system.
+
+Include representative physically allowed mixed-current diagrams.
+
+Distinguish completed numerical calculations from prepared or proposed production campaigns.
+
+---
+
+## 14. Part VI — Complete CC background diagrams
+
+Present all retained and originally planned CC process categories:
+
+| ID | Process category |
+|---|---|
+| A01 | Full coherent inclusive CC 4b |
+| A02 | Electroweak CC 4b |
+| A03 | QCD-induced CC 4b |
+| A04 | EW–QCD interference |
+| A05 | Hbb̄ |
+| A06 | HZ |
+| A07 | ZZ |
+| A08 | Zbb̄ |
+
+Include the actual MadGraph process definitions and coupling-order restrictions.
+
+### Mandatory representative diagrams
+
+Include:
+
+- Electroweak continuum with virtual photon splitting.
+- Electroweak continuum with virtual Z splitting.
+- QCD continuum with virtual gluon splitting.
+- Higgs-associated bottom-pair production.
+- Possible HH* contribution to A05.
+- HZ production and decays.
+- ZZ production and decays.
+- Z-associated bottom-pair production.
+
+Explain the physical origin of low-mass enhancements, collinear configurations, soft-bottom production and resonance peaks.
+
+Explain the coherent amplitude relationship:
+
+\[
+|\mathcal M_{\mathrm{EW}}+\mathcal M_{\mathrm{QCD}}|^2
+=
+|\mathcal M_{\mathrm{EW}}|^2+
+|\mathcal M_{\mathrm{QCD}}|^2+
+2\mathrm{Re}
+(\mathcal M_{\mathrm{EW}}\mathcal M_{\mathrm{QCD}}^*).
+\]
+
+Clearly state that A03 and A04 are excluded from the current retained numerical collection, while QCD amplitudes and their interference remain included in A01.
+
+Do not confuse the MadGraph `QED` label with photon-only production.
+
+Do not treat A01 or A02 as pure signal-free backgrounds.
+
+Do not add A05–A08 as mutually exclusive contributions.
+
+---
+
+## 15. Part VII — Complete NC background diagrams
+
+Introduce the full neutral-current process and all available N01–N08 process cards.
+
+Include the four restricted-model NC HH fusion topologies.
+
+Include representative physically allowed diagrams for:
+
+- γγ-induced continuum.
+- γZ-induced continuum.
+- Zγ-induced continuum.
+- ZZ-mediated continuum.
+- QCD-induced bottom-pair splitting.
+- NC Hbb̄.
+- NC HZ.
+- NC ZZ.
+- NC Zbb̄.
+- Relevant lepton-line radiation.
+
+Use the established diagram atlas in the HTML.
+
+The combined main and backup slides must represent the complete set of 26 important diagram views from the interactive preview, subject to physical verification and documented correction.
+
+Give priority to the four CC signal diagrams and the principal CC/NC background mechanisms in the main presentation.
+
+Include forward-lepton scattering geometry and define the momentum-transfer variables:
+
+\[
+Q_e^2=-(p_e-p'_e)^2,
+\qquad
+Q_\mu^2=-(p_\mu-p'_\mu)^2.
+\]
+
+Explain photon-pole enhancement, forward acceptance, finite lepton masses, generation regularization and future charged-lepton vetoes.
+
+Do not generate invented NC cross sections or efficiencies.
+
+Where validated NC production results are unavailable, explicitly mark them as pending.
+
+---
+
+## 16. Part VIII — Inclusive cross sections and normalization
+
+Include complete P0 numerical tables and professional comparison figures.
+
+Verify the dedicated signal normalization:
+
+\[
+\sigma_{HH\rightarrow4b}
+=
+\sigma_{HH}
+\left[\mathrm{BR}(H\rightarrow b\bar b)\right]^2,
+\]
+
+using the adopted external branching fraction
+
+\[
+\mathrm{BR}(H\rightarrow b\bar b)=0.582.
+\]
+
+The expected current numerical anchor is:
+
+\[
+\sigma_{HH\rightarrow4b}^{\mathrm{SM}}
+\simeq0.02516179\ \mathrm{fb}.
+\]
+
+The following are regression anchors for the inclusive P0 table:
+
+| Sample | Cross section [fb] |
+|---|---:|
+| SM HH | 0.02516179 |
+| A01 FULL | 0.77954067 |
+| A02 EW | 0.37198127 |
+| A05 Hbb̄ | 0.18602228 |
+| A06 HZ | 0.11665145 |
+| A07 ZZ | 0.14074722 |
+| A08 Zbb̄ | 0.46850854 |
+
+Read the authoritative cross-section file and include the actual integration uncertainties.
+
+Also provide a separate NC cross-section and production-status table.
+
+Do not apply another branching-ratio factor to the direct four-bottom predictions.
+
+---
+
+## 17. Part IX — Mandatory inclusive differential distributions
+
+**All principal differential plots must be P0, PL00, at 1 TeV, before additional analysis-level cuts.**
+
+This is a strict presentation requirement.
+
+The primary purpose is to understand why the selections are physically motivated.
+
+Extract the actual numerical distributions from the recovered NPZ files and HTML payload.
+
+Do not digitize plot images or manually approximate their bin contents.
+
+### Priority Group A — Continuum-sensitive distributions
+
+Include prominently:
+
+- `min_mbb`
+- `max_mbb`
+- `min_m_pair_all6`
+- `min_dr`
+- `max_dr`
+- `all_dr`
+
+Explain minimum opposite-charge mass versus all-six-pair quantities.
+
+Show the important low-mass region with scientifically appropriate focused axis ranges.
+
+### Priority Group B — Ordered bottom kinematics
+
+Include all four:
+
+- `pt_b1`
+- `pt_b2`
+- `pt_b3`
+- `pt_b4`
+
+Give special emphasis to the fourth, softest bottom.
+
+Also include important distributions from:
+
+- `energy_b`
+- `eta_b`
+- `eta_b1`–`eta_b4`
+- `max_abs_eta`
+- `HT`
+
+Explain asymmetric laboratory kinematics and acceptance.
+
+### Priority Group C — Resonance reconstruction
+
+Include:
+
+- `m1`
+- `m2`
+- `m1_centered`
+- `m2_centered`
+- `mean_mH`
+- `max_mass_deviation_H`
+- `mass_asymmetry_HH`
+- `min_Z_mass_distance`
+- `DHH`
+- `DHZ`
+- `DZZ`
+- `DHZ_minus_DHH`
+- `DZZ_minus_DHH`
+
+Explain the Z peak near 91.2 GeV and Higgs peak at 125 GeV.
+
+Show the original and centered Higgs mass binning where useful.
+
+Do not interpret the narrow parton-level Higgs peak as detector mass resolution.
+
+### Priority Group D — Higgs-pair production and global event kinematics
+
+Include:
+
+- `m4b`
+- `pt_H1`
+- `pt_H2`
+- `y_H1`
+- `y_H2`
+- `pt4b`
+- `y4b`
+- `dr_HH`
+- `dphi_HH`
+- `dy_HH`
+- `pt_asymmetry_HH`
+
+Give the four-bottom invariant mass a particularly prominent role.
+
+Explain the physical HH threshold at 250 GeV.
+
+### Priority Group E — Missing momentum and recoil
+
+Include:
+
+- `ptmiss`
+- `missing_energy`
+- `m_recoil`
+- `m_nunu`
+- `y_nunu`
+
+Demonstrate the LO momentum and recoil relationships for the exclusive CC final state.
+
+Avoid presenting mathematically redundant distributions as independent discriminating information.
+
+### Presentation coverage requirement
+
+Include the most important distributions from all five groups in the main presentation.
+
+Move additional energies, rapidities, alternative mass definitions and supporting kinematic variables to well-organized backup slides where necessary.
+
+Do not omit an entire observable family.
+
+Prepare a coverage register identifying which of the 82 one-dimensional definitions appears in the main slides, backup slides or supplementary figure gallery.
+
+The objective is a scientifically complete presentation, not an unreadable collection of 82 plots on a few slides.
+
+---
+
+## 18. Plot design and numerical requirements
+
+Use actual numerical bin edges, bin contents and uncertainties.
+
+Follow the professional plotting conventions established in the HTML and analysis v1.2.1.
+
+Use consistent sample colours:
+
+- SM HH: blue.
+- A01 FULL: black.
+- A02 EW: green.
+- A05 Hbb̄: orange.
+- A06 HZ: light blue.
+- A07 ZZ: purple.
+- A08 Zbb̄: grey or another clearly distinguishable validated reference colour.
+
+Use distinct line styles in addition to colour.
+
+Prefer square or near-square scientific figures.
+
+For the principal continuum, mass and angular distributions, include both:
+
+\[
+\frac{d\sigma}{dx}
+\]
+
+and
+
+\[
+\frac1{\sigma_{\mathrm{in-range}}}
+\frac{d\sigma}{dx},
+\]
+
+where appropriate.
+
+Use linear and logarithmic scales when they reveal complementary physics.
+
+Do not duplicate every possible rendering mode unnecessarily.
+
+For key observables, show absolute and normalized distributions side by side or on successive frames.
+
+Preserve the correct bin-width normalization.
+
+For multi-entry observables, explain the number of entries per event.
+
+Use covariance-aware normalized uncertainties where the necessary information is available.
+
+Do not add arbitrary positive values to empty bins merely to display them logarithmically.
+
+Do not silently remove statistically inconvenient regions.
+
+Where the plotting range is focused, distinguish the displayed interval from the normalization interval.
+
+Use vector PDF figures for the final slides. Produce high-resolution PNG previews separately.
+
+Do not use the coarse, rounded numerical arrays previously displayed in the main chat when the full-resolution original arrays are available.
+
+---
+
+## 19. Complete investigation of background-suppression mechanisms
+
+The presentation must not focus exclusively on low-mass continuum suppression.
+
+Provide dedicated scientific discussion of all the following mechanisms:
+
+### A. Low-mass continuum rejection
+
+Minimum bb̄ invariant mass, virtual photon and gluon splitting.
+
+### B. Collinear continuum rejection
+
+All-six-pair angular separation and minimum ΔR.
+
+### C. Soft-bottom suppression
+
+Ordered bottom transverse momenta, particularly the softest bottom.
+
+### D. Inclusive CC four-bottom suppression
+
+Complete response of A01 to all baseline selections.
+
+### E. Electroweak contribution suppression
+
+A02 response to continuum, resonance and kinematic selections.
+
+### F. Z-resonance rejection
+
+HZ, ZZ and Zbb̄ samples, reconstructed masses and Higgs windows.
+
+### G. Competing resonance hypotheses
+
+DHH, DHZ, DZZ and the joint HHCUT.
+
+### H. Difficult Higgs-rich contributions
+
+A05 resonance overlap and its HH-like distributions.
+
+### I. Low four-bottom mass suppression
+
+The HH production threshold and low-mass reference populations.
+
+### J. Missing momentum and recoil
+
+Actual discriminatory performance, including selections that do not improve relative signal retention.
+
+### K. NC-specific rejection
+
+Forward charged leptons, momentum transfer, lepton tagging and potential vetoes.
+
+Explain which mechanisms have been numerically evaluated and which remain future investigations.
+
+Do not automatically interpret a physically motivated variable as an effective selection.
+
+---
+
+## 20. Higgs-pair reconstruction and angular-observable geometry
+
+Reproduce the important interactive mathematical illustrations from the HTML using TikZ.
+
+Include:
+
+- All four opposite-charge bottom-pair combinations.
+- The two disjoint charge-compatible pairings.
+- Higgs-mass-distance minimization.
+- Candidate ordering by laboratory energy.
+- Minimum ΔR geometry in η–φ space.
+- Laboratory four-bottom flight direction.
+- Lorentz boost to the four-bottom rest frame.
+- The two decay planes.
+- Raw cross-product vectors.
+- Normalized decay-plane normals.
+- Higgs-candidate flight direction.
+- Helicity-angle definitions.
+
+The pairing procedure is based on
+
+\[
+D_{HH}=
+\min_{\mathcal P}
+\left[(m_a-m_H)^2+(m_b-m_H)^2\right].
+\]
+
+Derive the angular observables:
+
+\[
+O_\Phi=\mathbf q_{12}\cdot\mathbf q_{34},
+\]
+
+\[
+O_\Theta=\mathbf q_{12}\cdot\hat{\mathbf F},
+\]
+
+\[
+\cos\Theta=\hat{\mathbf n}_{12}\cdot\hat{\mathbf F},
+\]
+
+\[
+|\cos\chi|
+=
+|\hat{\mathbf p}_{H_1}^{\,*}\cdot\hat{\mathbf F}|.
+\]
+
+Include the relationship between raw and normalized observables:
+
+\[
+O_\Phi=
+|\mathbf q_{12}||\mathbf q_{34}|\cos\Phi,
+\]
+
+\[
+O_\Theta=|\mathbf q_{12}|\cos\Theta.
+\]
+
+Include the signed decay-plane angle and individual Higgs helicity angles.
+
+Reproduce the exact implementation conventions.
+
+Use separate, readable mathematical and geometric frames rather than placing all derivations on a single overcrowded slide.
+
+Clearly distinguish illustrative geometry from actual reconstructed events.
+
+---
+
+## 21. Part X — Important angular distributions
+
+Include, at minimum, the following P0 PL00 distributions:
+
+- `O_Phi`
+- `O_Theta`
+- `cosTheta`
+- `abs_coschi`
+- `cosPhi`
+- `coschi`
+- `phi_planes_signed`
+- `abs_cos_theta1_star`
+- `abs_cos_theta2_star`
+
+Show the four principal angular observables prominently in the main presentation.
+
+Use the additional signed and helicity-angle distributions to demonstrate the supplementary mathematical and scalar-decay consistency checks.
+
+Explain the physics information contained in each distribution.
+
+Do not claim that a single SM benchmark establishes differential κ₃ sensitivity.
+
+---
+
+## 22. Mandatory double-differential distributions
+
+Include the most scientifically important two-dimensional correlations.
+
+The following are mandatory priorities:
+
+\[
+(m_1,m_2),
+\]
+
+\[
+(m_{b\bar b}^{\min},\Delta R_{\min}),
+\]
+
+\[
+(p_{T,b_4},m_{b\bar b}^{\min}),
+\]
+
+\[
+(p_{T,b_4},\Delta R_{\min}),
+\]
+
+\[
+(m_{4b},O_\Phi),
+\]
+
+\[
+(m_{4b},O_\Theta),
+\]
+
+\[
+(m_{4b},\cos\Theta),
+\]
+
+\[
+(m_{4b},|\cos\chi|),
+\]
+
+and
+
+\[
+(D_{HZ}-D_{HH},D_{ZZ}-D_{HH}).
+\]
+
+Use actual stored two-dimensional numerical data.
+
+Provide particular emphasis on:
+
+- Signal versus A01 FULL.
+- Signal versus A05 Hbb̄.
+- HH, HZ and ZZ resonance structures.
+- Continuum correlations.
+- Mass-dependent angular behavior.
+
+Use physically correct bin boundaries and bin-area normalization.
+
+Use common colour scales when comparing equivalent densities.
+
+Distinguish absolute differential densities from normalized densities and integrated bin fractions.
+
+Include marginal projections where informative.
+
+Do not apply artificial smoothing.
+
+Where a two-dimensional distribution is sparse, report the statistical limitation.
+
+Document the coverage of all 30 stored double-differential definitions.
+
+---
+
+## 23. Mass-sliced angular distributions
+
+Reproduce the important mass-sliced angular investigations from the interactive HTML.
+
+The expected mass intervals are:
+
+- 0–250 GeV.
+- 250–300 GeV.
+- 300–400 GeV.
+- 400–500 GeV.
+- 500–650 GeV.
+- 650–800 GeV.
+- 800–1000 GeV.
+
+Verify the actual stored slice definitions.
+
+Use representative mass-sliced comparisons in the main presentation and the remaining important combinations in the backup material.
+
+Every mass-sliced plot must explicitly print the mass interval.
+
+Indicate when a sample has zero in-range weight and its normalized shape is undefined.
+
+Do not present a zero-area distribution as a flat normalized shape.
+
+Explain why the low-mass region should be preserved for the future Higgs self-coupling investigation.
+
+---
+
+## 24. Part XI — Baseline and candidate selection definitions
+
+Only after explaining the inclusive differential distributions should you introduce the selection table.
+
+| Selection | Additional requirement |
+|---|---|
+| PL00 | No additional analysis-level kinematic cuts |
+| PL01 | All four bottoms satisfy \(|\eta_b|<5\) |
+| PL01_PT | All four bottoms satisfy \(p_{T,b}>20\) GeV |
+| PL02 | All six pairs satisfy \(\Delta R_{ij}>0.4\) |
+| PL03 | Both reconstructed masses satisfy \(110<m_i<130\) GeV |
+| HHCUT study | \(D_{HH}<D_{HZ}\) and \(D_{HH}<D_{ZZ}\) |
+
+Verify the exact implemented definitions.
+
+Explain the PL_REF branch and the two separate HHCUT study branches.
+
+Distinguish the nominal baseline from independent candidate thresholds and historical selections.
+
+Do not prematurely introduce additional candidate cuts into PL03.
+
+---
+
+## 25. Complete all-sample candidate-cut studies
+
+Use the actual P0 candidate-cut scan and candidate-comparison tables.
+
+Generate professional threshold-scan and all-sample comparison figures.
+
+Investigate the response of all seven retained samples to:
+
+- Minimum bb̄ invariant-mass thresholds.
+- Minimum ΔR thresholds.
+- Softest-bottom transverse-momentum thresholds.
+- Pseudorapidity acceptance.
+- Alternative Higgs mass windows.
+- Missing-transverse-momentum thresholds.
+- Recoil-mass thresholds.
+- Four-bottom mass thresholds.
+- Resonance-distance thresholds.
+- Angular thresholds.
+- Joint HHCUT.
+
+Include representative threshold scans in the main slides and detailed numerical comparisons in the appendix.
+
+Show signal retention and reference-sample retention or rejection for every available process.
+
+Do not restrict the study to HH versus A01.
+
+Pay particular attention to the suppression of HZ, ZZ, Zbb̄ and the different behavior of A05.
+
+Always identify the parent selection.
+
+Do not mix independent PL00 efficiencies with additional PL02 or PL03 efficiencies.
+
+Do not multiply efficiencies as if the corresponding selections were independent.
+
+Distinguish promising physical selection candidates from finalized optimized requirements.
+
+---
+
+## 26. Final P0 cutflow tables and figures
+
+Include the complete validated cutflow for:
+
+- SM HH.
+- A01 FULL.
+- A02 EW.
+- A05 Hbb̄.
+- A06 HZ.
+- A07 ZZ.
+- A08 Zbb̄.
+
+Show the complete nested sequence:
+
+PL00 → PL01 → PL01_PT → PL02 → PL03.
+
+Then show the additional HHCUT study separately.
+
+Produce:
+
+1. Complete cross-section table in fb.
+2. Complete simulated-event-count table.
+3. Cumulative efficiency table.
+4. Relative step-efficiency table.
+5. Cutflow graph on logarithmic scale.
+6. Signal-retention versus reference-rejection comparison.
+7. Joint HHCUT efficiency and rejection figure.
+
+Include actual statistical and integration uncertainties.
+
+Use covariance-aware propagation where applicable.
+
+The expected principal numerical regression anchors are:
+
+\[
+\sigma_{\mathrm{HH}}^{\mathrm{PL03}}
+\simeq0.01923367\ \mathrm{fb},
+\]
+
+\[
+\sigma_{\mathrm{A01}}^{\mathrm{PL03}}
+\simeq0.02853927\ \mathrm{fb},
+\]
+
+and
+
+\[
+\sigma_{\mathrm{A01}}^{\mathrm{PL03+HHCUT}}
+\simeq0.02678686\ \mathrm{fb}.
+\]
+
+Verify every entry against the numerical collection.
+
+Do not compute a physical total background, significance or S/B by adding overlapping sample predictions.
+
+---
+
+## 27. Part XII — Scientific conclusions and unresolved issues
+
+Devote sufficient attention to the actual physics findings, not simply the software implementation.
+
+Explain:
+
+- The destructive-interference minimum.
+- The inclusive κ₃ ambiguity.
+- The strong low-mass continuum enhancement.
+- The relevance of soft-bottom and angular selections.
+- The physical HH threshold.
+- The strong suppression of Z-rich contributions through Higgs mass windows.
+- The additional rejection achieved by HHCUT.
+- The importance of selection correlations.
+- The unresolved A05 resonance overlap.
+- The future role of mass-dependent angular information.
+
+Give the A05 issue a dedicated scientific discussion.
+
+Explain why the separately generated A05 selected rate exceeds the corresponding A01 rate.
+
+Do not assert a definitive microscopic cause without verified model-matching evidence.
+
+Discuss the possible HH-like overlap, generator-level normalization, resonance content, native widths and decay-chain conventions.
+
+Clearly distinguish numerical reproducibility from physical model validity.
+
+Include the verified numerical-validation statistics and the limitations of sparse histogram bins.
+
+Conclude with a scientifically prioritized roadmap covering:
+
+1. Completion of current SM interpretation.
+2. CC model and resonance matching.
+3. NC production and validation.
+4. Reducible and mixed-current investigations.
+5. Analysis of the remaining κ₃ benchmarks.
+6. Differential quadratic coupling fits.
+7. Investigation of the inclusive degeneracy.
+8. Final selection optimization.
+9. Future detector-level studies.
+10. Publication preparation.
+
+---
+
+## 28. Scientific references
+
+Include compact references on the relevant slides and a final bibliography.
+
+Verify the original experimental and theoretical publications.
+
+In particular, include:
+
+- Relevant ATLAS and CMS Higgs-pair publications.
+- The official combined ATLAS–CMS analysis.
+- Cao et al., Physical Review D 109, 073005 (2024).
+- Han et al., Physical Review D 103, 013002 (2021).
+- Relevant HHVBF effective-coupling model references.
+- Relevant FCC and muon–electron collider literature.
+
+Clearly distinguish literature results from our own numerical predictions.
+
+Do not claim direct numerical agreement with calculations performed at incompatible collision energies, simulation levels or selection conditions.
+
+---
+
+## 29. Backup-slide requirements
+
+Prepare an organized scientific appendix covering:
+
+- Complete generator configuration.
+- Exact process-card inventory.
+- Additional CC and NC Feynman topologies.
+- Full signal-diagram inventory with Higgs decays.
+- Additional one-dimensional distributions.
+- Additional two-dimensional correlations.
+- Detailed angular derivations.
+- All important mass-sliced distributions.
+- Additional candidate-threshold comparisons.
+- Alternative selection branches.
+- Detailed statistical and integration uncertainties.
+- Historical coupling-scan numerical table.
+- Fit coefficients and covariance.
+- Numerical reproducibility and scientific limitations.
+- Native model-matching requirements.
+
+Use internal navigation buttons where helpful.
+
+The backup slides must make the presentation useful during an extended scientific discussion with collaborators.
+
+---
+
+## 30. Slide-layout and readability standards
+
+Every slide should have a clearly identifiable scientific message.
+
+Use concise explanatory text, mathematically precise equations and sufficiently large figures.
+
+Prefer:
+
+- One principal scientific idea per frame.
+- One or two major figures per frame.
+- Four-panel layouts only where labels and legends remain readable.
+- Approximately balanced text and figure columns.
+- Consistent plot dimensions.
+- Clear process and selection labels.
+- Compact explanatory source lines.
+- Professional use of `block` and `alertblock`.
+
+For figure-only comparison slides, use the available AGH text area efficiently.
+
+Do not reduce entire frames to tiny fonts to force excessive content onto one slide.
+
+Split crowded frames into separate slides.
+
+Do not stretch or distort scientific figures.
+
+Do not crop labels, legends or axis annotations.
+
+The final presentation must remain readable when projected in a collaboration meeting.
+
+---
+
+## 31. Mandatory final thank-you slide
+
+Use the original attached `Thank_You_2.jpg`.
+
+Preserve the exact closing-slide style of the reference presentation:
+
+```latex
+\begin{frame}[plain]
+\begin{center}
+\includegraphics[
+    width=0.85\paperwidth,
+    height=0.85\paperheight,
+    keepaspectratio
+]{Thank_You_2.jpg}
+\end{center}
+\end{frame}
+```
+
+Do not replace it with a newly generated image.
+
+The thank-you slide must be the final visible closing frame.
+
+---
+
+## 32. Required reproducible package structure
+
+Create the final package:
+
+`FCCmue_HH_Comprehensive_Scientific_Presentation_P0_E1_AGH_v1.0`
+
+Use a clean organization similar to:
+
+```text
+FCCmue_HH_Comprehensive_Scientific_Presentation_P0_E1_AGH_v1.0/
+    FCCmue_HH_Comprehensive_Scientific_Presentation_P0_E1_AGH_v1.0.tex
+    FCCmue_HH_Comprehensive_Scientific_Presentation_P0_E1_AGH_v1.0.pdf
+
+    beamerthemeAGH.sty
+    beamercolorthemeAGH.sty
+    Thank_You_2.jpg
+
+    sections/
+        introduction.tex
+        signal.tex
+        theory.tex
+        kappa_scan.tex
+        backgrounds_cc.tex
+        backgrounds_nc.tex
+        cross_sections.tex
+        distributions.tex
+        angles.tex
+        selections.tex
+        conclusions.tex
+        backup.tex
+
+    diagrams/
+        tikz/
+        pdf/
+
+    figures/
+        coupling_scan/
+        continuum/
+        bottom_kinematics/
+        resonances/
+        higgs_pair/
+        recoil/
+        angular/
+        correlations/
+        mass_slices/
+        candidate_cuts/
+        cutflows/
+        validation/
+
+    tables/
+    numerical_data/
+    scripts/
+    interactive/
+    validation/
+
+    README.md
+    BUILD_INSTRUCTIONS.md
+    SLIDE_INVENTORY.csv
+    FIGURE_PROVENANCE.csv
+    DIAGRAM_VALIDATION.csv
+    OBSERVABLE_COVERAGE.csv
+    PRESENTATION_VALIDATION.json
+    SCIENTIFIC_ISSUE_REGISTER.md
+    SHA256SUMS
+```
+
+The exact folder structure may be adapted if necessary, but all dependencies must be included.
+
+Preserve the original interactive HTML companion under the `interactive/` directory.
+
+Do not modify the original numerical archive.
+
+Avoid absolute paths to CERN, EOS, AFS or temporary working directories.
+
+The presentation source must compile from a clean extracted package.
+
+---
+
+## 33. Mandatory validation and quality assurance
+
+Execute the complete workflow before delivering the presentation.
+
+### Gate C1 — Source and numerical verification
+
+Verify the SHA-256 checksums of the supplied packages.
+
+Inspect all scientific source data.
+
+Confirm that the principal numerical results are P0, E1, κ₃ = 1 and PL00 wherever required.
+
+Verify cross-section normalization, bin contents, candidate efficiencies and final cutflow values.
+
+### Gate C2 — Scientific diagram validation
+
+Verify every important Feynman topology.
+
+Maintain a diagram inventory linking:
+
+- Diagram ID.
+- Current type.
+- Process definition.
+- External particles.
+- Internal fields.
+- Vertex validation.
+- Relevant slide numbers.
+- Representative or exhaustive status.
+
+### Gate C3 — Plot and table validation
+
+Verify that every numerical figure and table is traceable to authoritative numerical data.
+
+Maintain a figure provenance register containing the sample, polarization, coupling benchmark, selection, observable key, normalization and numerical source.
+
+Check that no selected P80 review figure has accidentally been reused as an inclusive P0 figure.
+
+### Gate C4 — Actual LaTeX compilation
+
+Compile the complete presentation using the appropriate LaTeX engine.
+
+Use multiple compilation passes as needed for navigation, cross-references and bibliography.
+
+Resolve missing packages, missing figures, undefined commands and compilation errors.
+
+Inspect all significant overfull-box warnings.
+
+Do not deliver uncompiled LaTeX source as though a successful PDF build has occurred.
+
+### Gate C5 — Visual slide inspection
+
+Render every PDF page.
+
+Systematically inspect the complete presentation.
+
+Correct:
+
+- Overflow.
+- Cropped figures.
+- Overlapping text.
+- Unreadable axis labels.
+- Incorrect equation alignment.
+- Inconsistent diagram sizes.
+- Misplaced footers.
+- Missing scientific source references.
+- Incorrect AGH formatting.
+
+If content is crowded, split the frame rather than excessively shrinking it.
+
+### Gate C6 — Final package verification
+
+Verify that every referenced dependency exists.
+
+Test compilation from a fresh extracted copy.
+
+Check the final ZIP archive and its checksums.
+
+Document the final number of logical frames, rendered PDF pages, Feynman diagrams, numerical plots and tables.
+
+Distinguish Beamer overlays from substantive scientific frames.
+
+Do not claim that any test has passed unless it was actually executed.
+
+---
+
+## 34. Mandatory scientific safeguards
+
+The following mistakes are prohibited:
+
+- Invented cross sections or uncertainties.
+- Fabricated NC numerical results.
+- Unsupported Feynman diagrams.
+- Incorrect fermion-flow arrows.
+- Nonexistent Standard Model vertices.
+- Confusion between QED coupling orders and photon-only contributions.
+- Addition of overlapping CC samples as independent backgrounds.
+- Treating A01 or A02 as pure signal-free backgrounds.
+- Treating A05 as an established exclusive background.
+- Mixing P0 and P80 principal distributions.
+- Mixing PL00 and selected distributions without clear labels.
+- Incorrect branching-ratio normalization.
+- Incorrect angular reference frames.
+- Incorrect bin-width or bin-area normalization.
+- Artificial numerical smoothing.
+- Misleading statistical interpretation of sparse or empty bins.
+- Detector-performance claims from idealized parton-level calculations.
+- Premature claims of final κ₃ sensitivity.
+- Claims that the inclusive degeneracy has already been resolved.
+- Reuse of static HTML screenshots instead of scientific vector figures.
+- Generic presentation styling instead of the original AGH design.
+
+Where a necessary physical interpretation remains unresolved, explain the limitation transparently.
+
+---
+
+## 35. Final mandatory deliverables
+
+Provide direct download links to:
+
+1. The complete compiled AGH Beamer presentation PDF.
+2. The main LaTeX Beamer source file.
+3. The complete self-contained presentation ZIP package.
+4. The SHA-256 checksum file.
+5. The slide inventory.
+6. The presentation validation report.
+7. The reproducibility and compilation guide.
+
+The ZIP must contain all important scientific figures, diagram source files, tables, theme files and numerical provenance information.
+
+Also provide a concise final report answering:
+
+- How many scientific slides were produced?
+- How many Feynman diagrams are included?
+- Are all four CC signal diagrams present?
+- Are all important CC and NC background mechanisms represented?
+- How many 1D and 2D observable definitions are included?
+- Are all principal distributions P0 and PL00?
+- Are the complete cutflow tables present?
+- Does the PDF compile successfully?
+- Was every rendered slide inspected?
+- Is the original AGH presentation style preserved?
+- Which scientific limitations remain?
+
+---
+
+## 36. Final execution instruction
+
+The interactive HTML preview has already been prepared and reviewed.
+
+Proceed directly to the complete final AGH Beamer presentation implementation.
+
+Preserve the scientific narrative of the HTML, but improve its suitability for a formal research presentation through professional LaTeX typography, physically validated Feynman diagrams, full-resolution numerical plots, clear mathematical derivations and readable slide layouts.
+
+Include all important signal and background Feynman diagrams.
+
+Include most of the scientifically important differential distributions, especially those relevant to continuum suppression, inclusive CC suppression, Z-resonance rejection, Higgs reconstruction, angular correlations and the future self-coupling investigation.
+
+Give scientific completeness and presentation quality higher priority than an arbitrary slide-count restriction.
+
+Do not merely describe what should be done.
+
+**Generate, compile, validate and deliver the complete final `.tex`, `.pdf` and presentation ZIP package now.**

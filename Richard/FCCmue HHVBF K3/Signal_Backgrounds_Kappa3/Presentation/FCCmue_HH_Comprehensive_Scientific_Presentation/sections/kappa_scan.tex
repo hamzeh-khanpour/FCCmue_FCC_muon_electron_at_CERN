@@ -1,0 +1,44 @@
+\part{IV. Coupling scan}
+
+% S16 | main
+\begin{frame}[t,label=S16]{Historical 23-point cross-section scan}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.63\textheight,keepaspectratio]{figures/studies/scan_full.pdf}\par}
+\par\textbf{Physics message:} The stable-HH rate has a quadratic coupling dependence over $-10\leq\kappa_3\leq10$. The historical scan used 30k events per integration point.
+%\SourceLine{Historical P0 E1 scan\_points.csv; weighted fit; green shading is the matched LHC interval.}
+\end{frame}
+
+% S17 | main
+\begin{frame}[t,label=S17]{Near-SM destructive-interference minimum}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.57\textheight,keepaspectratio]{figures/studies/scan_zoom.pdf}\par}
+\[\sigma_{HH}=0.244822-0.251957\kappa_3+0.0813403\kappa_3^2\quad[\mathrm{fb}].\]
+\[\kappa_3^{\min}=-\frac B{2C}=1.548782,\qquad \sigma_{\min}=0.0497086\ \mathrm{fb}.\]
+
+%\SourceLine{Historical integration fit: $\chi^2/\mathrm{dof}=13.38/20$; integration errors only.}
+\end{frame}
+
+% S18 | main
+\begin{frame}[t,label=S18]{Two distinct couplings, one fitted inclusive rate}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.57\textheight,keepaspectratio]{figures/studies/scan_4b.pdf}\par}
+\[\boxed{\kappa_3=1\quad\text{or}\quad\kappa_3=-B/C-1\simeq2.097564.}\]
+The historical stable-HH fitted SM rate is 0.074205 fb. The displayed four-bottom curve applies the external factor $0.582^2$; it is not an independent 4b integration.
+%\SourceLine{Historical P0 scan. Current million-event SM anchor is shown later, separately.}
+\end{frame}
+
+% S19 | main
+\begin{frame}[t,label=S19]{Differential strategy beyond the total rate}
+\small
+\begin{block}{Bin-level model}
+\[\sigma_i(\kappa_3)=A_i+B_i\kappa_3+C_i\kappa_3^2.\] Here $i$ denotes an invariant-mass bin, angular bin or multidimensional bin.
+\end{block}
+\begin{block}{Next test}
+Compare the templates $\{\sigma_i(1)\}$ and $\{\sigma_i(2.0976)\}$, using matched backgrounds and covariance. Determine whether the total-rate ambiguity survives the differential information.
+\end{block}
+\begin{alertblock}{Present limitation}
+Only the SM differential collection is validated in this talk. A coupling-dependent shape fit and a physical sensitivity are not yet established.
+\end{alertblock}
+
+%\SourceLine{Cao et al.; Han et al.; current signal campaign inventory.}
+\end{frame}

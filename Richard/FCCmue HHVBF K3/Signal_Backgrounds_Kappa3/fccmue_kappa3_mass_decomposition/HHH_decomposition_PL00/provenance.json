@@ -1,0 +1,33 @@
+{
+  "source": "/eos/user/h/hakhanpo/FCCmue_HH_PartonLevel_Baseline_Analysis_v1.2.1/runs/23307b263ca99bec/collections/full_57735fbb8a3440a2a4c8eae27863b0fd",
+  "manifest_id": "9f66829fb1b73a116852730f0dc0888afe8417f9435ce7d873f8bb73791742c0",
+  "selection": "PL00",
+  "kappa_grid": [
+    -10.0,
+    -5.0,
+    -3.0,
+    -2.0,
+    -1.0,
+    0.0,
+    0.1,
+    0.5,
+    0.7,
+    0.8,
+    0.9,
+    1.0,
+    1.1,
+    1.2,
+    1.3,
+    1.5,
+    1.9,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    7.0,
+    10.0
+  ],
+  "fit": "Independent-benchmark per-bin WLS, absolute HH->4b bin rates; zero variance omitted (not interpreted as exact zero); no clipping or constrained fit; window fits use the mass projection of m4b__ptmiss including all ptmiss flow bins, with exact equal-weight multinomial covariance and shared integration uncertainty; fitted coefficients not event probabilities. Ratio masked for nonphysical Gram, poor fit or A<=3 standard errors. Fit uncertainty conditional on independence of benchmark samples. No between-bin coefficient covariance exported.",
+  "bins_fitted": 38,
+  "bins_quality_flag_pass": 37
+}

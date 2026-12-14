@@ -1,0 +1,86 @@
+\part{I. Motivation}
+
+% S01 | main
+\begin{frame}[t,label=S01]{Why measure the Higgs self-coupling?}
+\small
+\begin{block}{The scalar potential}
+The Higgs mass determines the local curvature at the electroweak vacuum. The cubic and quartic interactions probe additional information about the potential.
+\end{block}
+\begin{block}{Direct access through Higgs pairs}
+HH production involves the trilinear interaction in a coherent amplitude, alongside gauge-Higgs interactions. An inclusive measurement alone can leave a coupling ambiguity.
+\end{block}
+\begin{alertblock}{Our aim}
+Use the $\mu^+e^-$ VBF channel, its $4b$ final state, and mass-dependent angular information to investigate the ambiguity.
+\end{alertblock}
+
+%\SourceLine{Theory; Cao et al., PRD 109 (2024) 073005; Han et al., PRD 103 (2021) 013002.}
+\end{frame}
+
+% S02 | main
+\begin{frame}[t,label=S02]{From the doublet potential to physical Higgs interactions}
+\small
+\begin{block}{Electroweak symmetry breaking}
+\[V(\Phi)=-\mu^2\Phi^\dagger\Phi+\lambda(\Phi^\dagger\Phi)^2,\quad
+\Phi=\frac1{\sqrt2}\binom{0}{v+h}.\]
+\[v^2=\mu^2/\lambda,\qquad m_H^2=2\lambda v^2.\]
+\[\boxed{V(h)=\tfrac12 m_H^2h^2+\tfrac{m_H^2}{2v}h^3+\tfrac{m_H^2}{8v^2}h^4+\mathrm{const.}}\]
+\end{block}
+\begin{block}{Physical cubic coupling}
+\[V\supset \frac{\lambda_{HHH}}{3!}h^3,\qquad \lambda_{HHH}^{\rm SM}=\frac{3m_H^2}{v}\simeq190.5\ \mathrm{GeV}.\]
+\end{block}
+%\SourceLine{SM tree-level potential; $m_H=125$ GeV, $v\simeq246$ GeV.}
+\end{frame}
+
+% S03 | main
+\begin{frame}[t,label=S03]{The coupling-modifier framework}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.51\textheight,keepaspectratio]{figures/studies/potential.pdf}\par}
+\[\kappa_3\equiv\kappa_\lambda=\lambda_{HHH}/\lambda_{HHH}^{\rm SM},\qquad
+\kappa_V=\kappa_{2V}=1.\]
+\textbf{Interpretation:} the curves illustrate a local cubic deformation at fixed mass and quartic term. This is not a global vacuum-stability calculation.
+%\SourceLine{Analytic illustration; HHVBF anomalous-coupling model.}
+\end{frame}
+
+% S04 | main
+\begin{frame}[t,label=S04]{ATLAS and CMS: matched Run-2 constraints}
+\small
+{\centering\includegraphics[width=.98\linewidth,height=.61\textheight,keepaspectratio]{figures/studies/lhc_limits.pdf}\par}
+\textbf{Joint observed 95\% CL:} $-0.71<\kappa_\lambda<6.1$, $0.73<\kappa_{2V}<1.3$. One modifier varied at a time.
+%\SourceLine{ATLAS + CMS, PRL 137, 131803 (2026), Table I; 13 TeV, 126--140 fb$^{-1}$.}
+\end{frame}
+
+% S04b | main
+\begin{frame}[t,label=S04b]{Numerical experimental limits and interpretation}
+\small
+{\centering \footnotesize\setlength{\tabcolsep}{3.0pt}\renewcommand{\arraystretch}{1.2}\begin{tabular}{lrrr}\toprule
+Experiment & $\kappa_\lambda$ obs. & $\kappa_\lambda$ exp. & $\mu_{HH}$ obs./exp.\\\midrule
+ATLAS & $[-1.3,7.2]$ & $[-1.7,7.2]$ & 2.9 / 2.4\\
+CMS & $[-1.4,6.6]$ & $[-2.2,8.0]$ & 3.5 / 2.6\\
+Joint & $[-0.71,6.1]$ & $[-1.3,6.7]$ & 2.5 / 1.7\\
+\bottomrule\end{tabular}\par}
+{\centering \footnotesize\setlength{\tabcolsep}{3.0pt}\renewcommand{\arraystretch}{1.2}\begin{tabular}{lrr}\toprule
+Experiment & $\kappa_{2V}$ obs. & $\kappa_{2V}$ exp.\\\midrule
+ATLAS & $[0.57,1.5]$ & $[0.41,1.7]$\\
+CMS & $[0.66,1.4]$ & $[0.63,1.4]$\\
+Joint & $[0.73,1.3]$ & $[0.66,1.4]$\\
+\bottomrule\end{tabular}\par}
+{\footnotesize Expected coupling intervals assume SM HH; expected rate limits assume no HH. Separate 2026 CMS Run-3 $bb\tau\tau$ channel (HIG-25-008) is not part of this combination.}
+%\SourceLine{PRL 137, 131803 (25 Sep 2026), Table I; CMS-PAS-HIG-25-008 (6 Aug 2026).}
+\end{frame}
+
+% S05 | main
+\begin{frame}[t,label=S05]{Why a future muon--electron collider?}
+\small
+\begin{block}{Complementary production}
+At a high-energy $\mu^+e^-$ collider, electroweak VBF provides a complementary way to investigate Higgs interactions. The FCC-$\mu e$ concept targets the 1--2 TeV range.
+\end{block}
+\begin{center}
+\begin{tikzpicture}[node distance=8mm,>=Stealth, every node/.style={align=center,font=\small}]
+\node[draw=AGHgreen,rounded corners,fill=AGHgreen!8] (a) {$\sigma_{HH}(\kappa_3)$\\Inclusive ambiguity};
+\node[draw=courseblue,rounded corners,below left=of a,xshift=7mm] (b) {$d\sigma/dm_{HH}$\\Mass spectrum};
+\node[draw=courseblue,rounded corners,below right=of a,xshift=-7mm] (c) {$d^2\sigma/(dm_{HH}\,dO_\Phi)$\\Mass--angle structure};
+\draw[->,thick] (a)--(b);\draw[->,thick](a)--(c);
+\end{tikzpicture}\end{center}
+\textbf{Goal:} test equal-rate coupling hypotheses with differential information, not infer sensitivity from a single SM benchmark.
+%\SourceLine{K. Piotrzkowski, arXiv:2610.40451; Cao et al. 2312.07272; Han et al. 2008.12204.}
+\end{frame}
