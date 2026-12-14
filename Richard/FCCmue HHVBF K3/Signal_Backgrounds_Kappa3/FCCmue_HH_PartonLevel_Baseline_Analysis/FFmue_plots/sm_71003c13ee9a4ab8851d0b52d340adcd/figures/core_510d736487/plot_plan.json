@@ -1,0 +1,9122 @@
+[
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/m1",
+    "k": "m1",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/m1",
+    "k": "m1",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/m1",
+    "k": "m1",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "log",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/m2",
+    "k": "m2",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/m2",
+    "k": "m2",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/m2",
+    "k": "m2",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "log",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/m1_centered",
+    "k": "m1_centered",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/m1_centered",
+    "k": "m1_centered",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/m2_centered",
+    "k": "m2_centered",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/m2_centered",
+    "k": "m2_centered",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/m4b",
+    "k": "m4b",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/m4b",
+    "k": "m4b",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/m4b",
+    "k": "m4b",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "log",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/pt_b1",
+    "k": "pt_b1",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/pt_b1",
+    "k": "pt_b1",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/pt_b2",
+    "k": "pt_b2",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/pt_b2",
+    "k": "pt_b2",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/pt_b3",
+    "k": "pt_b3",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/pt_b3",
+    "k": "pt_b3",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/pt_b4",
+    "k": "pt_b4",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/pt_b4",
+    "k": "pt_b4",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/min_mbb",
+    "k": "min_mbb",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/min_mbb",
+    "k": "min_mbb",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/min_mbb",
+    "k": "min_mbb",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "log",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/max_mbb",
+    "k": "max_mbb",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/max_mbb",
+    "k": "max_mbb",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/min_dr",
+    "k": "min_dr",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/min_dr",
+    "k": "min_dr",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/ptmiss",
+    "k": "ptmiss",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/ptmiss",
+    "k": "ptmiss",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/O_Phi",
+    "k": "O_Phi",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/O_Phi",
+    "k": "O_Phi",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/O_Theta",
+    "k": "O_Theta",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/O_Theta",
+    "k": "O_Theta",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/cosTheta",
+    "k": "cosTheta",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/cosTheta",
+    "k": "cosTheta",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/abs_coschi",
+    "k": "abs_coschi",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/abs_coschi",
+    "k": "abs_coschi",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/m1__m2",
+    "k": "m1__m2",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/m1__m2",
+    "k": "m1__m2",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/m4b__O_Phi",
+    "k": "m4b__O_Phi",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/m4b__O_Phi",
+    "k": "m4b__O_Phi",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/m4b__O_Theta",
+    "k": "m4b__O_Theta",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/m4b__O_Theta",
+    "k": "m4b__O_Theta",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/m4b__cosTheta",
+    "k": "m4b__cosTheta",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/m4b__cosTheta",
+    "k": "m4b__cosTheta",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/m4b__abs_coschi",
+    "k": "m4b__abs_coschi",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL00/m4b__abs_coschi",
+    "k": "m4b__abs_coschi",
+    "pol": 0,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/m1",
+    "k": "m1",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/m1",
+    "k": "m1",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/m1",
+    "k": "m1",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "log",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/m2",
+    "k": "m2",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/m2",
+    "k": "m2",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/m2",
+    "k": "m2",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "log",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/m1_centered",
+    "k": "m1_centered",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/m1_centered",
+    "k": "m1_centered",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/m2_centered",
+    "k": "m2_centered",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/m2_centered",
+    "k": "m2_centered",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/m4b",
+    "k": "m4b",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/m4b",
+    "k": "m4b",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/m4b",
+    "k": "m4b",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "log",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/pt_b1",
+    "k": "pt_b1",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/pt_b1",
+    "k": "pt_b1",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/pt_b2",
+    "k": "pt_b2",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/pt_b2",
+    "k": "pt_b2",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/pt_b3",
+    "k": "pt_b3",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/pt_b3",
+    "k": "pt_b3",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/pt_b4",
+    "k": "pt_b4",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/pt_b4",
+    "k": "pt_b4",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/min_mbb",
+    "k": "min_mbb",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/min_mbb",
+    "k": "min_mbb",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/min_mbb",
+    "k": "min_mbb",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "log",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/max_mbb",
+    "k": "max_mbb",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/max_mbb",
+    "k": "max_mbb",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/min_dr",
+    "k": "min_dr",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/min_dr",
+    "k": "min_dr",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/ptmiss",
+    "k": "ptmiss",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/ptmiss",
+    "k": "ptmiss",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/O_Phi",
+    "k": "O_Phi",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/O_Phi",
+    "k": "O_Phi",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/O_Theta",
+    "k": "O_Theta",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/O_Theta",
+    "k": "O_Theta",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/cosTheta",
+    "k": "cosTheta",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/cosTheta",
+    "k": "cosTheta",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/abs_coschi",
+    "k": "abs_coschi",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/abs_coschi",
+    "k": "abs_coschi",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/m1__m2",
+    "k": "m1__m2",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/m1__m2",
+    "k": "m1__m2",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/m4b__O_Phi",
+    "k": "m4b__O_Phi",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/m4b__O_Phi",
+    "k": "m4b__O_Phi",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/m4b__O_Theta",
+    "k": "m4b__O_Theta",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/m4b__O_Theta",
+    "k": "m4b__O_Theta",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/m4b__cosTheta",
+    "k": "m4b__cosTheta",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/m4b__cosTheta",
+    "k": "m4b__cosTheta",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/m4b__abs_coschi",
+    "k": "m4b__abs_coschi",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01/m4b__abs_coschi",
+    "k": "m4b__abs_coschi",
+    "pol": 0,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/m1",
+    "k": "m1",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/m1",
+    "k": "m1",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/m1",
+    "k": "m1",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "log",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/m2",
+    "k": "m2",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/m2",
+    "k": "m2",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/m2",
+    "k": "m2",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "log",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/m1_centered",
+    "k": "m1_centered",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/m1_centered",
+    "k": "m1_centered",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/m2_centered",
+    "k": "m2_centered",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/m2_centered",
+    "k": "m2_centered",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/m4b",
+    "k": "m4b",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/m4b",
+    "k": "m4b",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/m4b",
+    "k": "m4b",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "log",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/pt_b1",
+    "k": "pt_b1",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/pt_b1",
+    "k": "pt_b1",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/pt_b2",
+    "k": "pt_b2",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/pt_b2",
+    "k": "pt_b2",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/pt_b3",
+    "k": "pt_b3",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/pt_b3",
+    "k": "pt_b3",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/pt_b4",
+    "k": "pt_b4",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/pt_b4",
+    "k": "pt_b4",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/min_mbb",
+    "k": "min_mbb",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/min_mbb",
+    "k": "min_mbb",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/min_mbb",
+    "k": "min_mbb",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "log",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/max_mbb",
+    "k": "max_mbb",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/max_mbb",
+    "k": "max_mbb",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/min_dr",
+    "k": "min_dr",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/min_dr",
+    "k": "min_dr",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/ptmiss",
+    "k": "ptmiss",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/ptmiss",
+    "k": "ptmiss",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/O_Phi",
+    "k": "O_Phi",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/O_Phi",
+    "k": "O_Phi",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/O_Theta",
+    "k": "O_Theta",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/O_Theta",
+    "k": "O_Theta",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/cosTheta",
+    "k": "cosTheta",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/cosTheta",
+    "k": "cosTheta",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/abs_coschi",
+    "k": "abs_coschi",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/abs_coschi",
+    "k": "abs_coschi",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/m1__m2",
+    "k": "m1__m2",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/m1__m2",
+    "k": "m1__m2",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/m4b__O_Phi",
+    "k": "m4b__O_Phi",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/m4b__O_Phi",
+    "k": "m4b__O_Phi",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/m4b__O_Theta",
+    "k": "m4b__O_Theta",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/m4b__O_Theta",
+    "k": "m4b__O_Theta",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/m4b__cosTheta",
+    "k": "m4b__cosTheta",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/m4b__cosTheta",
+    "k": "m4b__cosTheta",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/m4b__abs_coschi",
+    "k": "m4b__abs_coschi",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL01_PT/m4b__abs_coschi",
+    "k": "m4b__abs_coschi",
+    "pol": 0,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/m1",
+    "k": "m1",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/m1",
+    "k": "m1",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/m1",
+    "k": "m1",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "log",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/m2",
+    "k": "m2",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/m2",
+    "k": "m2",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/m2",
+    "k": "m2",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "log",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/m1_centered",
+    "k": "m1_centered",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/m1_centered",
+    "k": "m1_centered",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/m2_centered",
+    "k": "m2_centered",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/m2_centered",
+    "k": "m2_centered",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/m4b",
+    "k": "m4b",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/m4b",
+    "k": "m4b",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/m4b",
+    "k": "m4b",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "log",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/pt_b1",
+    "k": "pt_b1",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/pt_b1",
+    "k": "pt_b1",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/pt_b2",
+    "k": "pt_b2",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/pt_b2",
+    "k": "pt_b2",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/pt_b3",
+    "k": "pt_b3",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/pt_b3",
+    "k": "pt_b3",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/pt_b4",
+    "k": "pt_b4",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/pt_b4",
+    "k": "pt_b4",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/min_mbb",
+    "k": "min_mbb",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/min_mbb",
+    "k": "min_mbb",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/min_mbb",
+    "k": "min_mbb",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "log",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/max_mbb",
+    "k": "max_mbb",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/max_mbb",
+    "k": "max_mbb",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/min_dr",
+    "k": "min_dr",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/min_dr",
+    "k": "min_dr",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/ptmiss",
+    "k": "ptmiss",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/ptmiss",
+    "k": "ptmiss",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/O_Phi",
+    "k": "O_Phi",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/O_Phi",
+    "k": "O_Phi",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/O_Theta",
+    "k": "O_Theta",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/O_Theta",
+    "k": "O_Theta",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/cosTheta",
+    "k": "cosTheta",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/cosTheta",
+    "k": "cosTheta",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/abs_coschi",
+    "k": "abs_coschi",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/abs_coschi",
+    "k": "abs_coschi",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/m1__m2",
+    "k": "m1__m2",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/m1__m2",
+    "k": "m1__m2",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/m4b__O_Phi",
+    "k": "m4b__O_Phi",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/m4b__O_Phi",
+    "k": "m4b__O_Phi",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/m4b__O_Theta",
+    "k": "m4b__O_Theta",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/m4b__O_Theta",
+    "k": "m4b__O_Theta",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/m4b__cosTheta",
+    "k": "m4b__cosTheta",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/m4b__cosTheta",
+    "k": "m4b__cosTheta",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/m4b__abs_coschi",
+    "k": "m4b__abs_coschi",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL02/m4b__abs_coschi",
+    "k": "m4b__abs_coschi",
+    "pol": 0,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/m1",
+    "k": "m1",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/m1",
+    "k": "m1",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/m1",
+    "k": "m1",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "log",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/m2",
+    "k": "m2",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/m2",
+    "k": "m2",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/m2",
+    "k": "m2",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "log",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/m1_centered",
+    "k": "m1_centered",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/m1_centered",
+    "k": "m1_centered",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/m2_centered",
+    "k": "m2_centered",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/m2_centered",
+    "k": "m2_centered",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/m4b",
+    "k": "m4b",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/m4b",
+    "k": "m4b",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/m4b",
+    "k": "m4b",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "log",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/pt_b1",
+    "k": "pt_b1",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/pt_b1",
+    "k": "pt_b1",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/pt_b2",
+    "k": "pt_b2",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/pt_b2",
+    "k": "pt_b2",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/pt_b3",
+    "k": "pt_b3",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/pt_b3",
+    "k": "pt_b3",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/pt_b4",
+    "k": "pt_b4",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/pt_b4",
+    "k": "pt_b4",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/min_mbb",
+    "k": "min_mbb",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/min_mbb",
+    "k": "min_mbb",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/min_mbb",
+    "k": "min_mbb",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "log",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/max_mbb",
+    "k": "max_mbb",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/max_mbb",
+    "k": "max_mbb",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/min_dr",
+    "k": "min_dr",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/min_dr",
+    "k": "min_dr",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/ptmiss",
+    "k": "ptmiss",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/ptmiss",
+    "k": "ptmiss",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/O_Phi",
+    "k": "O_Phi",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/O_Phi",
+    "k": "O_Phi",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/O_Theta",
+    "k": "O_Theta",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/O_Theta",
+    "k": "O_Theta",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/cosTheta",
+    "k": "cosTheta",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/cosTheta",
+    "k": "cosTheta",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/abs_coschi",
+    "k": "abs_coschi",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/abs_coschi",
+    "k": "abs_coschi",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/m1__m2",
+    "k": "m1__m2",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/m1__m2",
+    "k": "m1__m2",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/m4b__O_Phi",
+    "k": "m4b__O_Phi",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/m4b__O_Phi",
+    "k": "m4b__O_Phi",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/m4b__O_Theta",
+    "k": "m4b__O_Theta",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/m4b__O_Theta",
+    "k": "m4b__O_Theta",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/m4b__cosTheta",
+    "k": "m4b__cosTheta",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/m4b__cosTheta",
+    "k": "m4b__cosTheta",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/m4b__abs_coschi",
+    "k": "m4b__abs_coschi",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P000_k1",
+      "A01_P000_k1",
+      "A02_P000_k1",
+      "A05_P000_k1",
+      "A06_P000_k1",
+      "A07_P000_k1",
+      "A08_P000_k1"
+    ],
+    "key": "PL03/m4b__abs_coschi",
+    "k": "m4b__abs_coschi",
+    "pol": 0,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/m1",
+    "k": "m1",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/m1",
+    "k": "m1",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/m1",
+    "k": "m1",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "log",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/m2",
+    "k": "m2",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/m2",
+    "k": "m2",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/m2",
+    "k": "m2",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "log",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/m1_centered",
+    "k": "m1_centered",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/m1_centered",
+    "k": "m1_centered",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/m2_centered",
+    "k": "m2_centered",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/m2_centered",
+    "k": "m2_centered",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/m4b",
+    "k": "m4b",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/m4b",
+    "k": "m4b",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/m4b",
+    "k": "m4b",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "log",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/pt_b1",
+    "k": "pt_b1",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/pt_b1",
+    "k": "pt_b1",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/pt_b2",
+    "k": "pt_b2",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/pt_b2",
+    "k": "pt_b2",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/pt_b3",
+    "k": "pt_b3",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/pt_b3",
+    "k": "pt_b3",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/pt_b4",
+    "k": "pt_b4",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/pt_b4",
+    "k": "pt_b4",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/min_mbb",
+    "k": "min_mbb",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/min_mbb",
+    "k": "min_mbb",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/min_mbb",
+    "k": "min_mbb",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "log",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/max_mbb",
+    "k": "max_mbb",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/max_mbb",
+    "k": "max_mbb",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/min_dr",
+    "k": "min_dr",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/min_dr",
+    "k": "min_dr",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/ptmiss",
+    "k": "ptmiss",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/ptmiss",
+    "k": "ptmiss",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/O_Phi",
+    "k": "O_Phi",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/O_Phi",
+    "k": "O_Phi",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/O_Theta",
+    "k": "O_Theta",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/O_Theta",
+    "k": "O_Theta",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/cosTheta",
+    "k": "cosTheta",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/cosTheta",
+    "k": "cosTheta",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/abs_coschi",
+    "k": "abs_coschi",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/abs_coschi",
+    "k": "abs_coschi",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/m1__m2",
+    "k": "m1__m2",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/m1__m2",
+    "k": "m1__m2",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/m4b__O_Phi",
+    "k": "m4b__O_Phi",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/m4b__O_Phi",
+    "k": "m4b__O_Phi",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/m4b__O_Theta",
+    "k": "m4b__O_Theta",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/m4b__O_Theta",
+    "k": "m4b__O_Theta",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/m4b__cosTheta",
+    "k": "m4b__cosTheta",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/m4b__cosTheta",
+    "k": "m4b__cosTheta",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/m4b__abs_coschi",
+    "k": "m4b__abs_coschi",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL00/m4b__abs_coschi",
+    "k": "m4b__abs_coschi",
+    "pol": 80,
+    "sel": "PL00",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/m1",
+    "k": "m1",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/m1",
+    "k": "m1",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/m1",
+    "k": "m1",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "log",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/m2",
+    "k": "m2",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/m2",
+    "k": "m2",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/m2",
+    "k": "m2",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "log",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/m1_centered",
+    "k": "m1_centered",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/m1_centered",
+    "k": "m1_centered",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/m2_centered",
+    "k": "m2_centered",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/m2_centered",
+    "k": "m2_centered",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/m4b",
+    "k": "m4b",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/m4b",
+    "k": "m4b",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/m4b",
+    "k": "m4b",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "log",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/pt_b1",
+    "k": "pt_b1",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/pt_b1",
+    "k": "pt_b1",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/pt_b2",
+    "k": "pt_b2",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/pt_b2",
+    "k": "pt_b2",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/pt_b3",
+    "k": "pt_b3",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/pt_b3",
+    "k": "pt_b3",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/pt_b4",
+    "k": "pt_b4",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/pt_b4",
+    "k": "pt_b4",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/min_mbb",
+    "k": "min_mbb",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/min_mbb",
+    "k": "min_mbb",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/min_mbb",
+    "k": "min_mbb",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "log",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/max_mbb",
+    "k": "max_mbb",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/max_mbb",
+    "k": "max_mbb",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/min_dr",
+    "k": "min_dr",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/min_dr",
+    "k": "min_dr",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/ptmiss",
+    "k": "ptmiss",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/ptmiss",
+    "k": "ptmiss",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/O_Phi",
+    "k": "O_Phi",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/O_Phi",
+    "k": "O_Phi",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/O_Theta",
+    "k": "O_Theta",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/O_Theta",
+    "k": "O_Theta",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/cosTheta",
+    "k": "cosTheta",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/cosTheta",
+    "k": "cosTheta",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/abs_coschi",
+    "k": "abs_coschi",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/abs_coschi",
+    "k": "abs_coschi",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/m1__m2",
+    "k": "m1__m2",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/m1__m2",
+    "k": "m1__m2",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/m4b__O_Phi",
+    "k": "m4b__O_Phi",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/m4b__O_Phi",
+    "k": "m4b__O_Phi",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/m4b__O_Theta",
+    "k": "m4b__O_Theta",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/m4b__O_Theta",
+    "k": "m4b__O_Theta",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/m4b__cosTheta",
+    "k": "m4b__cosTheta",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/m4b__cosTheta",
+    "k": "m4b__cosTheta",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/m4b__abs_coschi",
+    "k": "m4b__abs_coschi",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01/m4b__abs_coschi",
+    "k": "m4b__abs_coschi",
+    "pol": 80,
+    "sel": "PL01",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/m1",
+    "k": "m1",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/m1",
+    "k": "m1",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/m1",
+    "k": "m1",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "log",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/m2",
+    "k": "m2",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/m2",
+    "k": "m2",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/m2",
+    "k": "m2",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "log",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/m1_centered",
+    "k": "m1_centered",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/m1_centered",
+    "k": "m1_centered",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/m2_centered",
+    "k": "m2_centered",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/m2_centered",
+    "k": "m2_centered",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/m4b",
+    "k": "m4b",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/m4b",
+    "k": "m4b",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/m4b",
+    "k": "m4b",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "log",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/pt_b1",
+    "k": "pt_b1",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/pt_b1",
+    "k": "pt_b1",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/pt_b2",
+    "k": "pt_b2",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/pt_b2",
+    "k": "pt_b2",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/pt_b3",
+    "k": "pt_b3",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/pt_b3",
+    "k": "pt_b3",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/pt_b4",
+    "k": "pt_b4",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/pt_b4",
+    "k": "pt_b4",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/min_mbb",
+    "k": "min_mbb",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/min_mbb",
+    "k": "min_mbb",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/min_mbb",
+    "k": "min_mbb",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "log",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/max_mbb",
+    "k": "max_mbb",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/max_mbb",
+    "k": "max_mbb",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/min_dr",
+    "k": "min_dr",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/min_dr",
+    "k": "min_dr",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/ptmiss",
+    "k": "ptmiss",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/ptmiss",
+    "k": "ptmiss",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/O_Phi",
+    "k": "O_Phi",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/O_Phi",
+    "k": "O_Phi",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/O_Theta",
+    "k": "O_Theta",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/O_Theta",
+    "k": "O_Theta",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/cosTheta",
+    "k": "cosTheta",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/cosTheta",
+    "k": "cosTheta",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/abs_coschi",
+    "k": "abs_coschi",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/abs_coschi",
+    "k": "abs_coschi",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/m1__m2",
+    "k": "m1__m2",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/m1__m2",
+    "k": "m1__m2",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/m4b__O_Phi",
+    "k": "m4b__O_Phi",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/m4b__O_Phi",
+    "k": "m4b__O_Phi",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/m4b__O_Theta",
+    "k": "m4b__O_Theta",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/m4b__O_Theta",
+    "k": "m4b__O_Theta",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/m4b__cosTheta",
+    "k": "m4b__cosTheta",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/m4b__cosTheta",
+    "k": "m4b__cosTheta",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/m4b__abs_coschi",
+    "k": "m4b__abs_coschi",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL01_PT/m4b__abs_coschi",
+    "k": "m4b__abs_coschi",
+    "pol": 80,
+    "sel": "PL01_PT",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/m1",
+    "k": "m1",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/m1",
+    "k": "m1",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/m1",
+    "k": "m1",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "log",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/m2",
+    "k": "m2",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/m2",
+    "k": "m2",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/m2",
+    "k": "m2",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "log",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/m1_centered",
+    "k": "m1_centered",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/m1_centered",
+    "k": "m1_centered",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/m2_centered",
+    "k": "m2_centered",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/m2_centered",
+    "k": "m2_centered",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/m4b",
+    "k": "m4b",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/m4b",
+    "k": "m4b",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/m4b",
+    "k": "m4b",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "log",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/pt_b1",
+    "k": "pt_b1",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/pt_b1",
+    "k": "pt_b1",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/pt_b2",
+    "k": "pt_b2",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/pt_b2",
+    "k": "pt_b2",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/pt_b3",
+    "k": "pt_b3",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/pt_b3",
+    "k": "pt_b3",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/pt_b4",
+    "k": "pt_b4",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/pt_b4",
+    "k": "pt_b4",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/min_mbb",
+    "k": "min_mbb",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/min_mbb",
+    "k": "min_mbb",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/min_mbb",
+    "k": "min_mbb",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "log",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/max_mbb",
+    "k": "max_mbb",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/max_mbb",
+    "k": "max_mbb",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/min_dr",
+    "k": "min_dr",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/min_dr",
+    "k": "min_dr",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/ptmiss",
+    "k": "ptmiss",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/ptmiss",
+    "k": "ptmiss",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/O_Phi",
+    "k": "O_Phi",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/O_Phi",
+    "k": "O_Phi",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/O_Theta",
+    "k": "O_Theta",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/O_Theta",
+    "k": "O_Theta",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/cosTheta",
+    "k": "cosTheta",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/cosTheta",
+    "k": "cosTheta",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/abs_coschi",
+    "k": "abs_coschi",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/abs_coschi",
+    "k": "abs_coschi",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/m1__m2",
+    "k": "m1__m2",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/m1__m2",
+    "k": "m1__m2",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/m4b__O_Phi",
+    "k": "m4b__O_Phi",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/m4b__O_Phi",
+    "k": "m4b__O_Phi",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/m4b__O_Theta",
+    "k": "m4b__O_Theta",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/m4b__O_Theta",
+    "k": "m4b__O_Theta",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/m4b__cosTheta",
+    "k": "m4b__cosTheta",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/m4b__cosTheta",
+    "k": "m4b__cosTheta",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/m4b__abs_coschi",
+    "k": "m4b__abs_coschi",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL02/m4b__abs_coschi",
+    "k": "m4b__abs_coschi",
+    "pol": 80,
+    "sel": "PL02",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/m1",
+    "k": "m1",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/m1",
+    "k": "m1",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/m1",
+    "k": "m1",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "log",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/m2",
+    "k": "m2",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/m2",
+    "k": "m2",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/m2",
+    "k": "m2",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "log",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/m1_centered",
+    "k": "m1_centered",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/m1_centered",
+    "k": "m1_centered",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/m2_centered",
+    "k": "m2_centered",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/m2_centered",
+    "k": "m2_centered",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/m4b",
+    "k": "m4b",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/m4b",
+    "k": "m4b",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/m4b",
+    "k": "m4b",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "log",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/pt_b1",
+    "k": "pt_b1",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/pt_b1",
+    "k": "pt_b1",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/pt_b2",
+    "k": "pt_b2",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/pt_b2",
+    "k": "pt_b2",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/pt_b3",
+    "k": "pt_b3",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/pt_b3",
+    "k": "pt_b3",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/pt_b4",
+    "k": "pt_b4",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/pt_b4",
+    "k": "pt_b4",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/min_mbb",
+    "k": "min_mbb",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/min_mbb",
+    "k": "min_mbb",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/min_mbb",
+    "k": "min_mbb",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "log",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/max_mbb",
+    "k": "max_mbb",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/max_mbb",
+    "k": "max_mbb",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/min_dr",
+    "k": "min_dr",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/min_dr",
+    "k": "min_dr",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/ptmiss",
+    "k": "ptmiss",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/ptmiss",
+    "k": "ptmiss",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/O_Phi",
+    "k": "O_Phi",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/O_Phi",
+    "k": "O_Phi",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/O_Theta",
+    "k": "O_Theta",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/O_Theta",
+    "k": "O_Theta",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/cosTheta",
+    "k": "cosTheta",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/cosTheta",
+    "k": "cosTheta",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/abs_coschi",
+    "k": "abs_coschi",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "overlay",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/abs_coschi",
+    "k": "abs_coschi",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/m1__m2",
+    "k": "m1__m2",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/m1__m2",
+    "k": "m1__m2",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/m4b__O_Phi",
+    "k": "m4b__O_Phi",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/m4b__O_Phi",
+    "k": "m4b__O_Phi",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/m4b__O_Theta",
+    "k": "m4b__O_Theta",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/m4b__O_Theta",
+    "k": "m4b__O_Theta",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/m4b__cosTheta",
+    "k": "m4b__cosTheta",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/m4b__cosTheta",
+    "k": "m4b__cosTheta",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/m4b__abs_coschi",
+    "k": "m4b__abs_coschi",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "absolute",
+    "ratio": null
+  },
+  {
+    "kind": "heatmap",
+    "groups": [
+      "SIG_P080_k1",
+      "A01_P080_k1",
+      "A02_P080_k1",
+      "A05_P080_k1",
+      "A06_P080_k1",
+      "A07_P080_k1",
+      "A08_P080_k1"
+    ],
+    "key": "PL03/m4b__abs_coschi",
+    "k": "m4b__abs_coschi",
+    "pol": 80,
+    "sel": "PL03",
+    "fam": "II",
+    "mode": "normalized",
+    "ratio": null
+  }
+]

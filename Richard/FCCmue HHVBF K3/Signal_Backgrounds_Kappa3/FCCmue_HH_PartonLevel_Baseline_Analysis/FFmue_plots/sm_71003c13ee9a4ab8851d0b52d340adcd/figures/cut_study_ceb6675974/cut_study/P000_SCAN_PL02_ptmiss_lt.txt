@@ -1,0 +1,1 @@
+Exact event-level cut efficiency and reference-template rejection points; not physical purity/significance. Same-event parent covariance. ROC-style points are exploratory; no independence or optimization claim.

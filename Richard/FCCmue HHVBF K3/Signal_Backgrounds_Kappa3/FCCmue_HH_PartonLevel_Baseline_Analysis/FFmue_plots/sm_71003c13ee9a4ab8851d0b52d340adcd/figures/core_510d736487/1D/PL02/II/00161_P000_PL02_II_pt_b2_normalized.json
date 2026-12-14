@@ -1,0 +1,300 @@
+{
+  "caption": "PL02/pt_b2, PL02, P000. In-range unit-area shapes. Gray dotted lines mark physical masses/thresholds; dashed lines indicate reference cut values (not necessarily applied). Normalized multi-entry distributions use entry-weighted area. Display zoom never renormalizes. Overlapping amplitudes are overlaid, not stacked. Signal uses external BR=0.582; native FULL contains HH. Standalone QCD and interference excluded; FULL unchanged. Ratio is a template comparison, not purity.",
+  "collection": "/eos/home-h/hakhanpo/FCCmue_HH_PartonLevel_Baseline_Analysis_v1.2.1/runs/23307b263ca99bec/collections/sm_71003c13ee9a4ab8851d0b52d340adcd",
+  "source_manifest": "873b771131a4cf3e1c82dd61b9074c829d86bfc883a165f23b4e2d53fdbcbcfe",
+  "groups": [
+    "SIG_P000_k1",
+    "A01_P000_k1",
+    "A02_P000_k1",
+    "A05_P000_k1",
+    "A06_P000_k1",
+    "A07_P000_k1",
+    "A08_P000_k1"
+  ],
+  "observable": "PL02/pt_b2",
+  "normalized": true,
+  "log": false,
+  "ratio": null,
+  "plot_config": {
+    "style": "FCCmue_Publication_Style_v2",
+    "use_mplhep_if_available": false,
+    "dpi": 600,
+    "formats": [
+      "pdf"
+    ],
+    "width_mm": 125,
+    "height_mm": 125,
+    "ratio_height_mm": 140,
+    "core_observables": [
+      "m1",
+      "m2",
+      "m1_zoom",
+      "m2_zoom",
+      "m4b",
+      "min_mbb",
+      "pt_b4",
+      "max_abs_eta",
+      "min_dr",
+      "ptmiss",
+      "m_nunu",
+      "DHH",
+      "O_Phi",
+      "O_Theta",
+      "cosTheta",
+      "abs_coschi"
+    ],
+    "core_2d": [
+      "m1__m2",
+      "m4b__O_Phi",
+      "m4b__O_Theta",
+      "m4b__cosTheta",
+      "m4b__abs_coschi"
+    ],
+    "minimum_effective_bin_count": 10,
+    "layouts": {
+      "square": [
+        125,
+        125
+      ],
+      "near_square": [
+        150,
+        135
+      ],
+      "wide": [
+        178,
+        112
+      ],
+      "single_column": [
+        86,
+        90
+      ],
+      "ratio": [
+        125,
+        140
+      ]
+    },
+    "display_ranges": {
+      "m1": [
+        0,
+        200
+      ],
+      "m2": [
+        0,
+        200
+      ],
+      "m1_zoom": [
+        70,
+        160
+      ],
+      "m2_zoom": [
+        70,
+        160
+      ],
+      "m1_centered": [
+        70,
+        160
+      ],
+      "m2_centered": [
+        70,
+        160
+      ],
+      "min_mbb": [
+        0,
+        160
+      ],
+      "min_m_pair_all6": [
+        0,
+        160
+      ],
+      "pt_b4": [
+        0,
+        100
+      ],
+      "pt_b3": [
+        0,
+        200
+      ],
+      "pt_b2": [
+        0,
+        300
+      ],
+      "pt_b1": [
+        0,
+        400
+      ],
+      "min_dr": [
+        0,
+        4
+      ],
+      "ptmiss": [
+        0,
+        350
+      ],
+      "pt4b": [
+        0,
+        350
+      ],
+      "pt_nunu": [
+        0,
+        350
+      ],
+      "max_abs_eta": [
+        0,
+        6
+      ],
+      "DHH": [
+        0,
+        10000
+      ],
+      "DHZ": [
+        0,
+        10000
+      ],
+      "DZZ": [
+        0,
+        10000
+      ],
+      "DHZ_minus_DHH": [
+        -10000,
+        10000
+      ],
+      "DZZ_minus_DHH": [
+        -10000,
+        10000
+      ]
+    },
+    "zoom_ranges": {
+      "m1": [
+        70,
+        160
+      ],
+      "m2": [
+        70,
+        160
+      ],
+      "m1_centered": [
+        115,
+        135
+      ],
+      "m2_centered": [
+        115,
+        135
+      ],
+      "m4b": [
+        200,
+        600
+      ],
+      "min_mbb": [
+        0,
+        60
+      ],
+      "min_dr": [
+        0,
+        2
+      ],
+      "pt_b4": [
+        0,
+        120
+      ]
+    },
+    "view": "focused",
+    "markers": true,
+    "extras_2d": false,
+    "style_code": {
+      "plotplan.py": "0c2d9886388e21b30f048382a33628645f8cfb6676faac30819b8b646b8b6ed4",
+      "plotting.py": "94476c160c500752b7e364c5aff7e56c2c9fa853a89d5d91c9edbcd1777e06b7"
+    },
+    "process_colors": {
+      "SIG": [
+        "#0072B2",
+        "-",
+        "HH signal, $\\kappa_3=1$"
+      ],
+      "A01": [
+        "#181818",
+        "-",
+        "Inclusive CC $4b$"
+      ],
+      "A02": [
+        "#009E73",
+        "--",
+        "EW CC $4b$"
+      ],
+      "A05": [
+        "#E69F00",
+        "--",
+        "$Hb\\bar b$"
+      ],
+      "A06": [
+        "#56B4E9",
+        "--",
+        "$HZ$"
+      ],
+      "A07": [
+        "#8064A2",
+        "-.",
+        "$ZZ$"
+      ],
+      "A08": [
+        "#777777",
+        ":",
+        "$Zb\\bar b$"
+      ]
+    },
+    "filters": {
+      "observables": [
+        "m1",
+        "m2",
+        "m1_centered",
+        "m2_centered",
+        "m4b",
+        "pt_b1",
+        "pt_b2",
+        "pt_b3",
+        "pt_b4",
+        "min_mbb",
+        "max_mbb",
+        "min_dr",
+        "ptmiss",
+        "O_Phi",
+        "O_Theta",
+        "cosTheta",
+        "abs_coschi",
+        "m1__m2",
+        "m4b__O_Phi",
+        "m4b__O_Theta",
+        "m4b__cosTheta",
+        "m4b__abs_coschi"
+      ],
+      "polarizations": [
+        0,
+        80
+      ],
+      "selections": [
+        "PL00",
+        "PL01",
+        "PL01_PT",
+        "PL02",
+        "PL03"
+      ],
+      "families": [
+        "II"
+      ],
+      "samples": null
+    }
+  },
+  "display_limits": [
+    0.0,
+    300
+  ],
+  "fully_visible_inrange_bin_fraction": {
+    "SIG_P000_k1": 0.9998508634222921,
+    "A01_P000_k1": 0.9998644181134629,
+    "A02_P000_k1": 0.9999038074089309,
+    "A05_P000_k1": 0.9999058955887778,
+    "A06_P000_k1": 0.9999260455426923,
+    "A07_P000_k1": 0.9998574133660606,
+    "A08_P000_k1": 0.9999108814832043
+  },
+  "synthetic": false
+}

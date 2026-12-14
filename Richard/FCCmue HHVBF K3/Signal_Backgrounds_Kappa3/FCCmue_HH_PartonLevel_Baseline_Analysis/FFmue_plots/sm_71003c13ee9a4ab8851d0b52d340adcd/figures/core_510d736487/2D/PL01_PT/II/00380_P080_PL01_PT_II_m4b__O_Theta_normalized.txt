@@ -1,0 +1,1 @@
+PL01_PT/m4b__O_Theta; common positive scale; in-range unit-area density. A01 contains HH; A02 overlaps A01; resonance samples overlap. Native and external rates unmatched.

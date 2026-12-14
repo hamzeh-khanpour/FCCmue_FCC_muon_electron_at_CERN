@@ -1,0 +1,1 @@
+STUDY_PL02_HHCUT/DHZ_minus_DHH__DZZ_minus_DHH; common positive scale; bin-area density in fb. A01 contains HH; A02 overlaps A01; resonance samples overlap. Native and external rates unmatched.

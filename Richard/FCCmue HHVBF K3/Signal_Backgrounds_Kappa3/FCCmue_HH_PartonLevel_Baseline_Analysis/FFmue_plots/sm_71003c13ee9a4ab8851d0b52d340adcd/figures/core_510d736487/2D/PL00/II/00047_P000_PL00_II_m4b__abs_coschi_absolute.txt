@@ -1,0 +1,1 @@
+PL00/m4b__abs_coschi; common positive scale; bin-area density in fb. A01 contains HH; A02 overlaps A01; resonance samples overlap. Native and external rates unmatched.
